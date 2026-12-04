@@ -1,0 +1,257 @@
+{
+  "markdown": "olmicro-275m-rl-200-steps.md",
+  "words": 4931,
+  "sections": 12,
+  "local_links": "all resolve",
+  "excluded_terms": "absent",
+  "png": [
+    {
+      "file": "actgra_optimizer_light.png",
+      "size": [
+        2720,
+        1445
+      ],
+      "background": "light"
+    },
+    {
+      "file": "greedy_math500_light.png",
+      "size": [
+        2210,
+        1275
+      ],
+      "background": "light"
+    },
+    {
+      "file": "grpo_training_cycle_light.png",
+      "size": [
+        2550,
+        1360
+      ],
+      "background": "light"
+    },
+    {
+      "file": "olmicro_architecture_light.png",
+      "size": [
+        2550,
+        952
+      ],
+      "background": "light"
+    },
+    {
+      "file": "sampled_math500_light.png",
+      "size": [
+        2210,
+        1700
+      ],
+      "background": "light"
+    }
+  ],
+  "gif": [
+    {
+      "file": "greedy_checkpoint_progress_light.gif",
+      "frames": 5,
+      "background": "light"
+    },
+    {
+      "file": "sampled_checkpoint_progress_light.gif",
+      "frames": 5,
+      "background": "light"
+    }
+  ],
+  "svg_files": 5,
+  "reproduction_section": "removed",
+  "html": {
+    "file": "olmicro-275m-rl-200-steps.html",
+    "bytes": 2770430,
+    "self_contained": true,
+    "embedded_images_and_gifs": 7,
+    "math_expressions": 30,
+    "references": 10,
+    "broken_internal_links": 0,
+    "external_runtime_dependencies": 0,
+    "browser_checks": [
+      {
+        "viewport": "desktop",
+        "horizontalOverflow": false,
+        "bodyWidth": 1440,
+        "viewportWidth": 1440,
+        "references": 10,
+        "displayMath": [
+          {
+            "width": 467.421875,
+            "height": 47.125
+          },
+          {
+            "width": 104.390625,
+            "height": 13.28125
+          },
+          {
+            "width": 297.609375,
+            "height": 37.859375
+          },
+          {
+            "width": 116.640625,
+            "height": 36.375
+          },
+          {
+            "width": 198.78125,
+            "height": 58.9375
+          },
+          {
+            "width": 269.171875,
+            "height": 25.28125
+          },
+          {
+            "width": 100.25,
+            "height": 23.71875
+          },
+          {
+            "width": 99.65625,
+            "height": 20.71875
+          },
+          {
+            "width": 134.71875,
+            "height": 23.71875
+          },
+          {
+            "width": 214.9375,
+            "height": 22.28125
+          },
+          {
+            "width": 280.046875,
+            "height": 25
+          },
+          {
+            "width": 82.828125,
+            "height": 16
+          },
+          {
+            "width": 270.984375,
+            "height": 30.375
+          },
+          {
+            "width": 545,
+            "height": 39.6875
+          },
+          {
+            "width": 395.671875,
+            "height": 36.421875
+          }
+        ],
+        "staticImages": [
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          }
+        ],
+        "theme": "rgb(255, 255, 255)",
+        "removedSection": false,
+        "errors": [],
+        "animations": "both opened and replayed offline",
+        "citationNavigation": "passed"
+      },
+      {
+        "viewport": "mobile",
+        "horizontalOverflow": false,
+        "bodyWidth": 390,
+        "viewportWidth": 390,
+        "references": 10,
+        "displayMath": [
+          {
+            "width": 387.5,
+            "height": 37.25
+          },
+          {
+            "width": 88.5,
+            "height": 10.5625
+          },
+          {
+            "width": 250.015625,
+            "height": 32.03125
+          },
+          {
+            "width": 98.71875,
+            "height": 29.96875
+          },
+          {
+            "width": 165.5625,
+            "height": 46.40625
+          },
+          {
+            "width": 224.296875,
+            "height": 19.5625
+          },
+          {
+            "width": 84.921875,
+            "height": 19.4375
+          },
+          {
+            "width": 83.796875,
+            "height": 17.125
+          },
+          {
+            "width": 114.296875,
+            "height": 19.4375
+          },
+          {
+            "width": 182.765625,
+            "height": 17.5625
+          },
+          {
+            "width": 237.28125,
+            "height": 20.6875
+          },
+          {
+            "width": 68.546875,
+            "height": 13
+          },
+          {
+            "width": 225.546875,
+            "height": 24.28125
+          },
+          {
+            "width": 456.25,
+            "height": 31.640625
+          },
+          {
+            "width": 332.15625,
+            "height": 30.578125
+          }
+        ],
+        "staticImages": [
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          }
+        ],
+        "theme": "rgb(255, 255, 255)",
+        "removedSection": false,
+        "errors": [],
+        "animations": "both opened and replayed offline",
+        "citationNavigation": "passed"
+      }
+    ]
+  }
+}

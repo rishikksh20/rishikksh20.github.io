@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1080pt" height="403.2pt" viewBox="0 0 1080 403.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-04T15:55:54.469750</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 403.2 
+L 1080 403.2 
+L 1080 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 56.7648 255.838464 
+L 168.4368 255.838464 
+Q 186.7104 255.838464 186.7104 250.10496 
+L 186.7104 148.176 
+Q 186.7104 142.442496 168.4368 142.442496 
+L 56.7648 142.442496 
+Q 38.4912 142.442496 38.4912 148.176 
+L 38.4912 250.10496 
+Q 38.4912 255.838464 56.7648 255.838464 
+z
+" clip-path="url(#pda623279a3)" style="fill: #edf5ff; stroke: #cbd8e6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 207.0144 255.838464 
+L 359.2944 255.838464 
+Q 377.568 255.838464 377.568 250.10496 
+L 377.568 148.176 
+Q 377.568 142.442496 359.2944 142.442496 
+L 207.0144 142.442496 
+Q 188.7408 142.442496 188.7408 148.176 
+L 188.7408 250.10496 
+Q 188.7408 255.838464 207.0144 255.838464 
+z
+" clip-path="url(#pda623279a3)" style="fill: #edf9f3; stroke: #cbd8e6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 397.872 255.838464 
+L 519.696 255.838464 
+Q 537.9696 255.838464 537.9696 250.10496 
+L 537.9696 148.176 
+Q 537.9696 142.442496 519.696 142.442496 
+L 397.872 142.442496 
+Q 379.5984 142.442496 379.5984 148.176 
+L 379.5984 250.10496 
+Q 379.5984 255.838464 397.872 255.838464 
+z
+" clip-path="url(#pda623279a3)" style="fill: #fff6e6; stroke: #cbd8e6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 558.2736 255.838464 
+L 710.5536 255.838464 
+Q 728.8272 255.838464 728.8272 250.10496 
+L 728.8272 148.176 
+Q 728.8272 142.442496 710.5536 142.442496 
+L 558.2736 142.442496 
+Q 540 142.442496 540 148.176 
+L 540 250.10496 
+Q 540 255.838464 558.2736 255.838464 
+z
+" clip-path="url(#pda623279a3)" style="fill: #edf9f3; stroke: #cbd8e6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 749.1312 255.838464 
+L 870.9552 255.838464 
+Q 889.2288 255.838464 889.2288 250.10496 
+L 889.2288 148.176 
+Q 889.2288 142.442496 870.9552 142.442496 
+L 749.1312 142.442496 
+Q 730.8576 142.442496 730.8576 148.176 
+L 730.8576 250.10496 
+Q 730.8576 255.838464 749.1312 255.838464 
+z
+" clip-path="url(#pda623279a3)" style="fill: #fff6e6; stroke: #cbd8e6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 909.5328 255.838464 
+L 1021.2048 255.838464 
+Q 1039.4784 255.838464 1039.4784 250.10496 
+L 1039.4784 148.176 
+Q 1039.4784 142.442496 1021.2048 142.442496 
+L 909.5328 142.442496 
+Q 891.2592 142.442496 891.2592 148.176 
+L 891.2592 250.10496 
+Q 891.2592 255.838464 909.5328 255.838464 
+z
+" clip-path="url(#pda623279a3)" style="fill: #edf5ff; stroke: #cbd8e6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18314f" x="60.8256" y="168.062683" transform="rotate(-0 60.8256 168.062683)">Embedding</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(60.8256 195.266111)">Scaled tokens</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(60.8256 211.541111)">+ normalization</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 183.636545 199.14048 
+Q 185.189255 199.14048 185.064915 199.14048 
+" style="fill: none; stroke: #7186a0; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 180.264915 196.74048 
+L 185.064915 199.14048 
+L 180.264915 201.54048 
+z
+" style="fill: #7186a0; stroke: #7186a0; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18314f" x="211.0752" y="168.061785" transform="rotate(-0 211.0752 168.061785)">4 × GDN</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(211.0752 195.266111)">Gated recurrent</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(211.0752 210.523924)">sequence mixing</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 374.494145 199.14048 
+Q 376.046855 199.14048 375.922515 199.14048 
+" style="fill: none; stroke: #7186a0; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 371.122515 196.74048 
+L 375.922515 199.14048 
+L 371.122515 201.54048 
+z
+" style="fill: #7186a0; stroke: #7186a0; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18314f" x="401.9328" y="168.062683" transform="rotate(-0 401.9328 168.062683)">Full attention</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(401.9328 195.266111)">Decoder block 5</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(401.9328 211.541111)">NoPE attention</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 534.895745 199.14048 
+Q 536.448455 199.14048 536.324115 199.14048 
+" style="fill: none; stroke: #7186a0; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 531.524115 196.74048 
+L 536.324115 199.14048 
+L 531.524115 201.54048 
+z
+" style="fill: #7186a0; stroke: #7186a0; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18314f" x="562.3344" y="168.061785" transform="rotate(-0 562.3344 168.061785)">4 × GDN</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(562.3344 195.266111)">Gated recurrent</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(562.3344 210.523924)">sequence mixing</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 725.753345 199.14048 
+Q 727.306055 199.14048 727.181715 199.14048 
+" style="fill: none; stroke: #7186a0; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 722.381715 196.74048 
+L 727.181715 199.14048 
+L 722.381715 201.54048 
+z
+" style="fill: #7186a0; stroke: #7186a0; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18314f" x="753.192" y="168.062683" transform="rotate(-0 753.192 168.062683)">Full attention</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(753.192 195.266111)">Decoder block 10</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(753.192 211.541111)">NoPE attention</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 886.154945 199.14048 
+Q 887.707655 199.14048 887.583315 199.14048 
+" style="fill: none; stroke: #7186a0; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 882.783315 196.74048 
+L 887.583315 199.14048 
+L 882.783315 201.54048 
+z
+" style="fill: #7186a0; stroke: #7186a0; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18314f" x="913.5936" y="168.062683" transform="rotate(-0 913.5936 168.062683)">Output head</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(913.5936 195.266111)">Next-token</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(913.5936 210.523924)">probabilities</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18314f" x="52.704" y="307.44" transform="rotate(-0 52.704 307.44)">10 decoder blocks in total: 8 GDN blocks + 2 full-attention blocks.</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(52.704 331.24864)">GDN uses a fixed-size recurrent state; full-attention state grows with context length.</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(52.704 348.84864)">This sketch describes the 275M model used in the experiment.</text>
+   </g>
+  </g>
+  <g id="text_15">
+   <text style="font-weight: 700; font-size: 23px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18314f" x="43.2" y="24.192" transform="rotate(-0 43.2 24.192)">The 275M Olmicro architecture</text>
+  </g>
+  <g id="text_16">
+   <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #53677f" x="43.2" y="46.368" transform="rotate(-0 43.2 46.368)">A hybrid decoder: four Gated DeltaNet blocks followed by one full-attention block, repeated twice.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pda623279a3">
+   <rect x="32.4" y="68.544" width="1015.2" height="318.528"/>
+  </clipPath>
+ </defs>
+</svg>

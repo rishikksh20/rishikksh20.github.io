@@ -1,0 +1,274 @@
+{
+  "title": "Olmicro 275M: RL fine-tuning through 200 applied updates",
+  "date": "2026-12-04",
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 4060",
+    "nominal_vram_gb": 8
+  },
+  "training": {
+    "applied_updates": 200,
+    "generation_rounds": 500,
+    "skipped_rounds": 300,
+    "questions_per_round": 4,
+    "samples_per_question": 8,
+    "generated_training_answers": 16000,
+    "generated_tokens": 10556470,
+    "sum_logged_round_seconds": 38315.629,
+    "peak_torch_allocated_gib": 1.0135307312011719,
+    "peak_torch_reserved_gib": 1.21484375,
+    "configuration": {
+      "model": "allenai/olmicro-275m-base",
+      "revision": "04437a6ce781aa9fbd3063f74d372cf7e1999c06",
+      "data": "math-full-minus-math500",
+      "reward": "boxed-math",
+      "prompt_mode": "olmicro-math",
+      "device": "cuda",
+      "gpus": 1,
+      "seed": 42,
+      "prompts_per_step": 4,
+      "samples": 8,
+      "max_new_tokens": 1024,
+      "context_length": 4096,
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "objective": "grpo",
+      "clip": 0.2,
+      "zero_on_truncation": false,
+      "rank": 16,
+      "refresh": 8,
+      "min_sketch_tokens": 64,
+      "remainder_bits": 4,
+      "lr": 1e-06,
+      "max_grad_norm": 1.0,
+      "logprob_chunk_size": 32
+    },
+    "checkpoint_generation_rounds": {
+      "50": 154,
+      "100": 302,
+      "150": 397,
+      "200": 500
+    },
+    "reward_windows": [
+      {
+        "first_round": 1,
+        "last_round": 100,
+        "updates": 29,
+        "mean_reward": 0.0125
+      },
+      {
+        "first_round": 101,
+        "last_round": 200,
+        "updates": 39,
+        "mean_reward": 0.021875
+      },
+      {
+        "first_round": 201,
+        "last_round": 300,
+        "updates": 31,
+        "mean_reward": 0.0146875
+      },
+      {
+        "first_round": 301,
+        "last_round": 400,
+        "updates": 52,
+        "mean_reward": 0.0325
+      },
+      {
+        "first_round": 401,
+        "last_round": 500,
+        "updates": 49,
+        "mean_reward": 0.0365625
+      }
+    ]
+  },
+  "dataset": {
+    "raw_rows": 12000,
+    "usable_rows": 11995,
+    "missing_answers_removed": 4,
+    "duplicate_problems_removed": 1,
+    "exact_evaluation_problem_overlap": 0,
+    "source_revision": "1636438eae81f1a7179de613f1c4aa52782b3a18",
+    "raw_sha256": "25677d1623060e59c23dde70ec570fe9f3f1cc9bdead787e1fa592018fb54a94"
+  },
+  "benchmarks": [
+    {
+      "label": "base",
+      "name": "Base",
+      "updates": 0,
+      "greedy_correct": 6,
+      "greedy_accuracy_percent": 1.2,
+      "greedy_questions": 500,
+      "sampled_correct": 41,
+      "sampled_responses": 2000,
+      "sampled_accuracy_percent": 2.0500000000000003,
+      "sampled_ci95_percent": [
+        1.4000000000000001,
+        2.75
+      ],
+      "any4_questions": 37,
+      "any4_percent": 7.3999999999999995,
+      "sampled_capped": 195,
+      "sampled_cap_percent": 9.75,
+      "sampled_mean_tokens": 1291.136,
+      "sampled_median_tokens": 396.0,
+      "greedy_zero_capped_percent": 1.2,
+      "sampled_1024_zero_capped_percent": 2.0,
+      "greedy_summary_sha256": "e1e6ace6a9790b8ecafcfa8039c414ffa76d81125723beb47595268c5cf4f616",
+      "sampled_completions_sha256": "a8eff1fbb4bd0dc465eaee843258cde39bd49ad4034190763c3ac670f1a06350"
+    },
+    {
+      "label": "step50",
+      "name": "Step 50",
+      "updates": 50,
+      "greedy_correct": 18,
+      "greedy_accuracy_percent": 3.5999999999999996,
+      "greedy_questions": 500,
+      "sampled_correct": 43,
+      "sampled_responses": 2000,
+      "sampled_accuracy_percent": 2.15,
+      "sampled_ci95_percent": [
+        1.4500000000000002,
+        2.9499999999999997
+      ],
+      "any4_questions": 35,
+      "any4_percent": 7.000000000000001,
+      "sampled_capped": 181,
+      "sampled_cap_percent": 9.05,
+      "sampled_mean_tokens": 1235.0785,
+      "sampled_median_tokens": 405.0,
+      "greedy_zero_capped_percent": 3.5999999999999996,
+      "sampled_1024_zero_capped_percent": 1.9,
+      "greedy_summary_sha256": "04d6bc68e85542b4a654ad9db5c1e316a979c6e03bdedae02d12df2cb7c53c6d",
+      "sampled_completions_sha256": "08d766978c985d1ac3f33065f227cd7d34aac983fca47489c5c910015f75d35c"
+    },
+    {
+      "label": "step100",
+      "name": "Step 100",
+      "updates": 100,
+      "greedy_correct": 20,
+      "greedy_accuracy_percent": 4.0,
+      "greedy_questions": 500,
+      "sampled_correct": 56,
+      "sampled_responses": 2000,
+      "sampled_accuracy_percent": 2.8000000000000003,
+      "sampled_ci95_percent": [
+        2.0,
+        3.6999999999999997
+      ],
+      "any4_questions": 42,
+      "any4_percent": 8.4,
+      "sampled_capped": 209,
+      "sampled_cap_percent": 10.45,
+      "sampled_mean_tokens": 1403.571,
+      "sampled_median_tokens": 458.0,
+      "greedy_zero_capped_percent": 4.0,
+      "sampled_1024_zero_capped_percent": 2.65,
+      "greedy_summary_sha256": "8cc413211e097cb36aa5e7b798558afc672a0639fbf88322fef9f9c8555b5250",
+      "sampled_completions_sha256": "14f2b9bad2cd71a332a464aa0856929f13072e4d442d7a74faee1f4027495d9a"
+    },
+    {
+      "label": "step150",
+      "name": "Step 150",
+      "updates": 150,
+      "greedy_correct": 21,
+      "greedy_accuracy_percent": 4.2,
+      "greedy_questions": 500,
+      "sampled_correct": 91,
+      "sampled_responses": 2000,
+      "sampled_accuracy_percent": 4.55,
+      "sampled_ci95_percent": [
+        3.45,
+        5.7
+      ],
+      "any4_questions": 69,
+      "any4_percent": 13.8,
+      "sampled_capped": 203,
+      "sampled_cap_percent": 10.15,
+      "sampled_mean_tokens": 1375.633,
+      "sampled_median_tokens": 492.0,
+      "greedy_zero_capped_percent": 4.2,
+      "sampled_1024_zero_capped_percent": 4.15,
+      "greedy_summary_sha256": "5d69009fd58308de8620c9342e5af87a2a951bbc58ad21fd95210a2635155637",
+      "sampled_completions_sha256": "7cf568fc48c04f56ee3b9170f4696a332a1030c99fa0eace203cd915fb3a28bd"
+    },
+    {
+      "label": "step200",
+      "name": "Step 200",
+      "updates": 200,
+      "greedy_correct": 43,
+      "greedy_accuracy_percent": 8.6,
+      "greedy_questions": 500,
+      "sampled_correct": 96,
+      "sampled_responses": 2000,
+      "sampled_accuracy_percent": 4.8,
+      "sampled_ci95_percent": [
+        3.65,
+        6.05
+      ],
+      "any4_questions": 70,
+      "any4_percent": 14.000000000000002,
+      "sampled_capped": 168,
+      "sampled_cap_percent": 8.4,
+      "sampled_mean_tokens": 1193.3705,
+      "sampled_median_tokens": 426.5,
+      "greedy_zero_capped_percent": 8.4,
+      "sampled_1024_zero_capped_percent": 4.65,
+      "greedy_summary_sha256": "33ba67ce7454bfbd3d2bde0078456b54d61fd246c15ff9808dd213cc8775d777",
+      "sampled_completions_sha256": "237339a5f2fc3f9ee0f358a81f54093b3fcfb5acbbbcca0ed3eccff54b40c7f7"
+    }
+  ],
+  "paired_sampled_comparisons_vs_base": [
+    {
+      "model": "step200",
+      "reference": "base",
+      "accuracy_difference": 0.0275,
+      "paired_question_bootstrap_95_ci": [
+        0.0165,
+        0.039
+      ],
+      "questions_with_higher_sampled_score": 58,
+      "questions_with_lower_sampled_score": 19
+    },
+    {
+      "model": "step50",
+      "reference": "base",
+      "accuracy_difference": 0.001,
+      "paired_question_bootstrap_95_ci": [
+        -0.0075,
+        0.0095
+      ],
+      "questions_with_higher_sampled_score": 23,
+      "questions_with_lower_sampled_score": 25
+    },
+    {
+      "model": "step100",
+      "reference": "base",
+      "accuracy_difference": 0.0075,
+      "paired_question_bootstrap_95_ci": [
+        -0.001,
+        0.0165
+      ],
+      "questions_with_higher_sampled_score": 35,
+      "questions_with_lower_sampled_score": 23
+    },
+    {
+      "model": "step150",
+      "reference": "base",
+      "accuracy_difference": 0.025,
+      "paired_question_bootstrap_95_ci": [
+        0.015,
+        0.0355
+      ],
+      "questions_with_higher_sampled_score": 54,
+      "questions_with_lower_sampled_score": 15
+    }
+  ],
+  "validation": {
+    "sampled_responses_regraded": 10000,
+    "all_scores_matched": true
+  },
+  "notes": [
+    "Only five evaluated checkpoints are drawn; no interpolation claim or projection past 200 updates.",
+    "Greedy and sampled evaluations are separate passes with different decoding and scoring settings; their difference does not isolate sampling alone."
+  ]
+}

@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1080pt" height="576pt" viewBox="0 0 1080 576" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-04T15:55:54.657924</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 576 
+L 1080 576 
+L 1080 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 67.932 274.47552 
+L 321.732 274.47552 
+Q 340.0056 274.47552 340.0056 266.2848 
+L 340.0056 152.5248 
+Q 340.0056 144.33408 321.732 144.33408 
+L 67.932 144.33408 
+Q 49.6584 144.33408 49.6584 152.5248 
+L 49.6584 266.2848 
+Q 49.6584 274.47552 67.932 274.47552 
+z
+" clip-path="url(#p34e76ba6aa)" style="fill: #edf5ff; stroke: #cbd8e6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 413.1 274.47552 
+L 666.9 274.47552 
+Q 685.1736 274.47552 685.1736 266.2848 
+L 685.1736 152.5248 
+Q 685.1736 144.33408 666.9 144.33408 
+L 413.1 144.33408 
+Q 394.8264 144.33408 394.8264 152.5248 
+L 394.8264 266.2848 
+Q 394.8264 274.47552 413.1 274.47552 
+z
+" clip-path="url(#p34e76ba6aa)" style="fill: #edf5ff; stroke: #cbd8e6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 758.268 274.47552 
+L 1012.068 274.47552 
+Q 1030.3416 274.47552 1030.3416 266.2848 
+L 1030.3416 152.5248 
+Q 1030.3416 144.33408 1012.068 144.33408 
+L 758.268 144.33408 
+Q 739.9944 144.33408 739.9944 152.5248 
+L 739.9944 266.2848 
+Q 739.9944 274.47552 758.268 274.47552 
+z
+" clip-path="url(#p34e76ba6aa)" style="fill: #edf9f3; stroke: #cbd8e6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 67.932 465.59232 
+L 321.732 465.59232 
+Q 340.0056 465.59232 340.0056 457.4016 
+L 340.0056 343.6416 
+Q 340.0056 335.45088 321.732 335.45088 
+L 67.932 335.45088 
+Q 49.6584 335.45088 49.6584 343.6416 
+L 49.6584 457.4016 
+Q 49.6584 465.59232 67.932 465.59232 
+z
+" clip-path="url(#p34e76ba6aa)" style="fill: #fff6e6; stroke: #cbd8e6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 413.1 465.59232 
+L 666.9 465.59232 
+Q 685.1736 465.59232 685.1736 457.4016 
+L 685.1736 343.6416 
+Q 685.1736 335.45088 666.9 335.45088 
+L 413.1 335.45088 
+Q 394.8264 335.45088 394.8264 343.6416 
+L 394.8264 457.4016 
+Q 394.8264 465.59232 413.1 465.59232 
+z
+" clip-path="url(#p34e76ba6aa)" style="fill: #edf9f3; stroke: #cbd8e6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 758.268 465.59232 
+L 1012.068 465.59232 
+Q 1030.3416 465.59232 1030.3416 457.4016 
+L 1030.3416 343.6416 
+Q 1030.3416 335.45088 1012.068 335.45088 
+L 758.268 335.45088 
+Q 739.9944 335.45088 739.9944 343.6416 
+L 739.9944 457.4016 
+Q 739.9944 465.59232 758.268 465.59232 
+z
+" clip-path="url(#p34e76ba6aa)" style="fill: #fff6e6; stroke: #cbd8e6; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 885.168 471.0528 
+L 885.168 502.9056 
+L 194.832 502.9056 
+L 194.832 471.0528 
+" clip-path="url(#p34e76ba6aa)" style="fill: none; stroke: #9aa9ba; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18314f" x="71.9928" y="177.569325" transform="rotate(-0 71.9928 177.569325)">1. Choose four problems</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(71.9928 213.614044)">Provide problem text and</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(71.9928 229.889044)">the mathematics prompt.</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(71.9928 246.164044)">Gold answers stay with the verifier.</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18314f" x="417.1608" y="177.569325" transform="rotate(-0 417.1608 177.569325)">2. Generate candidate answers</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(417.1608 213.614044)">Sample eight answers per problem.</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(417.1608 229.889044)">Training temperature: 1.0.</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(417.1608 246.164044)">Maximum answer length: 1,024 tokens.</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18314f" x="762.3288" y="177.569325" transform="rotate(-0 762.3288 177.569325)">3. Verify final answers</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(762.3288 214.631231)">Correct boxed answer → 1.</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(762.3288 229.889044)">Incorrect or missing answer → 0.</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(762.3288 246.164044)">The verifier uses the gold answer.</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18314f" x="71.9928" y="368.686125" transform="rotate(-0 71.9928 368.686125)">6. Continue to the next batch</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(71.9928 404.730844)">Use the current policy.</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(71.9928 421.005844)">Checkpoints at 50-update intervals.</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(71.9928 437.280844)">Stop this study at 200 updates.</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18314f" x="417.1608" y="368.686125" transform="rotate(-0 417.1608 368.686125)">5. Apply an ActGRA update</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(417.1608 404.730844)">Optimize the GRPO objective.</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(417.1608 421.005844)">Increment the applied-update counter.</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(417.1608 437.280844)">Refresh the basis every eight updates.</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18314f" x="762.3288" y="368.686125" transform="rotate(-0 762.3288 368.686125)">4. Compare within each group</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(762.3288 404.730844)">Standardize each group's rewards.</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(762.3288 421.005844)">Mixed rewards provide a signal.</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(762.3288 437.280844)">Uniform rewards give zero advantage.</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 344.037649 209.4048 
+Q 366.401982 209.4048 387.089264 209.4048 
+" style="fill: none; stroke: #7186a0; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 382.289264 207.0048 
+L 387.089264 209.4048 
+L 382.289264 211.8048 
+z
+" style="fill: #7186a0; stroke: #7186a0; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 689.205649 209.4048 
+Q 711.569982 209.4048 732.257264 209.4048 
+" style="fill: none; stroke: #7186a0; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 727.457264 207.0048 
+L 732.257264 209.4048 
+L 727.457264 211.8048 
+z
+" style="fill: #7186a0; stroke: #7186a0; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 885.168 279.66382 
+Q 885.168 304.964621 885.168 328.588371 
+" style="fill: none; stroke: #7186a0; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 887.568 323.788371 
+L 885.168 328.588371 
+L 882.768 323.788371 
+z
+" style="fill: #7186a0; stroke: #7186a0; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 730.890316 400.5216 
+Q 712.586708 400.5216 695.96015 400.5216 
+" style="fill: none; stroke: #7186a0; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 700.76015 402.9216 
+L 695.96015 400.5216 
+L 700.76015 398.1216 
+z
+" style="fill: #7186a0; stroke: #7186a0; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 385.722316 400.5216 
+Q 367.418708 400.5216 350.79215 400.5216 
+" style="fill: none; stroke: #7186a0; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 355.59215 402.9216 
+L 350.79215 400.5216 
+L 355.59215 398.1216 
+z
+" style="fill: #7186a0; stroke: #7186a0; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 194.832 330.26258 
+Q 194.832 304.961779 194.832 281.338029 
+" style="fill: none; stroke: #7186a0; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 192.432 286.138029 
+L 194.832 281.338029 
+L 197.232 286.138029 
+z
+" style="fill: #7186a0; stroke: #7186a0; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 194.832 482.699869 
+Q 194.832 475.599636 194.832 470.176453 
+" style="fill: none; stroke: #9aa9ba; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 192.432 474.976453 
+L 194.832 470.176453 
+L 197.232 474.976453 
+z
+" style="fill: #9aa9ba; stroke: #9aa9ba; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #53677f" x="540" y="527.9328" transform="rotate(-0 540 527.9328)">If all four groups are uniform, skip the weight update and continue with the next batch.</text>
+   </g>
+  </g>
+  <g id="text_14">
+   <text style="font-weight: 700; font-size: 23px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18314f" x="43.2" y="34.56" transform="rotate(-0 43.2 34.56)">GRPO: learn from answer correctness</text>
+  </g>
+  <g id="text_15">
+   <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #53677f" x="43.2" y="66.24" transform="rotate(-0 43.2 66.24)">Each generation round uses 4 problems × 8 candidate answers = 32 answers.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p34e76ba6aa">
+   <rect x="32.4" y="97.92" width="1015.2" height="455.04"/>
+  </clipPath>
+ </defs>
+</svg>

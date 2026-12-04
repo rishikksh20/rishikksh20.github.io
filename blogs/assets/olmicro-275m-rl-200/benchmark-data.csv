@@ -1,0 +1,6 @@
+name,updates,greedy_correct,greedy_accuracy_percent,sampled_correct,sampled_accuracy_percent,any4_questions,any4_percent,sampled_capped,sampled_cap_percent,sampled_mean_tokens,greedy_zero_capped_percent,sampled_1024_zero_capped_percent
+Base,0,6,1.2,41,2.0500000000000003,37,7.3999999999999995,195,9.75,1291.136,1.2,2.0
+Step 50,50,18,3.5999999999999996,43,2.15,35,7.000000000000001,181,9.05,1235.0785,3.5999999999999996,1.9
+Step 100,100,20,4.0,56,2.8000000000000003,42,8.4,209,10.45,1403.571,4.0,2.65
+Step 150,150,21,4.2,91,4.55,69,13.8,203,10.15,1375.633,4.2,4.15
+Step 200,200,43,8.6,96,4.8,70,14.000000000000002,168,8.4,1193.3705,8.4,4.65

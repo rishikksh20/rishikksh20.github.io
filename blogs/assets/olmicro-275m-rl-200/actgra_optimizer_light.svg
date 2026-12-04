@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1152pt" height="612pt" viewBox="0 0 1152 612" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-04T15:55:54.900244</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 612 
+L 1152 612 
+L 1152 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 61.632 296.46504 
+L 276.04224 296.46504 
+Q 295.53408 296.46504 295.53408 287.7624 
+L 295.53408 157.2228 
+Q 295.53408 148.52016 276.04224 148.52016 
+L 61.632 148.52016 
+Q 42.14016 148.52016 42.14016 157.2228 
+L 42.14016 287.7624 
+Q 42.14016 296.46504 61.632 296.46504 
+z
+" clip-path="url(#p12743c99e1)" style="fill: #edf5ff; stroke: #cbd8e6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 331.26912 296.46504 
+L 545.67936 296.46504 
+Q 565.1712 296.46504 565.1712 287.7624 
+L 565.1712 157.2228 
+Q 565.1712 148.52016 545.67936 148.52016 
+L 331.26912 148.52016 
+Q 311.77728 148.52016 311.77728 157.2228 
+L 311.77728 287.7624 
+Q 311.77728 296.46504 331.26912 296.46504 
+z
+" clip-path="url(#p12743c99e1)" style="fill: #edf5ff; stroke: #cbd8e6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 600.90624 296.46504 
+L 815.31648 296.46504 
+Q 834.80832 296.46504 834.80832 287.7624 
+L 834.80832 157.2228 
+Q 834.80832 148.52016 815.31648 148.52016 
+L 600.90624 148.52016 
+Q 581.4144 148.52016 581.4144 157.2228 
+L 581.4144 287.7624 
+Q 581.4144 296.46504 600.90624 296.46504 
+z
+" clip-path="url(#p12743c99e1)" style="fill: #edf5ff; stroke: #cbd8e6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 870.54336 296.46504 
+L 1084.9536 296.46504 
+Q 1104.44544 296.46504 1104.44544 287.7624 
+L 1104.44544 157.2228 
+Q 1104.44544 148.52016 1084.9536 148.52016 
+L 870.54336 148.52016 
+Q 851.05152 148.52016 851.05152 157.2228 
+L 851.05152 287.7624 
+Q 851.05152 296.46504 870.54336 296.46504 
+z
+" clip-path="url(#p12743c99e1)" style="fill: #edf5ff; stroke: #cbd8e6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 72.4608 509.19624 
+L 364.8384 509.19624 
+Q 384.33024 509.19624 384.33024 500.4936 
+L 384.33024 374.7888 
+Q 384.33024 366.08616 364.8384 366.08616 
+L 72.4608 366.08616 
+Q 52.96896 366.08616 52.96896 374.7888 
+L 52.96896 500.4936 
+Q 52.96896 509.19624 72.4608 509.19624 
+z
+" clip-path="url(#p12743c99e1)" style="fill: #edf9f3; stroke: #cbd8e6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 429.8112 509.19624 
+L 722.1888 509.19624 
+Q 741.68064 509.19624 741.68064 500.4936 
+L 741.68064 374.7888 
+Q 741.68064 366.08616 722.1888 366.08616 
+L 429.8112 366.08616 
+Q 410.31936 366.08616 410.31936 374.7888 
+L 410.31936 500.4936 
+Q 410.31936 509.19624 429.8112 509.19624 
+z
+" clip-path="url(#p12743c99e1)" style="fill: #fff6e6; stroke: #cbd8e6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 787.1616 509.19624 
+L 1079.5392 509.19624 
+Q 1099.03104 509.19624 1099.03104 500.4936 
+L 1099.03104 374.7888 
+Q 1099.03104 366.08616 1079.5392 366.08616 
+L 787.1616 366.08616 
+Q 767.66976 366.08616 767.66976 374.7888 
+L 767.66976 500.4936 
+Q 767.66976 509.19624 787.1616 509.19624 
+z
+" clip-path="url(#p12743c99e1)" style="fill: #edf9f3; stroke: #cbd8e6; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 976.6656 302.2668 
+L 976.6656 336.1104 
+L 218.6496 336.1104 
+" clip-path="url(#p12743c99e1)" style="fill: none; stroke: #7186a0; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18314f" x="65.96352" y="182.502881" transform="rotate(-0 65.96352 182.502881)">Observe activations X</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(65.96352 221.440444)">Capture representative layer inputs.</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(65.96352 238.732631)">Build a randomized activation sketch.</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(65.96352 253.990444)">Minimum sketch budget: 64 tokens.</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 301.867976 222.4926 
+Q 303.655972 222.4926 303.766917 222.4926 
+" style="fill: none; stroke: #7186a0; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 298.966917 220.0926 
+L 303.766917 222.4926 
+L 298.966917 224.8926 
+z
+" style="fill: #7186a0; stroke: #7186a0; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18314f" x="335.60064" y="182.502881" transform="rotate(-0 335.60064 182.502881)">Fit an activation basis Q</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(335.60064 221.440444)">QR gives the basis directions.</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(335.60064 238.732631)">Rank r = 16.</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(335.60064 253.990444)">Refresh every eight applied updates.</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 571.505096 222.4926 
+Q 573.293092 222.4926 573.404037 222.4926 
+" style="fill: none; stroke: #7186a0; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 568.604037 220.0926 
+L 573.404037 222.4926 
+L 568.604037 224.8926 
+z
+" style="fill: #7186a0; stroke: #7186a0; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18314f" x="605.23776" y="182.502881" transform="rotate(-0 605.23776 182.502881)">Accumulate projected gradients</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(605.23776 221.839936)">S = dYᵀ(XQᵀ)</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(605.23776 237.715444)">Shape: output width × 16.</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(605.23776 253.990444)">No full matrix-gradient buffer.</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 841.142216 222.4926 
+Q 842.930212 222.4926 843.041157 222.4926 
+" style="fill: none; stroke: #7186a0; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 838.241157 220.0926 
+L 843.041157 222.4926 
+L 838.241157 224.8926 
+z
+" style="fill: #7186a0; stroke: #7186a0; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18314f" x="874.87488" y="182.502881" transform="rotate(-0 874.87488 182.502881)">Compute an adaptive update</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(874.87488 221.440444)">BF16 projected momentum.</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(874.87488 238.732631)">FP32 row-wise second moment.</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(874.87488 253.990444)">Learning rate: 1e−6.</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 218.6496 338.113195 
+Q 218.6496 349.406484 218.6496 359.022723 
+" style="fill: none; stroke: #7186a0; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 221.0496 354.222723 
+L 218.6496 359.022723 
+L 216.2496 354.222723 
+z
+" style="fill: #7186a0; stroke: #7186a0; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18314f" x="76.79232" y="400.828725" transform="rotate(-0 76.79232 400.828725)">Lift and apply the update</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(76.79232 439.006444)">ΔW = UQ updates the original matrix.</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(76.79232 455.281444)">Basis changes allow new directions.</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(76.79232 471.556444)">Embedding and output head stay fixed.</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18314f" x="434.14272" y="400.828725" transform="rotate(-0 434.14272 400.828725)">Preserve tiny BF16 updates</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(434.14272 439.006444)">Four-bit residuals carry rounding error</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(434.14272 455.281444)">across updates. The model weights</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(434.14272 472.573631)">remain BF16.</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18314f" x="791.49312" y="400.448803" transform="rotate(-0 791.49312 400.448803)">Handle small parameters directly</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(791.49312 439.006444)">Norms, biases and depthwise convolutions</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(791.49312 455.281444)">use FP32 master parameters and</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #53677f" transform="translate(791.49312 471.556444)">AdamW state, with zero weight decay.</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 393.911719 437.6412 
+Q 397.323316 437.6412 399.057863 437.6412 
+" style="fill: none; stroke: #7186a0; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 394.257863 435.2412 
+L 399.057863 437.6412 
+L 394.257863 440.0412 
+z
+" style="fill: #7186a0; stroke: #7186a0; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18314f" x="61.632" y="556.0938" transform="rotate(-0 61.632 556.0938)">Observed full math run: 1 × RTX 4060 (8 GB), approximately 1.01 GiB peak Torch allocated memory.</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #53677f" x="61.632" y="585.1026" transform="rotate(-0 61.632 585.1026)">Torch counters exclude some device/runtime overhead and other processes. Four-bit residual storage is separate from model-weight precision.</text>
+   </g>
+  </g>
+  <g id="text_17">
+   <text style="font-weight: 700; font-size: 23px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18314f" x="46.08" y="36.72" transform="rotate(-0 46.08 36.72)">ActGRA: smaller gradient and optimizer state</text>
+  </g>
+  <g id="text_18">
+   <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #53677f" x="46.08" y="70.38" transform="rotate(-0 46.08 70.38)">Project decoder-matrix gradients into a rank-16 activation basis, then update the original BF16 weights.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p12743c99e1">
+   <rect x="34.56" y="104.04" width="1082.88" height="483.48"/>
+  </clipPath>
+ </defs>
+</svg>
