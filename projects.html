@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Projects — Rishikesh</title>
+  <meta name="description" content="Rishikesh’s open-source projects in speech, vision, efficient language models, GPU programming and AI agents."/>
+  <meta name="theme-color" content="#f6f5ef"/>
+  <meta name="color-scheme" content="light dark"/>
+  <link rel="canonical" href="https://rishikksh20.github.io/projects.html"/>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml"/>
+  <link rel="stylesheet" href="assets/theme.css"/>
+  <link rel="stylesheet" href="assets/portfolio.css"/>
+  <script src="assets/theme.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="page" id="top">
+  <aside class="profile" aria-label="Profile and navigation">
+    <div class="identity">
+      <img class="portrait" src="assets/rishikesh.jpg" width="144" height="144" alt="Rishikesh"/>
+      <a class="name" href="index.html">Rishikesh</a>
+      <p class="role">AI Research Engineer</p>
+    </div>
+    <nav class="navigation" aria-label="Project navigation">
+      <a href="index.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>Portfolio</a>
+      <a href="#top-projects"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.9 5.9 6.5 1-4.7 4.5 1.1 6.5-5.8-3-5.8 3 1.1-6.5-4.7-4.5 6.5-1Z"/></svg>Top Open Projects</a>
+      <a href="#exploring"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6m-5 0v7L4 20q-.5 1 1 1h14q1.5 0 1-1l-6-10V3M8 14h8"/></svg>Architecture and Inference</a>
+      <a href="#audio"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4m4-8v12m5-15v18m5-15v12m4-8v4"/></svg>Audio</a>
+      <a href="#vision"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>Vision</a>
+      <a href="#contributions"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="5" r="2.5"/><path d="M6 8v8m12-8c0 7-12 2-12 8"/></svg>Contributions</a>
+      <a href="#applied"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 8l10 5 10-5-10-5ZM2 12l10 5 10-5M2 16l10 5 10-5"/></svg>Applied AI systems</a>
+    </nav>
+  </aside>
+
+  <main id="main">
+    <header>
+      <div class="about-heading">
+        <h1>Projects<span aria-hidden="true">.</span></h1>
+        <button class="theme-toggle" type="button" hidden></button>
+      </div>
+      <p class="tagline">Open-source models, training tools and applied AI systems.</p>
+    </header>
+
+    <section id="top-projects" aria-labelledby="top-projects-title">
+      <div class="section-heading">
+        <h2 id="top-projects-title">Top Open Projects</h2>
+        <a href="https://github.com/rishikksh20?tab=repositories">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+      <article class="project">
+        <h3><a href="https://github.com/rishikksh20/ViViT-pytorch">ViViT <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+        <p>A PyTorch implementation of the video transformer encoder that separates spatial and temporal attention. Work in progress.</p>
+      </article>
+      <article class="project">
+        <h3><a href="https://github.com/rishikksh20/ResUnet">ResUNet / ResUNet++ <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+        <p>Residual U-Net models for road extraction and semantic segmentation, with preprocessing and training code. No longer maintained.</p>
+      </article>
+      <article class="project">
+        <h3><a href="https://github.com/rishikksh20/VocGAN">VocGAN <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+        <p>A neural vocoder that uses a MelGAN discriminator to reduce training overhead. Includes checkpoints and audio samples.</p>
+      </article>
+      <article class="project">
+        <h3><a href="https://github.com/rishikksh20/iSTFTNet-pytorch">iSTFTNet <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+        <p>An experimental vocoder that combines learned upsampling with an inverse Fourier transform to turn mel spectrograms into speech.</p>
+      </article>
+      <article class="project">
+        <h3><a href="https://github.com/rishikksh20/FNet-pytorch">FNet <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+        <p>A PyTorch implementation that uses Fourier transforms to mix tokens in place of self-attention.</p>
+      </article>
+    </section>
+
+    <section id="exploring" aria-labelledby="exploring-title">
+      <h2 id="exploring-title">Architecture and Inference</h2>
+      <p class="project-intro">Efficient language models, GPU kernels and tools for training agents.</p>
+      <article class="project">
+        <p class="project-meta">State-space models</p>
+        <h3><a href="https://github.com/rishikksh20/mamba3-pytorch">Mamba-3 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+        <p>A PyTorch reference implementation with SISO and MIMO recurrence, trapezoidal discretization, rotary state updates and cached decoding.</p>
+      </article>
+      <article class="project">
+        <p class="project-meta">Hybrid language models</p>
+        <h3><a href="https://github.com/rishikksh20/lfm25-pytorch">LFM2.5 2.6B <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+        <p>A hybrid of convolution and attention blocks that loads official checkpoints and supports KV caching and optional Triton inference kernels.</p>
+      </article>
+      <article class="project">
+        <p class="project-meta">GPU programming</p>
+        <h3><a href="https://github.com/rishikksh20/triton-kernel-python">Triton Kernel Tutorials <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+        <p>31 tutorials covering tiled matrix multiplication (GEMM), normalization, attention, quantization and inference techniques.</p>
+      </article>
+      <article class="project">
+        <p class="project-meta">Research infrastructure</p>
+        <h3><a href="https://github.com/rishikksh20/rl-env-harness-training">Coding Agent RL Lab <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+        <p>Sandboxed code-repair environments with correctness rewards, model rollouts and optional TRL and GRPO integration.</p>
+      </article>
+      <p class="also-exploring">I’m also exploring <a href="https://github.com/rishikksh20/qwen3-5-playground">Qwen3.5</a>, <a href="https://github.com/rishikksh20/gemma3-270m-playground">Gemma 3</a> and <a href="https://github.com/rishikksh20/SoundStorm-pytorch">SoundStorm</a>.</p>
+    </section>
+
+    <section id="audio" aria-labelledby="audio-title">
+      <h2 id="audio-title">Audio</h2>
+      <p class="project-intro">Speech synthesis, neural codecs, vocoders and audio enhancement.</p>
+      <article class="project">
+        <h3><a href="https://github.com/rishikksh20/voxtral-codec-pytoch">Voxtral Codec <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+        <p>A neural codec that converts 24 kHz mono speech into discrete codes for text-to-speech training. It encodes speech content and acoustic detail separately.</p>
+      </article>
+      <article class="project">
+        <h3><a href="https://github.com/rishikksh20/FastSpeech2">FastSpeech2 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+        <p>An experimental text-to-speech model built on ESPnet. It predicts phoneme duration, pitch and energy, then uses MelGAN to turn the resulting spectrogram into speech.</p>
+      </article>
+      <article class="project">
+        <h3><a href="https://github.com/rishikksh20/NU-Wave-pytorch">NU-Wave <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+        <p>A diffusion model that restores high-frequency detail when upsampling audio. Includes scripts for training and inference.</p>
+      </article>
+      <article class="project">
+        <h3><a href="https://github.com/rishikksh20/ResGrad-pytorch">ResGrad <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+        <p>A diffusion model that learns to correct errors in mel spectrograms predicted by FastSpeech2. It adds the correction before the vocoder generates audio.</p>
+      </article>
+      <article class="project">
+        <h3><a href="https://github.com/rishikksh20/HiFiplusplus-pytorch">HiFi++ <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+        <p>A PyTorch implementation of the HiFi++ vocoder. It combines waveform and spectrogram processing to synthesize speech from mel spectrograms.</p>
+      </article>
+      <article class="project">
+        <h3><a href="https://github.com/rishikksh20/Fre-GAN-pytorch">Fre-GAN <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+        <p>A neural vocoder that learns to preserve frequency detail as it generates audio. During training, discriminators examine the waveform at multiple scales and periods.</p>
+      </article>
+      <article class="project">
+        <h3><a href="https://github.com/rishikksh20/UnivNet-pytorch">UnivNet <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+        <p>A vocoder that generates speech waveforms from mel spectrograms. Its discriminators compare real and generated audio using spectrograms at several resolutions.</p>
+      </article>
+      <article class="project">
+        <h3><a href="https://github.com/rishikksh20/hifigan-denoiser">HiFi-GAN Denoiser <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+        <p>A speech enhancement model that uses learned speech features and adversarial training to reduce background noise and room reverberation.</p>
+      </article>
+    </section>
+
+    <section id="vision" aria-labelledby="vision-title">
+      <h2 id="vision-title">Vision</h2>
+      <p class="project-intro">Image classification, self-supervised learning and attention mechanisms.</p>
+      <article class="project">
+        <h3><a href="https://github.com/rishikksh20/convolution-vision-transformers">CvT <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+        <p>An image classifier that uses convolutions to embed image patches and project features for attention, preserving local spatial information.</p>
+      </article>
+      <article class="project">
+        <h3><a href="https://github.com/rishikksh20/LocalViT-pytorch">LocalViT <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+        <p>A vision transformer that adds depthwise convolutions to its feed-forward layers so neighboring image patches can exchange information.</p>
+      </article>
+      <article class="project">
+        <h3><a href="https://github.com/rishikksh20/CoaT-pytorch">CoaT <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+        <p>An image transformer that combines convolution and attention across multiple feature scales. Includes CoaT-Lite and a variant with parallel branches.</p>
+      </article>
+      <article class="project">
+        <h3><a href="https://github.com/rishikksh20/SiT-pytorch">SiT <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+        <p>A self-supervised vision transformer that learns from unlabeled images through rotation prediction, contrastive learning and image reconstruction.</p>
+      </article>
+      <article class="project">
+        <h3><a href="https://github.com/rishikksh20/MLP-Mixer-pytorch">MLP-Mixer <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+        <p>An image classifier built from multilayer perceptrons. Alternating layers mix information across image patches and across feature channels.</p>
+      </article>
+      <article class="project">
+        <h3><a href="https://github.com/rishikksh20/CrossViT-pytorch">CrossViT <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+        <p>A vision transformer that processes small and large image patches in separate branches. Cross-attention lets the branches share information for classification.</p>
+      </article>
+      <article class="project">
+        <h3><a href="https://github.com/rishikksh20/rectified-linear-attention">Rectified Linear Attention <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+        <p>A PyTorch implementation of sparse attention that applies ReLU to attention scores, giving zero weight to tokens with negative scores.</p>
+      </article>
+    </section>
+
+    <section id="contributions" aria-labelledby="contributions-title">
+      <h2 id="contributions-title">Open Source Contributions</h2>
+      <article class="project">
+        <h3><a href="https://github.com/yangdongchao/AcademiCodec">AcademiCodec <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+        <ul class="contributions">
+          <li>Implemented HiFi-Codec.</li>
+        </ul>
+      </article>
+      <article class="project">
+        <h3><a href="https://github.com/coqui-ai/TTS">Coqui TTS <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+        <ul class="contributions">
+          <li>Implemented HiFi-GAN with @erogol · <a href="https://github.com/coqui-ai/TTS/releases/tag/v0.0.12">v0.0.12</a></li>
+          <li>Implemented the UnivNet GAN vocoder · <a href="https://github.com/coqui-ai/TTS/releases/tag/v0.1.0">v0.1.0</a></li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="applied" aria-labelledby="applied-title">
+      <h2 id="applied-title">Applied AI systems</h2>
+      <p class="project-intro">Taking models into real conversations and workflows.</p>
+      <article class="project">
+        <p class="project-meta">AI consultant · Completed six-month engagement</p>
+        <h3><a href="https://github.com/myclone-dev/myclone">MyClone <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+        <p>I developed voice and backend features for real-time digital personas, including streaming conversations, persona-aware retrieval, document ingestion and persistent memory.</p>
+        <p>Moving from 1,536 to 512 embedding dimensions cut vector storage to roughly <strong>one third</strong> of its original size and helped reduce voice chat latency by <strong>15–20%</strong>.</p>
+        <p class="project-meta">LiveKit · LlamaIndex · FastAPI · PostgreSQL / pgvector</p>
+      </article>
+      <article class="project">
+        <h3><a href="https://github.com/rishikksh20/nexus-code-agent">Nexus Code Agent <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+        <p>An experimental coding-agent runtime with MCP, sub-agents, tools, persistent sessions, context compaction and sandboxed execution.</p>
+      </article>
+      <article class="project">
+        <h3><a href="https://github.com/rishikksh20/voice-ai-agent-basic">Voice AI Agent <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+        <p>A Pipecat demo connecting Twilio calls, browser WebRTC and text chat through a shared pipeline for speech recognition, language generation and speech synthesis.</p>
+      </article>
+    </section>
+
+    <footer>
+      <span>© <span id="year">2026</span> Rishikesh</span>
+      <a href="index.html">Portfolio</a>
+      <a href="blogs/index.html">Blog</a>
+      <a href="docs/Rishikesh_Resume.pdf">Resume PDF</a>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+  </main>
+</div>
+<script src="assets/navigation.js"></script>
+</body>
+</html>

@@ -70,9 +70,11 @@ Live GitHub API counts matched the user-supplied October 18, 2026 snapshot exact
 - **Coding Agent RL Lab** — stateful code-repair environment with immutable tasks,4tools(list/read/patch/tests), frozen source, independent binary correctness grading, Docker resource/network sandbox; CPU Transformers rollouts/heldout evaluation; optional native TRL GRPO + LoRA/full training integration, evidence/checkpoint auditing and OpenCode/custom MCP bridge.1star/0forks. [README](https://github.com/rishikksh20/rl-env-harness-training/blob/master/README.md)
   - Latest Phase4status(Oct16) reports183regression tests passing, genuine LFM2.5-350M model probe and capacity measurement,4genuine heldout attempts with0verified successes. Fixture integration exercises real TRL/optimizer/checkpoint mechanics, but informative pretrained learning/update and genuine checkpoint improvement remain open. Describe **research infrastructure**, never demonstrated RL model improvement. [Status](https://github.com/rishikksh20/rl-env-harness-training/blob/master/docs/PHASE_4_STATUS.md)
 
-## Verifiable external contribution
+## Open Source Contributions
 
-- **AcademiCodec/HiFi-Codec** — [PR#8 “Remove minor bugs from HiFi-Codec code”](https://github.com/yangdongchao/AcademiCodec/pull/8) authored by rishikksh20 and **merged**. Changes include missing MelSpectrogram import, handling input tensor shape in encode, and adding required module files with upstream attribution. Correct portfolio copy: “Contributed merged bug fixes to the AcademiCodec HiFi-Codec implementation.” Distinguish contribution from repository/paper authorship.
+- **[AcademiCodec](https://github.com/yangdongchao/AcademiCodec)** — Rishikesh reports implementing HiFi-Codec. [PR #8](https://github.com/yangdongchao/AcademiCodec/pull/8) documents additional bug fixes.
+
+- **[Coqui TTS](https://github.com/coqui-ai/TTS)** — [v0.0.12](https://github.com/coqui-ai/TTS/releases/tag/v0.0.12) credits @rishikksh20 and @erogol for the initial HiFi-GAN implementation. [v0.1.0](https://github.com/coqui-ai/TTS/releases/tag/v0.1.0) credits @rishikksh20 for the UnivNet GAN vocoder. See also the [project roadmap](https://github.com/coqui-ai/TTS/issues/378) and [PR #16](https://github.com/coqui-ai/TTS/pull/16).
 
 ## Editorial recommendations
 

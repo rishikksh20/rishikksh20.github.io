@@ -34,7 +34,7 @@
         <a href="#about"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.7"/><path d="M4.5 21a7.5 7.5 0 0115 0"/></svg>About</a>
         <a href="#blog"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/></svg>Blog</a>
         <a href="#experience"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M8 7V5q0-2 2-2h4q2 0 2 2v2M2 12q10 4 20 0M12 13v3"/></svg>Experience</a>
-        <a href="#research"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7a2 2 0 012-2h5l2 3h7a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2Z"/></svg>Selected Project</a>
+        <a href="projects.html" data-section="research"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7a2 2 0 012-2h5l2 3h7a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2Z"/></svg>Open Projects</a>
         <a href="#publications"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18H5zM9 7h6M9 11h6M9 15h4"/></svg>Publications</a>
         <a href="#education"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M1.5 9 12 4l10.5 5L12 14 1.5 9ZM5 11v5q7 6 14 0v-5M22 9v8"/></svg>Education</a>
         <a href="#technical-skills"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7-5 5 5 5m10 0 5-5-5-5M14 4l-4 16"/></svg>Technical Skills</a>
@@ -123,8 +123,8 @@
 
     <section id="research" aria-labelledby="research-title">
       <div class="section-heading">
-        <h2 id="research-title">Selected Project</h2>
-        <a href="https://github.com/rishikksh20?tab=repositories">All projects <span aria-hidden="true">↗</span></a>
+        <h2 id="research-title">Open Projects</h2>
+        <a href="projects.html">All projects <span aria-hidden="true">→</span></a>
       </div>
       <article class="project">
         <h3><a href="https://github.com/rishikksh20/ViViT-pytorch">ViViT <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
@@ -206,31 +206,12 @@
     <footer>
       <span>© <span id="year">2026</span> Rishikesh</span>
       <a href="https://x.com/ai_rishikesh">X ↗</a>
+      <a href="projects.html">Projects</a>
       <a href="resume.html">Detailed CV</a>
       <a href="docs/portfolio-sources.md">Sources</a>
     </footer>
   </main>
 </div>
-<script>
-  document.getElementById('year').textContent = new Date().getFullYear();
-  const links = [...document.querySelectorAll('.navigation a')];
-  const sections = links.map(link => document.querySelector(link.hash));
-  function markSection() {
-    const atEnd = scrollY + innerHeight >= document.documentElement.scrollHeight - 2;
-    // Lower sections can share the same scroll position on tall screens.
-    const target = sections.find(section => '#' + section.id === location.hash);
-    const active = atEnd ? (target && target.getBoundingClientRect().top >= 0 ? target : sections.at(-1)) :
-      sections.findLast(section => section.getBoundingClientRect().top <= 100) || sections[0];
-    for (const link of links) {
-      if (link.hash === '#' + active.id) link.setAttribute('aria-current', 'location');
-      else link.removeAttribute('aria-current');
-    }
-  }
-  addEventListener('scroll', markSection, { passive: true });
-  addEventListener('resize', markSection);
-  addEventListener('pageshow', markSection);
-  addEventListener('hashchange', markSection);
-  markSection();
-</script>
+<script src="assets/navigation.js"></script>
 </body>
 </html>
