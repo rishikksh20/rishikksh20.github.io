@@ -4,7 +4,7 @@ Collected and reviewed on **18 October 2026** before the portfolio update.
 
 ## Personal and professional sources
 
-- [Original résumé](Rishikesh_Resume.docx): name, New Delhi location, email/phone, employment history and responsibilities, performance figures, skills, education and languages.
+- [Résumé (PDF)](Rishikesh_Resume.pdf): name, New Delhi location, email/phone, employment history and responsibilities, performance figures, skills, education and languages.
 - [ABOUTME.md](../ABOUTME.md): research interests, founder role, former MyClone consulting work, project inventory and public contact links.
 - User-supplied GitHub portfolio review in the task: dated project engagement snapshot and technical summaries, cross-checked against GitHub metadata and READMEs below.
 - [Public GitHub profile](https://github.com/rishikksh20): public repository links, Dubpro affiliation, New Delhi location and X account.
@@ -13,7 +13,7 @@ The résumé reports 10+ years in software, including 8+ years in AI; ABOUTME us
 
 ## Attribution of results
 
-MyClone's embedding migration (1,536→512 dimensions), approximately 3× lower vector storage, 2–2.5× faster retrieval and 15–20% lower voice-chat latency, plus Dubpro's approximately 2× dubbing improvement, are reported in the supplied résumé. They were not independently benchmarked in this review. No missing calendar dates, publications, awards, citations or customer deployments were inferred. An unverified LinkedIn URL from the old website was removed.
+MyClone's embedding migration (1,536→512 dimensions), approximately 3× lower vector storage, 2–2.5× faster retrieval and 15–20% lower voice-chat latency, plus Dubpro's approximately 2× dubbing improvement, are reported in the supplied résumé. They were not independently benchmarked in this review. No missing calendar dates, publications, awards, citations or customer deployments were inferred. The [LinkedIn profile](https://www.linkedin.com/in/rishikeshkumar) was subsequently verified through [Dubpro’s employee listing](https://in.linkedin.com/company/dubpro).
 
 Repository stars and forks are a dated measure of community interest. They do not establish citation counts, production adoption or benchmark superiority. Paper implementations credit the original research and code references through their linked repositories.
 

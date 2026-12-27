@@ -4,7 +4,7 @@
 
 New Delhi, India · [rishikksh20@gmail.com](mailto:rishikksh20@gmail.com) · +91 96501 84220
 
-[Portfolio](https://rishikksh20.github.io/) · [GitHub](https://github.com/rishikksh20) · [X / @ai_rishikesh](https://twitter.com/ai_rishikesh) · [Printable CV](https://rishikksh20.github.io/resume.html) · [Original résumé](docs/Rishikesh_Resume.docx)
+[Portfolio](https://rishikksh20.github.io/) · [GitHub](https://github.com/rishikksh20) · [X / @ai_rishikesh](https://twitter.com/ai_rishikesh) · [Printable CV](https://rishikksh20.github.io/resume.html) · [Résumé (PDF)](docs/Rishikesh_Resume.pdf)
 
 ## Professional summary
 
@@ -287,6 +287,6 @@ Open to research collaborations and engineering problems involving voice AI, eff
 
 ## Sources & scope
 
-This profile combines the [supplied résumé](docs/Rishikesh_Resume.docx), [brief biography](ABOUTME.md), project repositories, and the user's GitHub review dated **October 18, 2026**. Exact calendar dates for the MyClone engagement were not provided. Model performance observations are repository-reported. Paper authorship, publication records, independent benchmark validation, and production adoption are not inferred from implementations or engagement counts.
+This profile combines the [supplied résumé](docs/Rishikesh_Resume.pdf), [brief biography](ABOUTME.md), project repositories, and the user's GitHub review dated **October 18, 2026**. Exact calendar dates for the MyClone engagement were not provided. Model performance observations are repository-reported. Paper authorship, publication records, independent benchmark validation, and production adoption are not inferred from implementations or engagement counts.
 
 See [portfolio source notes](docs/portfolio-sources.md) for the collection record and claim boundaries.
