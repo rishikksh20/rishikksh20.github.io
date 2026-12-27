@@ -1,7 +1,6 @@
 // Apply the preference before the page is painted, even on a return visit.
 (() => {
   const root = document.documentElement;
-  const system = matchMedia('(prefers-color-scheme: dark)');
   let choice;
   function restoreTheme() {
     try {
@@ -11,7 +10,7 @@
   }
 
   function applyTheme() {
-    const dark = choice ? choice === 'dark' : system.matches;
+    const dark = choice === 'dark';
     root.dataset.theme = dark ? 'dark' : 'light';
     const button = document.querySelector('.theme-toggle');
     if (button) {
@@ -27,7 +26,6 @@
   window.addEventListener('pageshow', event => {
     if (event.persisted) restoreTheme();
   });
-  system.addEventListener('change', applyTheme);
   window.addEventListener('storage', event => {
     if (event.key === 'theme') {
       choice = event.newValue;
