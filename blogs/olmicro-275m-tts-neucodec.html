@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teaching Olmicro-275M to speak — Rishikesh</title>
+  <link rel="canonical" href="https://rishikksh20.github.io/blogs/olmicro-275m-tts-neucodec.html">
+  <meta name="description" content="How Olmicro-275M became an English text-to-speech model with NeuCodec. Explore the architecture, listen to 62 training previews and see where the first 80,000 steps fell short.">
+  <meta name="author" content="Rishikesh">
+  <meta name="theme-color" content="#fbfaf6">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Teaching Olmicro-275M to speak">
+  <meta property="og:description" content="Inside a small language model’s first 80,000 steps of speech synthesis. With original audio, prompt diagrams and checkpoint comparisons.">
+  <meta property="og:site_name" content="Rishikesh">
+  <meta property="og:url" content="https://rishikksh20.github.io/blogs/olmicro-275m-tts-neucodec.html">
+  <meta property="og:image" content="https://rishikksh20.github.io/blogs/assets/olmicro-275m-tts-neucodec/voice.png">
+  <link rel="icon" href="assets/olmicro-275m-tts-neucodec/signal.svg">
+  <link rel="stylesheet" href="assets/olmicro-275m-tts-neucodec/style.css">
+  <script src="../assets/theme.js"></script>
+  <script src="assets/olmicro-275m-tts-neucodec/data/recordings.js" defer></script>
+  <script src="assets/olmicro-275m-tts-neucodec/article.js" defer></script>
+</head>
+<body id="top">
+  <a href="#overview" class="skip">Skip to article</a>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M20.9 13.35A9 9 0 0 1 10.65 3.1 9 9 0 1 0 20.9 13.35Z"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M17.66 6.34l1.41-1.41M4.93 19.07l1.41-1.41"/></symbol>
+    <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.3"/><path d="M12 6.5v6l3.5 2"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M6 4.2a1 1 0 0 1 1.52-.86l13.2 7.8a1 1 0 0 1 0 1.72l-13.2 7.8A1 1 0 0 1 6 19.8z" stroke="none" fill="currentColor"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="4"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+    <symbol id="volume" viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9zM16 8a6 6 0 0 1 0 8m3.1-11a10.5 10.5 0 0 1 0 14"/></symbol>
+    <symbol id="muted" viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9zm13 1 5 5m0-5-5 5"/></symbol>
+    <symbol id="chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></symbol>
+    <symbol id="forward" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+    <symbol id="up" viewBox="0 0 24 24"><path d="M12 21V3m-7 7 7-7 7 7"/></symbol>
+  </svg>
+  <header class="mast">
+    <div class="container">
+      <a class="brand" href="../index.html" aria-label="Rishikesh, home">
+        <svg width="34" height="34" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <g stroke="currentColor" stroke-width="1.7">
+            <ellipse cx="16" cy="16" rx="6" ry="14"/>
+            <ellipse cx="16" cy="16" rx="6" ry="14" transform="rotate(60 16 16)"/>
+            <ellipse cx="16" cy="16" rx="6" ry="14" transform="rotate(120 16 16)"/>
+          </g>
+          <circle cx="16" cy="16" r="2.5" fill="currentColor"/>
+        </svg>
+        Rishikesh
+      </a>
+      <nav aria-label="Site">
+        <a class="shortcut" href="../index.html">Portfolio</a>
+        <a class="shortcut" href="index.html" aria-current="true">Blog</a>
+        <a class="shortcut" href="../resume.html">CV</a>
+        <button class="theme-toggle" type="button" hidden>
+          <svg class="icon" aria-hidden="true"><use href="#moon"/><use href="#sun"/></svg>
+        </button>
+        <a class="model" href="https://huggingface.co/rishikksh20/olmicro-tts-300M">View model<svg class="icon"><use href="#arrow"/></svg></a>
+        <button type="button" class="nav-toggle" aria-label="Show contents" aria-controls="contents" aria-expanded="false"><svg class="icon"><use href="#menu"/></svg></button>
+      </nav>
+    </div>
+    <div id="progress"></div>
+  </header>
+  <main class="container">
+    <header class="hero">
+      <div class="heading">
+        <div class="eyebrow"><a class="back" href="index.html"><svg class="icon" aria-hidden="true"><use href="#forward"/></svg>All posts</a> <b>/</b> Text-to-speech</div>
+        <h1>Teaching <br>Olmicro-275M<br><em>to speak.</em></h1>
+        <p class="deck">How a small language model learned to predict speech with NeuCodec, and what broke in the first 80,000 steps.</p>
+        <div class="byline">
+          <a href="../index.html" rel="author">Rishikesh</a>
+          <span class="dot"></span><time datetime="2026-12-28">Dec 28, 2026</time>
+          <span class="dot"></span><span><svg class="icon"><use href="#clock"/></svg>11 min read</span>
+        </div>
+      </div>
+      <img class="cover" src="assets/olmicro-275m-tts-neucodec/voice.png" width="1536" height="1024" fetchpriority="high" alt="An ink portrait dissolves into dots as a vermilion waveform leaves the speaker’s lips.">
+    </header>
+
+    <div class="player featured" data-clip="adapt-79500-2" data-label="Model sample at 79,500 steps">
+      <div class="sample-label"><strong>Listen to the model</strong><span>79.5K steps · With reference</span></div>
+      <audio controls preload="none" src="assets/olmicro-275m-tts-neucodec/audio/adapt-79500-2.wav" aria-label="Model sample at 79,500 steps"></audio>
+      <a class="transcript-link" href="#samples">All samples <svg class="icon"><use href="#forward"/></svg></a>
+    </div>
+
+    <div class="reading">
+      <aside id="contents">
+        <nav class="mobile-site" aria-label="Site links">
+          <a href="../index.html">Portfolio</a>
+          <a href="index.html">Blog</a>
+          <a href="../resume.html">CV</a>
+        </nav>
+        <nav aria-label="Table of contents">
+          <div class="smallcap">On this page</div>
+          <a href="#overview" aria-current="location">Overview</a>
+          <a href="#architecture">Architecture</a>
+          <a href="#neucodec">Inside NeuCodec</a>
+          <a href="#dataset">Speech data</a>
+          <a href="#prompt">Prompt formation</a>
+          <a href="#training">Training</a>
+          <a href="#samples">Audio samples</a>
+          <a href="#findings">Findings</a>
+          <a href="#next">The next 5,000 steps</a>
+          <a href="#references">References</a>
+        </nav>
+      </aside>
+      <article>
+        <section id="overview">
+          <h2>The last word</h2>
+          <p class="lead">“Before you leave, could you close the window and turn off the light?”</p>
+          <p>At 79,500 steps, Olmicro read all thirteen words in the recording above and stopped. Five hundred updates later, given the same prompt, voice reference and seed, it spent the last <strong>5.23 seconds</strong> in silence. It kept generating tokens until the preview ran out of room. You can <a href="#samples">hear both attempts</a>.</p>
+          <p>How could a model that had learned to speak still struggle to finish a sentence? The answer starts with what we asked it to predict. A text model can move from “the” to “light” in a single decision. A speech model has to decide how long to hold the vowel, when to release the final consonant and whether the following pause ends the utterance.</p>
+          <p>This experiment adapts Ai2’s Olmicro-275M for English text-to-speech. The first 80,000 adaptation steps were a <strong>proof of concept</strong>. They tested whether the existing language model could learn those decisions from paired transcripts and recordings. The <a href="https://huggingface.co/rishikksh20/olmicro-tts-300M">released checkpoint</a> can produce intelligible speech. Its most revealing moments are the ones just after the last word.</p>
+        </section>
+
+        <section id="architecture">
+          <div class="section-no">01 / Architecture</div>
+          <h2>Give the model a speech vocabulary</h2>
+          <p>Vanilla Olmicro reads a sequence of tokens and scores possible next tokens. Each input ID selects a learned vector from an embedding table. Ten layers mix information from earlier positions. An output table, the <em>language modeling head</em>, turns the resulting 640 numbers into a score for each possible continuation.<sup><a href="#ref-1">1</a></sup></p>
+          <p>The design choice was to keep that computation intact and change what a token can mean. Following the single-stream approach explored in Llasa, one token can now stand for a short interval of speech.<sup><a href="#ref-2">2</a></sup> Three additions make that work.</p>
+          <figure class="panel architecture">
+            <div class="figure-heading"><span class="smallcap">Synthesis path</span><span class="key"><i></i>Added for speech</span></div>
+            <div class="path input-path">
+              <div class="node">Written text<small>“The rain…”</small></div><b class="arrow"></b>
+              <div class="node add">eSpeak NG<small>US phonemes</small></div><b class="arrow"></b>
+              <div class="node add">Tokenizer<small>Text + speech IDs</small></div>
+            </div>
+            <div class="into"></div>
+            <div class="model-diagram">
+              <div class="matrix">Expanded input embeddings</div>
+              <div class="core">
+                <div class="core-name"><strong>Olmicro-275M</strong><span>10 layers · width 640</span></div>
+                <div class="layers" aria-label="Full attention at layers 5 and 10, Gated DeltaNet at the other eight layers">
+                  <span>1</span><span>2</span><span>3</span><span>4</span><span class="full">5</span><span>6</span><span>7</span><span>8</span><span>9</span><span class="full">10</span>
+                </div>
+                <div class="layer-key"><span>Gated DeltaNet</span><span>Full attention</span></div>
+              </div>
+              <div class="matrix">Expanded output head</div>
+            </div>
+            <div class="outof"></div>
+            <div class="path output-path">
+              <div class="node add">Next code<small>Repeat until stop</small></div><b class="arrow"></b>
+              <div class="node add">NeuCodec<small>Fixed decoder</small></div><b class="arrow"></b>
+              <div class="node"><svg class="wave-icon" viewBox="0 0 88 28" aria-hidden="true"><path d="M2 13v2m4-5v8m4-12v16m4-19v22m4-19v16m4-13v10m4-7v4m4-10v16m4-21v26m4-20v14m4-11v8m4-6v4m4-8v12m4-17v22m4-19v16m4-13v10m4-7v4m4-8v12m4-10v8m4-6v4m4-3v2"/></svg><small>24 kHz audio</small></div>
+            </div>
+            <figcaption><b>Fig. 1</b> Each sampled code goes back through the input table for the next prediction. Only the new speech codes go to the waveform decoder.</figcaption>
+          </figure>
+          <h3>A pronunciation guide at the input</h3>
+          <p>English spelling makes “rain” and “reign” look different. With eSpeak NG, both arrive as <span class="ipa">ɹˈeɪn</span>. Using US English phonemes, stress marks and punctuation gives the model a pronunciation to follow while leaving rhythm and voice to the acoustic sequence.<sup><a href="#ref-3">3</a></sup> A mistaken pronunciation here can carry through the entire system.</p>
+          <h3>Two larger tables around the same ten layers</h3>
+          <p>Eight Gated DeltaNet layers update a compact running state as the sequence grows. Layers five and ten use full causal attention, so they can look directly at earlier tokens, including the phoneme prompt. That combination is attractive when a few words turn into hundreds of predictions. This trial kept the original layer pattern throughout.</p>
+          <p>Olmicro uses separate tables for reading and predicting tokens. Both need a row for each new sound. Adding 65,536 speech IDs, six control symbols and 122 padding rows to each table costs <strong>84,049,920 parameters</strong>. That accounts for the entire increase from 275.49M to 359.54M, excluding the external codec.</p>
+          <details class="note">
+            <summary>Why does the release say 300M?</summary>
+            <p>Olmicro-275M names the base model. The repository uses the shorter label <em>olmicro-tts-300M</em>. The trained model has exactly 359,543,680 parameters. Each table grew from 100,352 to 166,016 rows, with 640 weights per row. The tokenizer uses 165,894 IDs. The remaining rows align the matrices to a multiple of 128.</p>
+          </details>
+          <h3>A decoder that already knows how to make sound</h3>
+          <p>At each step, Olmicro picks one sound code, adds it to the sequence and reads it back to predict the next. A pretrained NeuCodec decoder turns the resulting sequence into a waveform. Keeping that decoder fixed separates two questions we can test independently. Can the codec reconstruct a recording from its codes? Can Olmicro predict a sequence that says the right words?</p>
+        </section>
+
+        <section id="neucodec">
+          <div class="section-no">02 / Inside NeuCodec</div>
+          <h2>Twenty milliseconds at a time</h2>
+          <p>One second of output contains 24,000 waveform samples. Olmicro makes just <strong>50 code predictions</strong> for that second. Each code advances the acoustic clock by 20 milliseconds. A held vowel can occupy many codes, and different codes can decode to quiet audio.</p>
+          <p>To encode a recording, NeuCodec processes 16 kHz audio along two paths. A frozen Wav2Vec2-BERT network supplies information about speech content. A convolutional encoder captures acoustic detail. Their combined representation passes through <em>finite scalar quantization</em> (FSQ).<sup><a href="#ref-4">4</a></sup></p>
+          <figure class="panel fsq">
+            <div class="figure-heading"><span class="smallcap">One NeuCodec frame</span><span class="counter" id="code-time">1.20 s</span></div>
+            <div class="codec-flow">
+              <div class="encoders"><span>Speech content</span><span>Acoustic detail</span></div>
+              <div class="join"></div>
+              <div class="quant">
+                <div id="levels" aria-hidden="true"></div>
+                <small>8 axes × 4 levels</small>
+              </div>
+              <b class="arrow"></b>
+              <div class="token"><small>Codec ID</small><strong id="code-id">57,481</strong></div>
+            </div>
+            <label for="code-range">Explore a real sequence <span id="code-count">Frame 61 of 261</span></label>
+            <input type="range" min="0" max="260" value="60" id="code-range" aria-describedby="code-context">
+            <div class="code-context" id="code-context">Olmicro vocabulary ID <b id="model-id">157,839</b></div>
+            <figcaption><b>Fig. 2</b> Move through the “childhood home” sample <a href="#home">below</a>. Each column highlights one of four levels. The eight choices together identify one code. At synthesis time Olmicro predicts that ID directly.</figcaption>
+          </figure>
+          <p>Think of eight dials with four positions each. Together they have 4⁸ = 65,536 settings, which fit in 16 bits. At 50 frames per second that is <strong>800 bits per second</strong> of audio codes. To reconstruct the wave, a transformer predicts magnitude and phase for a Vocos synthesis head, with a 24 kHz output decoder.<sup><a href="#ref-5">5</a></sup></p>
+          <p>That single codebook is the architectural payoff. A codec with several residual codebooks needs a way to coordinate multiple predictions per frame. Here, a single stream fits Olmicro’s next-token objective. The trade-off is a wide output vocabulary and 50 sequential decisions for every second of speech.</p>
+          <aside class="insight">
+            <h3>How different can two good encodings be?</h3>
+            <p>In the NeuCodec paper, the original and distilled encoders agreed on only <strong>2% of complete codes</strong> for the same audio, yet produced comparable reconstructions through a shared decoder.<sup><a href="#ref-4">4</a></sup> A model can miss the exact target code and still sound plausible. We need to listen and check the words as well as score the tokens.</p>
+          </aside>
+        </section>
+
+        <section id="dataset">
+          <div class="section-no">03 / Speech data</div>
+          <h2>Two training sets, two jobs</h2>
+          <p><strong>NeuCodec learned reconstruction.</strong> Neuphonic reports 166,930 hours for its 16 kHz codec, drawn from Emilia-YODAS, Multilingual LibriSpeech, Common Voice, LibriTTS-R, FLEURS-R, HUI and proprietary recordings. A 2,603-hour subset supported the 24 kHz decoder.<sup><a href="#ref-4">4</a></sup></p>
+          <p><strong>Olmicro learned synthesis.</strong> Its data came from Neuphonic’s English Emilia-YODAS release. The collection pairs more than 30 million transcripts with precomputed NeuCodec sequences covering over 78,000 hours.<sup><a href="#ref-6">6</a></sup> The encoder had already done its work. Training could stream the codes paired with text and leave waveform reconstruction for listening tests.</p>
+          <figure class="panel shards">
+            <div class="figure-heading"><span class="smallcap">Training data coverage</span><strong>20 <span>of 240 shards</span></strong></div>
+            <div class="shard-grid" role="img" aria-label="Twenty completed shards in orange, one partially read, and 219 unread shards"></div>
+            <div class="legend"><span>Completed</span><span>In progress</span><span>Unread</span></div>
+            <figcaption><b>Fig. 3</b> Each square represents one training file. The run finished 20 and entered the 21st. Usable duration varies by file. One additional file was reserved for validation.</figcaption>
+          </figure>
+          <p>The first pass favored examples with clear endings. It required terminal punctuation, skipped digits, dollar and pound signs and many abbreviations, and kept only valid sequences that fit within 2,048 positions <em>including</em> their true stop token. Cutting a long example to fit would discard the very label that teaches the model when to stop.</p>
+          <p>These filters also leave blind spots. A sentence containing “1900” is excluded even if its audio is excellent. And a transcript ending in a period can still be paired with a recording that cuts off early or trails into silence.</p>
+        </section>
+        <section id="prompt">
+          <div class="section-no">04 / Prompt formation</div>
+          <h2>Where the voice enters</h2>
+          <p>Consider the request “The rain has stopped, and the sky is clear.” The phonemizer keeps the comma and the stress marks. The original tokenizer reads the resulting pronunciation as text. A pair of boundary symbols separates that pronunciation from the instruction, and a second pair brackets the speech.<sup><a href="#ref-7">7</a></sup></p>
+          <figure class="panel prompt">
+            <div class="figure-heading"><span class="smallcap">Synthesis prompt</span>
+              <div class="switch" role="group" aria-label="Prompt mode">
+                <button aria-pressed="true" data-reference="false">Text only</button><button aria-pressed="false" data-reference="true">With reference</button>
+              </div>
+            </div>
+            <div class="prompt-flow">
+              <div class="role">User <span>Convert the text to speech</span></div>
+              <div class="track">
+                <span class="tag">Text start</span>
+                <span class="reference" hidden>Reference phonemes</span>
+                <span class="pronunciation"><span class="ipa">ðə ɹˈeɪn hɐz stˈɑːpt, ænd ðə skˈaɪ ɪz klˈɪɹ.</span></span>
+                <span class="tag">Text end</span>
+              </div>
+              <div class="role">Assistant <span>Speech continuation</span></div>
+              <div class="track">
+                <span class="tag">Speech start</span>
+                <span class="reference" hidden>222 reference codes</span>
+                <span class="predicted">New speech codes</span>
+                <span class="predicted">Speech end</span>
+              </div>
+            </div>
+            <div class="budget" aria-live="polite"><strong id="prefix">61</strong> prefix tokens <span>→</span> <strong id="remaining">1,987</strong> positions left</div>
+            <figcaption><b>Fig. 4</b> Read each row from left to right. Orange marks the continuation. <span id="prompt-help">Switch to “With reference” to add a 4.44-second voice example and its transcript.</span></figcaption>
+          </figure>
+          <p>With a reference, the prompt puts the reference pronunciation <em>before</em> the target pronunciation. After the speech-start token, it supplies the recording’s codes. This is like giving a reader a whole paragraph and a recording of its first sentence. The next sound should continue the reading in the same voice.</p>
+          <p>There is no separate speaker embedding in this design. The example supplies voice, pacing and room sound together. In the diagram the extra transcript costs 100 text tokens and its audio costs another 222 positions. A longer reference leaves less space for the answer, and a matching voice still needs to be checked by ear.</p>
+          <details class="note">
+            <summary>How do text and audio share one vocabulary?</summary>
+            <p>The six new controls start at ID 100,352. Four mark the text and speech boundaries. Two are reserved for replacement tasks and unused here. Adding 100,358 to a raw NeuCodec index puts it in the speech range, 100,358 through 165,893.</p>
+            <p>During inference the prompt supplies speech start (100,354). Sampling then allows only speech codes and speech end (100,355). The base model’s end-of-text ID (100,257) plays no role in stopping the audio.</p>
+          </details>
+        </section>
+
+        <section id="training">
+          <div class="section-no">05 / Training</div>
+          <h2>What the first 80K steps tested</h2>
+          <p>The experiment began with a mismatch. The backbone knew how to use its text vocabulary, while more than 65,000 new rows had just been initialized. Training proceeded in two stages to let those rows acquire meaning before changing the rest of the network.</p>
+          <div class="stages">
+            <div><span class="phase">A</span><h3>Align the new rows <span>1,500 steps</span></h3>
+              <p>Freeze the backbone and existing vocabulary. Update only the new control and speech rows in both tables. This gives Olmicro a first mapping between its hidden states and the acoustic vocabulary.</p>
+            </div>
+            <div><span class="phase">B</span><h3>Adapt the full model <span>80,000 steps</span></h3>
+              <p>Unfreeze all ten layers and both tables. The peak learning rate for the tables is three times the backbone rate. The new vocabulary can move faster while the backbone learns how a phoneme sequence unfolds over time.</p>
+            </div>
+          </div>
+          <p>Each update accumulated whole utterances until it reached at least 8,192 speech codes, roughly 2 minutes and 44 seconds of speech. The run processed <strong>3,837 hours</strong> across both stages. All checkpoint labels below count adaptation steps only.</p>
+          <h3>The model gets a hint during training</h3>
+          <p>The loss scores the speech-start symbol, every acoustic token and the final speech-end symbol. The instruction and phonemes supply context and receive no direct loss. For every prediction, the model sees the correct previous codes. This is called <em>teacher forcing</em>.</p>
+          <p>There are no timestamps telling Olmicro where one phoneme ends and the next begins. If a speaker holds a vowel for 200 milliseconds, the model has to learn when to move on after roughly ten code predictions. That timing is learned implicitly from whole utterances.</p>
+          <p>Suppose the recording ends on “light.” Validation asks how likely the stop token is <em>given the actual recording up to that point</em>. In free generation the model may still be repeating the vowel or may have skipped “light” entirely. It now has to decide what to do with its own history.</p>
+          <figure class="panel history">
+            <div class="figure-heading"><span class="smallcap">Validation loss</span>
+              <div class="switch" role="group" aria-label="Validation metric">
+                <button aria-pressed="true" data-metric="1">Speech codes</button><button aria-pressed="false" data-metric="2">Stop token</button>
+              </div>
+            </div>
+            <div class="readout"><strong id="nll">8.0139</strong><span>NLL at <b id="loss-step">80,000</b> steps</span></div>
+            <div class="plot">
+              <svg id="curve" role="img" aria-label="Validation codec negative log-likelihood falls from 8.0403 to 8.0139 during the recorded interval"></svg>
+              <input type="range" id="loss-range" min="0" max="154" value="154" aria-label="Inspect validation checkpoint">
+            </div>
+            <figcaption><b>Fig. 5</b> Every 100 steps from 64,600 to 80,000, measured on 32 utterances from distinct held-out sources. Lower negative log-likelihood (NLL) means a higher probability for the recorded target. The vertical scales differ. <a href="assets/olmicro-275m-tts-neucodec/data/validation.csv" download>Download data</a></figcaption>
+          </figure>
+          <p>All 155 recorded evaluations use the same small validation set. Codec loss improved modestly, while the stop loss moved around more. Each utterance contributes hundreds of acoustic targets but only one ending. A single bad ending can ruin an otherwise convincing sample.</p>
+        </section>
+
+        <section id="samples">
+          <div class="section-no">06 / Audio samples</div>
+          <h2>Listen for the ending</h2>
+          <p>Start with the last two previews of the window request. At <button class="text-button" data-jump="79500">79.5K</button>, Whisper recovered the entire sentence. At <button class="text-button" data-jump="80000">80K</button>, it recovered just “the.” The recording goes quiet at 4.75 seconds and the sampler keeps going. Both clips use the same fixed seed and reference.</p>
+          <figure class="panel explorer">
+            <div class="figure-heading"><span class="smallcap">Notebook previews</span><span class="counts">62 recordings</span></div>
+            <div class="select-step">
+              <button aria-label="Previous 500 steps" id="prev"><svg class="icon"><use href="#forward"/></svg></button>
+              <label for="preview-step">Step <select id="preview-step" aria-label="Training step"><option value="80000">80,000</option></select><svg class="icon"><use href="#chevron"/></svg></label>
+              <button aria-label="Next 500 steps" id="next-step" disabled><svg class="icon"><use href="#forward"/></svg></button>
+            </div>
+            <div class="stop-map" aria-hidden="true">
+              <div><span>Text only</span><div class="cells" id="row-1"></div></div>
+              <div><span>Reference</span><div class="cells" id="row-2"></div></div>
+              <div><span></span><div class="scale"><span>65K</span><span>70K</span><span>75K</span><span>80K</span></div></div>
+            </div>
+            <div class="legend"><span class="ok">Stopped</span><span class="timed">Hit limit</span></div>
+            <div class="compare" id="preview-comparison" aria-live="polite">
+              <div class="recording" id="ref-recording">
+                <div class="recording-head">With reference <span class="status">Hit limit</span></div>
+                <p>“Before you leave, could you close the window and turn off the light?”</p>
+                <div class="player" data-clip="adapt-80000-2" data-label="With reference">
+                  <audio controls preload="none" src="assets/olmicro-275m-tts-neucodec/audio/adapt-80000-2.wav" aria-label="Window prompt at 80,000 steps"></audio>
+                </div>
+                <div class="recognition">Whisper <q>the</q></div>
+                <div class="quiet">5.23 s of trailing quiet</div>
+              </div>
+              <div class="recording" id="plain-recording">
+                <div class="recording-head">Text only <span class="status">Hit limit</span></div>
+                <p>“The rain has stopped, and the sky is clear.”</p>
+                <div class="player" data-clip="adapt-80000-1" data-label="Text only">
+                  <audio controls preload="none" src="assets/olmicro-275m-tts-neucodec/audio/adapt-80000-1.wav" aria-label="Rain prompt at 80,000 steps"></audio>
+                </div>
+                <div class="recognition">Whisper <q>The rain has stopped the...</q></div>
+                <div class="quiet">0.04 s longest quiet interval</div>
+              </div>
+            </div>
+            <figcaption><b>Fig. 6</b> Choose a step to hear the untrimmed previews. Each column pairs two prompts sampled at top-k 50 and temperature 1.0. The notebook capped each at 500 codes, or 10 seconds. Some failed clips are loud or repetitive. <a href="assets/olmicro-275m-tts-neucodec/data/previews.csv" download>Full transcripts and measurements</a></figcaption>
+          </figure>
+          <p>Across 31 checkpoints, the text-only prompt hit the limit <strong>22 times</strong> and the reference prompt hit it <strong>9 times</strong>. Together that is 31 of 62 previews. The two rows use different sentences and seeds, so their gap cannot tell us how much the reference helped.</p>
+          <p>Even a stop can be misleading. At <button class="text-button" data-jump="79000">79K</button>, the rain sample stopped in 3.64 seconds. Whisper heard “The rain has started.” Across all 31 clips that stopped, only 17 produced exact normalized transcript matches. Recognition errors are possible, which is why the recordings matter.</p>
+          <h3 id="home">Two readings of the same sentence</h3>
+          <p>A separate narration test at 79.5K makes a missing word easier to hear. Listen for <em>remembered</em> in these two takes.</p>
+          <figure class="panel takes">
+            <blockquote>“When she finally returned to her childhood home, everything seemed smaller than she remembered.”</blockquote>
+            <div class="recording">
+              <div class="recording-head">Take A <span class="status stopped">Stopped</span></div>
+              <div class="player" data-clip="home-complete" data-label="Complete reading of childhood home"><audio controls preload="none" src="assets/olmicro-275m-tts-neucodec/audio/home-complete.wav" aria-label="Complete reading"></audio></div>
+              <div class="recognition">Whisper recovered all 14 words.</div>
+            </div>
+            <div class="recording">
+              <div class="recording-head">Take B <span class="status">Hit limit</span></div>
+              <div class="player" data-clip="home-incomplete" data-label="Incomplete reading of childhood home"><audio controls preload="none" src="assets/olmicro-275m-tts-neucodec/audio/home-incomplete.wav" aria-label="Incomplete reading"></audio></div>
+              <div class="recognition">Whisper ended at “than she.” The longest quiet stretch lasted 3.89 s.</div>
+            </div>
+            <figcaption><b>Fig. 7</b> Selected generations with the same reference. Seeds and sampling settings differ, so these illustrate the failure without isolating its cause.</figcaption>
+          </figure>
+        </section>
+
+        <section id="findings">
+          <div class="section-no">07 / Findings</div>
+          <h2>A better reading can hide a fragile model</h2>
+          <p>In a separate 40-generation checkpoint study, the clearest improvement came on a two-sentence shipping request. Four matched seeds used the same reference, standard autoregressive decoding, temperature 0.7 and top-k 50.</p>
+          <blockquote class="shipping">“I grasp that you're facing troubles while setting up a new shipping address. I apologize for any inconvenience this may have caused you.”</blockquote>
+          <table>
+            <caption>Shipping request · four seeds per checkpoint</caption>
+            <thead><tr><th scope="col">Measure</th><th scope="col">78K</th><th scope="col">79.5K</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Emitted speech end</th><td>3 / 4</td><td>4 / 4</td></tr>
+              <tr><th scope="row">Whisper word error rate</th><td>26.04%</td><td>4.17%</td></tr>
+              <tr><th scope="row">Longest quiet stretch</th><td>8.32 s</td><td>0.93 s</td></tr>
+            </tbody>
+          </table>
+          <p>At 79.5K the model got through both sentences together across all four seeds. Splitting every request at a period would have missed this result. Yet the short rain sentence still caused trouble at the very same checkpoint.</p>
+          <table class="rain">
+            <caption>Rain prompt · stops per four seeds at 79.5K</caption>
+            <thead><tr><th scope="col">Temperature</th><th scope="col">Text only</th><th scope="col">With reference</th></tr></thead>
+            <tbody><tr><th scope="row">1.0</th><td>2 / 4</td><td>3 / 4</td></tr>
+              <tr><th scope="row">0.7</th><td>0 / 4</td><td>3 / 4</td></tr></tbody>
+          </table>
+          <p>Here the words stayed fixed. A reference helped in these trials, while lowering the temperature alone left the text-only model with zero stops in four attempts. Each cell is small. The 4.17% figure belongs to one shipping request and cannot stand in for English TTS quality.</p>
+          <details class="note">
+            <summary>How were the recordings scored?</summary>
+            <p>The evaluation uses Whisper base.en on mono audio resampled to 16 kHz, decoded greedily.<sup><a href="#ref-8">8</a></sup> After English normalization, word error rate divides total substitutions, insertions and deletions by total reference words. Repetition can push the rate above 100%. Whisper can also mishear or invent words.</p>
+            <p>The silence test looks for consecutive 10 ms frames at or below −50 dBFS. Quiet audio can come from many different codes. A timeout means generation reached a token limit without emitting speech end. The notebook’s 500-code cap differs from the later full-context sampler. The two narration takes used a separate generation budget.</p>
+            <p>For the 62 archived clips, we reran the same recognition and quiet-frame measurements on the embedded WAVs. Their audio durations are 20 ms shorter than the nominal code durations. The CSV preserves both. The 40-generation comparison comes from the separate checkpoint analysis.</p>
+          </details>
+          <h3>The evidence points to alignment</h3>
+          <p>Both saved checkpoints had finite weights and optimizer states. The backbone was updating, and the causal shift paired each target with the prior position. On CPU the largest reported difference between cached and full-forward logits was about 0.000023. A cache error looks unlikely in that test.</p>
+          <table>
+            <caption>Teacher-forced validation · 32 utterances</caption>
+            <thead><tr><th scope="col">Adaptation step</th><th scope="col">Codec NLL</th><th scope="col">Stop NLL</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">78,000</th><td>8.0127</td><td>1.6319</td></tr>
+              <tr><th scope="row">79,500</th><td>8.0111</td><td>1.6817</td></tr>
+              <tr><th scope="row">80,000</th><td>8.0139</td><td>1.6399</td></tr>
+            </tbody>
+          </table>
+          <p class="table-note">Steps come from checkpoint metadata. The file labeled 79,000 contains step 79,500. The final 80K export was saved separately. Its validation values and previews come from the notebook.</p>
+          <p>Top-k sampling keeps only the 50 highest-scoring choices in these tests. That sometimes excluded the speech-end token. In other failed readings, speech end ranked first. Forcing an earlier stop risks turning a long silence into a missing clause.</p>
+          <p>The working diagnosis is <strong>unreliable alignment between the words and the audio generated so far</strong>. The system can produce plausible local sounds while losing its place in the text. The evidence narrows the search, but it cannot tell us how much comes from noisy endings in the data, limited training or the sampling policy.</p>
+        </section>
+
+        <section id="next">
+          <div class="section-no">08 / Next experiment</div>
+          <h2>What would another 5,000 steps buy?</h2>
+          <p>Keep the architecture and NeuCodec fixed. Start from the 80K export and budget <strong>5,000 more supervised updates</strong> on curated English speech before considering reinforcement learning. At the current target that adds at least 40.96 million codes, about 228 hours of speech.</p>
+          <p>Why defer reinforcement learning? A reward for stopping could favor a reading that skips the last clause. A reward for matching the transcript could overlook seconds of dead air. Clean, complete recordings give the model examples of both the right words and the right timing while we improve how we measure them.</p>
+          <p>Five thousand updates is the smallest follow-up experiment proposed here. This run cannot establish a minimum training duration for reliable synthesis. The model card’s longer 300K–500K milestone is a possible scaling target.<sup><a href="#ref-9">9</a></sup> The decision to spend that much compute should depend on what happens at 85K.</p>
+          <ol class="plan">
+            <li><strong>Curate the endings.</strong> Check that transcripts match the audio through the last word. Remove clipped recordings and excessive trailing silence while preserving natural pauses. Include short questions and multi-sentence passages.</li>
+            <li><strong>Run paired listening tests every 500 steps.</strong> Compare against the 80K baseline on the same held-out sentences and seeds, both with and without a reference. Keep the decoding budget and sampling settings fixed.</li>
+            <li><strong>Count complete readings.</strong> Track word errors, missing final words, early stops, timeouts and long silences together. Check voice consistency and naturalness by ear. If timeouts fall but omissions rise, investigate alignment and decoding before scaling further.</li>
+          </ol>
+          <p class="closing">At 85K, come back to that request about the window. Across different voices and seeds, can Olmicro read all thirteen words, finish “light” naturally and stop on its own?</p>
+        </section>
+
+        <section id="references" class="references">
+          <h2>References</h2>
+          <ol>
+            <li id="ref-1">Ai2. <a href="https://huggingface.co/allenai/olmicro-275m-base">Olmicro 275M Base</a>. Architecture, pretraining and parameter counts.</li>
+            <li id="ref-2">Ye et al. (2025). <a href="https://arxiv.org/abs/2502.04128">Llasa: Scaling Train-Time and Inference-Time Compute for Llama-based Speech Synthesis</a>.</li>
+            <li id="ref-3">Bernard &amp; Titeux (2021). <a href="https://github.com/bootphon/phonemizer">Phonemizer</a>. Speech transcription with eSpeak NG.</li>
+            <li id="ref-4">Julian et al. (2025). <a href="https://arxiv.org/html/2509.09550v2">Finite Scalar Quantization Enables Redundant and Transmission-Robust Neural Audio Compression at Low Bit-rates</a>. Sections 3 and 4, Table 1.</li>
+            <li id="ref-5">Neuphonic. <a href="https://huggingface.co/neuphonic/neucodec">NeuCodec model card</a> and <a href="https://huggingface.co/neuphonic/neucodec-onnx-decoder">24 kHz ONNX decoder</a>.</li>
+            <li id="ref-6">Neuphonic. <a href="https://huggingface.co/datasets/neuphonic/emilia-yodas-english-neucodec">Emilia-YODAS English, encoded with NeuCodec</a>. Dataset card, fields and shard count.</li>
+            <li id="ref-7">Neuphonic. <a href="https://github.com/neuphonic/neutts">NeuTTS</a> and its <a href="https://github.com/neuphonic/neutts/blob/main/examples/finetune.py">phoneme prompt format</a>.</li>
+            <li id="ref-8">OpenAI. <a href="https://huggingface.co/openai/whisper-base.en">Whisper base.en</a>. English speech recognition model and limitations.</li>
+            <li id="ref-9">Rishikesh. <a href="https://huggingface.co/rishikksh20/olmicro-tts-300M">OLMicro-TTS-300M</a>. Model, example generations and <a href="https://huggingface.co/rishikksh20/olmicro-tts-300M/blob/main/speech_config.json">speech configuration</a>.</li>
+          </ol>
+          <p class="provenance"><strong>Experiment records.</strong> The training recipe, notebook outputs and inference evaluation are the primary sources for this article. The <a href="assets/olmicro-275m-tts-neucodec/data/validation.csv" download>validation history</a> and <a href="assets/olmicro-275m-tts-neucodec/data/previews.csv" download>preview results</a> are included with the recordings. The checkpoint study and narration examples are separate from those 62 previews.</p>
+        </section>
+      </article>
+    </div>
+  </main>
+  <footer class="container">
+    <a class="back" href="index.html"><svg class="icon" aria-hidden="true"><use href="#forward"/></svg>All posts</a>
+    <a class="related" href="olmicro-275m-rl-training-pocketrl.html">Related post · RL fine-tuning Olmicro 275M on an 8 GB GPU <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+    <a href="#top">Back to top <svg class="icon"><use href="#up"/></svg></a>
+  </footer>
+</body>
+</html>

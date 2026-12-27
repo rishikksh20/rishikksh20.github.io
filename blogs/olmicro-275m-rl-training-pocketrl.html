@@ -8,7 +8,7 @@
 <title>RL fine-tuning Olmicro 275M on an 8 GB GPU — Rishikesh</title>
 <link rel="canonical" href="https://rishikksh20.github.io/blogs/olmicro-275m-rl-training-pocketrl.html">
 <meta name="author" content="Rishikesh">
-<meta name="theme-color" content="#f6f5ef">
+<meta name="theme-color" content="#FBFAF6">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/theme.css">
 <link rel="stylesheet" href="blog.css">
@@ -16,35 +16,55 @@
 </head>
 <body id="top">
 <a class="skip-link" href="#article">Skip to article</a>
-<div class="progress" aria-hidden="true"></div>
 <header class="sitebar">
-  <a class="brand" href="../index.html" aria-label="Rishikesh, home">
-    <svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-      <g stroke="currentColor" stroke-width="1.7">
-        <ellipse cx="16" cy="16" rx="6" ry="14"/>
-        <ellipse cx="16" cy="16" rx="6" ry="14" transform="rotate(60 16 16)"/>
-        <ellipse cx="16" cy="16" rx="6" ry="14" transform="rotate(120 16 16)"/>
-      </g>
-      <circle cx="16" cy="16" r="2.5" fill="currentColor"/>
-    </svg>
-    Rishikesh
-  </a>
-  <nav aria-label="Site">
-    <a href="../index.html">Portfolio</a>
-    <a href="index.html" aria-current="true">Blog</a>
-    <a href="../resume.html">CV</a>
-    <button class="theme-toggle" type="button" hidden></button>
-  </nav>
+  <div class="container">
+    <a class="brand" href="../index.html" aria-label="Rishikesh, home">
+      <svg width="34" height="34" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="1.7">
+          <ellipse cx="16" cy="16" rx="6" ry="14"/>
+          <ellipse cx="16" cy="16" rx="6" ry="14" transform="rotate(60 16 16)"/>
+          <ellipse cx="16" cy="16" rx="6" ry="14" transform="rotate(120 16 16)"/>
+        </g>
+        <circle cx="16" cy="16" r="2.5" fill="currentColor"/>
+      </svg>
+      Rishikesh
+    </a>
+    <nav aria-label="Site">
+      <a href="../index.html">Portfolio</a>
+      <a href="index.html" aria-current="true">Blog</a>
+      <a href="../resume.html">CV</a>
+      <button class="theme-toggle" type="button" hidden></button>
+      <button class="nav-toggle" type="button" aria-controls="contents" aria-expanded="false" aria-label="Show contents" hidden>
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg>
+      </button>
+    </nav>
+  </div>
+  <div class="progress" aria-hidden="true"></div>
 </header>
-<main>
+<main class="container">
   <header class="hero">
     <div>
-      <a class="back" href="index.html">← All posts</a>
-      <h1>RL fine-tuning Olmicro 275M on an 8 GB GPU</h1>
+      <div class="eyebrow">
+        <a class="back" href="index.html">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg>
+          All posts
+        </a>
+        <span>/</span> post-training-rl
+      </div>
+      <h1>RL fine-tuning <br>Olmicro 275M <br><em>on an 8 GB GPU</em></h1>
       <p class="dek">We used PocketRL to train Olmicro directly from its base weights. After 200 updates, it solved 43 of 500 math problems with greedy decoding, up from six.</p>
-      <p class="metadata"><time datetime="2026-12-04">December 4, 2026</time> <span aria-hidden="true">·</span> 20 min read</p>
+      <div class="byline">
+        <a href="../index.html" rel="author">Rishikesh</a>
+        <span class="dot" aria-hidden="true"></span>
+        <time datetime="2026-12-04">Dec 4, 2026</time>
+        <span class="dot" aria-hidden="true"></span>
+        <span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.3"/><path d="M12 6.5v6l3.5 2"/></svg>
+          20 min read
+        </span>
+      </div>
     </div>
-    <img class="cover" src="assets/olmicro-275m-rl-200/cover.svg" width="488" height="284" alt="">
+    <img class="cover" src="assets/olmicro-275m-rl-200/cover.svg" width="488" height="284" fetchpriority="high" alt="">
   </header>
   <dl class="results" aria-label="MATH-500 results at 200 optimizer updates">
     <div><dt>Greedy accuracy</dt><dd>1.2% → 8.6%</dd></div>
@@ -52,29 +72,32 @@
     <div><dt>Training hardware</dt><dd>RTX 4060 · 8 GB</dd></div>
   </dl>
   <div class="layout">
-    <aside class="sidebar">
-      <details class="contents" open>
-        <summary>In this article</summary>
-        <nav aria-label="Article contents">
-          <ol>
-            <li><a href="#section-1"><span class="number">01</span><span>Meet Olmicro</span></a></li>
-            <li><a href="#section-2"><span class="number">02</span><span>Why RL for mathematics?</span></a></li>
-            <li><a href="#section-3"><span class="number">03</span><span>The training dataset</span></a></li>
-            <li><a href="#section-4"><span class="number">04</span><span>Training setup</span></a></li>
-            <li><a href="#section-5"><span class="number">05</span><span>How GRPO works</span></a></li>
-            <li><a href="#section-6"><span class="number">06</span><span>PocketRL and ActGRA</span></a></li>
-            <li><a href="#section-7"><span class="number">07</span><span>Greedy evaluation</span></a></li>
-            <li><a href="#section-8"><span class="number">08</span><span>Sampled evaluation</span></a></li>
-            <li><a href="#section-9"><span class="number">09</span><span>Reading the results</span></a></li>
-            <li><a href="#section-10"><span class="number">10</span><span>The compute boundary</span></a></li>
-            <li><a href="#section-11"><span class="number">11</span><span>What we learned</span></a></li>
-            <li><a href="#references"><span class="number">—</span><span>References</span></a></li>
-          </ol>
-        </nav>
-      </details>
+    <aside id="contents" class="sidebar">
+      <nav class="mobile-site" aria-label="Site links">
+        <a href="../index.html">Portfolio</a>
+        <a href="index.html">Blog</a>
+        <a href="../resume.html">CV</a>
+      </nav>
+      <nav class="contents" aria-label="Table of contents">
+        <div class="smallcap">On this page</div>
+        <a href="#section-1">Meet Olmicro</a>
+        <a href="#section-2">Why RL for mathematics?</a>
+        <a href="#section-3">The training dataset</a>
+        <a href="#section-4">Training setup</a>
+        <a href="#section-5">How GRPO works</a>
+        <a href="#section-6">PocketRL and ActGRA</a>
+        <a href="#section-7">Greedy evaluation</a>
+        <a href="#section-8">Sampled evaluation</a>
+        <a href="#section-9">Reading the results</a>
+        <a href="#section-10">The compute boundary</a>
+        <a href="#section-11">What we learned</a>
+        <a href="#references">References</a>
+      </nav>
     </aside>
 <article class="article" id="article" aria-label="Olmicro 275M RL fine-tuning experiment">
-<section id="section-1" aria-labelledby="section-1-heading"><h2 id="section-1-heading"><span class="section-kicker">Part 01</span>Meet Olmicro: a small model family built for research</h2>
+<section id="section-1" aria-labelledby="section-1-heading">
+<div class="section-no">01 / Meet Olmicro</div>
+<h2 id="section-1-heading">Meet Olmicro: a small model family built for research</h2>
 <p>Olmicro is Ai2's family of open base language models in five sizes: <strong>275M, 450M, 810M, 1.4B, and 2.7B parameters</strong>. Its release includes model weights, training code, and intermediate checkpoints. That makes it useful for studying how model behavior changes during training, including at sizes that are practical to experiment with locally. <a class="citation" href="#ref-olmicro" role="doc-biblioref" aria-label="Reference 1">[1]</a>, <a class="citation" href="#ref-olmicro-code" role="doc-biblioref" aria-label="Reference 2">[2]</a></p>
 <p>The architecture combines <strong>Gated DeltaNet (GDN)</strong> blocks with full-attention blocks. Four GDN blocks precede each attention block. The 275M model has ten decoder blocks: eight GDN blocks and two full-attention blocks. GDN maintains a fixed-size recurrent state, while full-attention state grows with sequence length. This hybrid design reduces the amount of growing attention state. Olmicro also uses NoPE, rather than rotary positional embeddings, and its final base checkpoints were trained with contexts up to 64k tokens. <a class="citation" href="#ref-olmicro" role="doc-biblioref" aria-label="Reference 1">[1]</a></p>
 <figure><a href="assets/olmicro-275m-rl-200/olmicro_architecture_light.png" class="full-size"><img src="assets/olmicro-275m-rl-200/olmicro_architecture_light.png" alt="The Olmicro 275M architecture: embedding, four GDN blocks, attention, four more GDN blocks, attention, and an output head." width="2550" height="952" loading="lazy" decoding="async"></a><figcaption><span class="fig-label">Figure 1.</span>The 275M architecture: eight Gated DeltaNet blocks and two full-attention blocks, arranged in a repeating 4:1 pattern. Architecture source: reference 1.</figcaption></figure>
@@ -112,7 +135,9 @@
 <p>These are separate evaluation protocols. We describe their decoding and scoring rules below, and compare checkpoint progress within each one.</p>
 <p>All experiment-specific numbers below come from the saved training logs and benchmark outputs accompanying this article. <a class="citation" href="#ref-experiment" role="doc-biblioref" aria-label="Reference 10">[10]</a></p>
 </section>
-<section id="section-2" aria-labelledby="section-2-heading"><h2 id="section-2-heading"><span class="section-kicker">Part 02</span>Why use reinforcement learning for mathematics?</h2>
+<section id="section-2" aria-labelledby="section-2-heading">
+<div class="section-no">02 / Why RL for mathematics?</div>
+<h2 id="section-2-heading">Why use reinforcement learning for mathematics?</h2>
 <p>A pretrained language model has learned patterns from large amounts of text. Producing plausible mathematical explanations is part of that capability, but a plausible explanation can still end in an incorrect answer.</p>
 <p>Mathematics gives us a useful training signal: for many problems, we can check the final answer against a known answer. We can then reward a correct completion without requiring the model to imitate one particular worked solution.</p>
 <p>That is the idea behind <strong>reinforcement learning with verifiable rewards</strong>, or RLVR. In this experiment, the model generated candidate solutions, a verifier checked their final answers, and the optimizer adjusted the policy using those outcomes.</p>
@@ -126,7 +151,9 @@
 <p>An answer did not earn a reward just for containing <code>\boxed{...}</code>. The contents had to match the gold answer under the mathematical verifier. Incorrect answers and missing final answers received zero.</p>
 <p>This provides a clear outcome signal, with an important limit: the verifier checks the final answer. A reward of one does not certify every sentence of the explanation or every intermediate calculation. The experiment measures improved answer correctness, rather than verified correctness of an entire proof.</p>
 </section>
-<section id="section-3" aria-labelledby="section-3-heading"><h2 id="section-3-heading"><span class="section-kicker">Part 03</span>The training dataset: MATH with MATH-500 held out</h2>
+<section id="section-3" aria-labelledby="section-3-heading">
+<div class="section-no">03 / The training dataset</div>
+<h2 id="section-3-heading">The training dataset: MATH with MATH-500 held out</h2>
 <p>We used Sebastian Raschka's <strong>MATH-minus-MATH-500</strong> export, derived from the original MATH dataset by Hendrycks and colleagues. <a class="citation" href="#ref-math" role="doc-biblioref" aria-label="Reference 8">[8]</a> It starts from 12,500 MATH problems and removes the 500 MATH-500 problems using exact problem-text matching, leaving 12,000 records. The export also contains an extracted short-answer field. <a class="citation" href="#ref-dataset" role="doc-biblioref" aria-label="Reference 3">[3]</a></p>
 <p>The file added to the training setup was:</p>
 <pre><code class="language-text">math_full_minus_math500.json
@@ -198,7 +225,9 @@ Assistant:
 </code></pre>
 <p>The gold answer remained outside that prompt. The model had to produce its own completion before the verifier supplied a reward.</p>
 </section>
-<section id="section-4" aria-labelledby="section-4-heading"><h2 id="section-4-heading"><span class="section-kicker">Part 04</span>The training setup</h2>
+<section id="section-4" aria-labelledby="section-4-heading">
+<div class="section-no">04 / Training setup</div>
+<h2 id="section-4-heading">The training setup</h2>
 <p>The experiment used one <strong>NVIDIA GeForce RTX 4060 with nominal 8 GB VRAM</strong>. We trained with BF16 policy weights and saved checkpoints every 50 applied updates.</p>
 <div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable data table"><table>
 <thead>
@@ -300,7 +329,9 @@ Assistant:
 </table></div>
 <p>During training, a correct extracted answer could receive a reward even when its completion reached the training token limit. This was the configured training rule. The later sampled benchmark used a stricter rule: a capped answer scored zero. We preserve that distinction when reporting results.</p>
 </section>
-<section id="section-5" aria-labelledby="section-5-heading"><h2 id="section-5-heading"><span class="section-kicker">Part 05</span>GRPO: learning by comparing answers to the same problem</h2>
+<section id="section-5" aria-labelledby="section-5-heading">
+<div class="section-no">05 / How GRPO works</div>
+<h2 id="section-5-heading">GRPO: learning by comparing answers to the same problem</h2>
 <p><strong>Group Relative Policy Optimization</strong>, or GRPO, uses a group of answers to estimate which answers performed better for a given question. The method was introduced in the DeepSeekMath work <a class="citation" href="#ref-grpo" role="doc-biblioref" aria-label="Reference 5">[5]</a>. The description here follows the group-normalized objective implemented in our PocketRL working tree.</p>
 <p>For each of the four problems in a generation round, we sampled eight candidate answers and verified them. Those eight rewards formed one comparison group.</p>
 <figure><a href="assets/olmicro-275m-rl-200/grpo_training_cycle_light.png" class="full-size"><img src="assets/olmicro-275m-rl-200/grpo_training_cycle_light.png" alt="A light-background diagram showing problem selection, eight candidate answers per problem, verification, group-relative advantages, and an ActGRA update." width="2550" height="1360" loading="lazy" decoding="async"></a><figcaption><span class="fig-label">Figure 2.</span>One generation round: four questions, eight answers per question, binary verification, and group-relative advantages. Only rounds with a usable relative reward signal apply an optimizer update.</figcaption></figure>
@@ -399,7 +430,9 @@ Assistant:
 </tbody>
 </table></div>
 </section>
-<section id="section-6" aria-labelledby="section-6-heading"><h2 id="section-6-heading"><span class="section-kicker">Part 06</span>PocketRL and the optimizer that made local training practical</h2>
+<section id="section-6" aria-labelledby="section-6-heading">
+<div class="section-no">06 / PocketRL and ActGRA</div>
+<h2 id="section-6-heading">PocketRL and the optimizer that made local training practical</h2>
 <p>PocketRL <a class="citation" href="#ref-pocketrl-code" role="doc-biblioref" aria-label="Reference 7">[7]</a> is a codebase for memory-efficient RL with verifiable rewards. Its paper <a class="citation" href="#ref-pocketrl" role="doc-biblioref" aria-label="Reference 6">[6]</a> introduces activation-fitted gradient projection and extra low-bit storage for rounding errors. Our experiment used an Olmicro-enabled working tree with the mathematics dataset integration described above.</p>
 <p>For this run, its practical value came from combining the objective, answer verifier, optimizer, and checkpoint handling in one training path. We could inspect the implementation, retain the exact training settings, and evaluate saved checkpoints at regular intervals.</p>
 <p>The central optimizer method was <strong>ActGRA</strong>. The following details describe the implementation used here.</p>
@@ -472,7 +505,9 @@ Assistant:
 <p>The memory figures are process-level Torch counters. They exclude some runtime overhead and other processes, and the reserved and allocated figures are overlapping measurements rather than quantities to add together. The time figure sums the logged training rounds; it is not an end-to-end measurement including setup and evaluation.</p>
 <p>These measurements demonstrate that this particular math training configuration ran locally with substantial memory headroom. We did not measure a dense-optimizer baseline in this study. Generating and verifying thousands of candidate answers still required hours of computation.</p>
 </section>
-<section id="section-7" aria-labelledby="section-7-heading"><h2 id="section-7-heading"><span class="section-kicker">Part 07</span>First benchmark: one greedy answer per problem</h2>
+<section id="section-7" aria-labelledby="section-7-heading">
+<div class="section-no">07 / Greedy evaluation</div>
+<h2 id="section-7-heading">First benchmark: one greedy answer per problem</h2>
 <p>We first evaluated the base model and checkpoints 50, 100, 150, and 200 using <strong>greedy decoding</strong> on all 500 MATH-500 questions. <a class="citation" href="#ref-math500" role="doc-biblioref" aria-label="Reference 9">[9]</a></p>
 <p>Greedy decoding selects the highest-probability next token at each step. It gives us a direct view of the model's preferred answer, with one completion per problem.</p>
 <h3>Greedy evaluation settings</h3>
@@ -565,7 +600,9 @@ Assistant:
 <p>The largest observed increase between saved greedy checkpoints came from step 150 to step 200: <strong>4.2% → 8.6%</strong>. This was encouraging, but the curve contains five measured checkpoints. The connecting lines do not establish the scores of every intermediate update.</p>
 <p>One step-200 answer counted as correct despite reaching the 1,024-token cap. If we apply a zero-for-capped-answers rule to the saved greedy responses, its score becomes <strong>8.4%</strong>, rather than 8.6%. The other four greedy scores remain unchanged.</p>
 </section>
-<section id="section-8" aria-labelledby="section-8-heading"><h2 id="section-8-heading"><span class="section-kicker">Part 08</span>Second benchmark: four sampled answers per problem</h2>
+<section id="section-8" aria-labelledby="section-8-heading">
+<div class="section-no">08 / Sampled evaluation</div>
+<h2 id="section-8-heading">Second benchmark: four sampled answers per problem</h2>
 <p>We then evaluated the same five model checkpoints with <strong>stochastic sampling</strong>. This asks a different question: how often does the model generate a correct answer when it explores alternatives, and how many problems can four attempts cover?</p>
 <p>At temperature 1, candidate tokens are sampled from the model's probability distribution. Top-p sampling with <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>0.95</mn></mrow><annotation encoding="application/x-tex">p=0.95</annotation></semantics></math></span> restricts that choice to a set of tokens covering approximately 95% of the probability mass.</p>
 <h3>Sampled evaluation settings</h3>
@@ -773,7 +810,9 @@ Assistant:
 <p>Step 200 combined the highest observed sampled mean with fewer capped answers and a lower mean generated length than base. Longer output was not a requirement for the improvement we measured.</p>
 <p>We independently regraded <strong>all 10,000 sampled responses</strong> across the five models. Every stored score matched regrading, and the merged outputs matched the individual question files.</p>
 </section>
-<section id="section-9" aria-labelledby="section-9-heading"><h2 id="section-9-heading"><span class="section-kicker">Part 09</span>What greedy and sampled decoding tell us together</h2>
+<section id="section-9" aria-labelledby="section-9-heading">
+<div class="section-no">09 / Reading the results</div>
+<h2 id="section-9-heading">What greedy and sampled decoding tell us together</h2>
 <p>The two evaluations support an improvement relative to the corresponding base-model result:</p>
 <div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable data table"><table>
 <thead>
@@ -812,19 +851,25 @@ Assistant:
 <p>We also examined a 1,024-token calculation from the saved sampled answers: responses that had not stopped by that point would have been capped and scored zero. For step 200, this gives <strong>4.65%</strong>, compared with <strong>4.80%</strong> under the full 8,192-token limit. The larger budget contributed three additional correct answers out of 2,000 in this pass.</p>
 <p>For context, the Olmicro report <a class="citation" href="#ref-olmicro" role="doc-biblioref" aria-label="Reference 1">[1]</a> gives a 275M result of <strong>3.1% → 6.3% after 400 RL steps</strong>, using its own four-sample, 32k-token evaluation. Our greedy 8.6% and sampled 4.80% come from different settings. Cross-paper comparisons require matching those settings; the controlled gains reported here are relative to our own base model within each protocol.</p>
 </section>
-<section id="section-10" aria-labelledby="section-10-heading"><h2 id="section-10-heading"><span class="section-kicker">Part 10</span>Why we stopped at 200 updates</h2>
+<section id="section-10" aria-labelledby="section-10-heading">
+<div class="section-no">10 / The compute boundary</div>
+<h2 id="section-10-heading">Why we stopped at 200 updates</h2>
 <p>We stopped this experiment at <strong>200 applied updates because of the available compute budget</strong>. The original training recipe targeted 400 updates, but this report covers the completed run through 200.</p>
 <p>The recorded training rounds alone summed to about 10.6 hours on the local GPU. The experiment included 500 generation rounds and 16,000 candidate training answers. Fitting the job into memory made local experimentation possible; generating those answers still had a substantial time cost.</p>
 <p>We had reasons to want to continue. Greedy accuracy made its largest observed jump between steps 150 and 200, and sampled accuracy rose overall from 2.05% to 4.80%. We had not established that training had converged.</p>
 <p>The positive trajectory suggests there may be room for further improvement when more compute is available. That remains an expectation to test: the last sampled increase, from 4.55% to 4.80%, was modest, and additional training can also plateau or regress. We have no measurements beyond step 200 and do not project future scores in the graphs.</p>
 <p>A continuation would keep the same held-out evaluation protocols and save additional checkpoints, so that any later gains could be measured against the results already recorded here.</p>
 </section>
-<section id="section-11" aria-labelledby="section-11-heading"><h2 id="section-11-heading"><span class="section-kicker">Part 11</span>What this experiment demonstrated</h2>
+<section id="section-11" aria-labelledby="section-11-heading">
+<div class="section-no">11 / What we learned</div>
+<h2 id="section-11-heading">What this experiment demonstrated</h2>
 <p>Within the first 200 applied updates, a 275M base model improved on held-out mathematics under both evaluation protocols. Greedy accuracy rose from <strong>1.2% to 8.6%</strong>. Mean sampled accuracy rose from <strong>2.05% to 4.80%</strong>, and four-attempt question coverage rose from <strong>7.4% to 14.0%</strong>.</p>
 <p>The result came from a combination of verifiable final-answer rewards, group-relative learning, and memory-efficient optimization. PocketRL provided a practical way to put those pieces together on a local 8 GB GPU, while preserving checkpoints and enough evidence to examine the results.</p>
 <p>The study ended at the compute-budget boundary of 200 updates. Its measured gains make continued training worth investigating; the next step is to measure additional checkpoints with the same care, rather than assume the curve's future shape.</p>
 </section>
-<section id="references" aria-labelledby="references-heading"><h2 id="references-heading"><span class="section-kicker">Sources</span>References</h2>
+<section id="references" aria-labelledby="references-heading">
+<div class="section-no">Sources</div>
+<h2 id="references-heading">References</h2>
 <ol class="references">
 <li id="ref-olmicro"><strong>Samaga, Y., Malik, S., Morgan, M., et al. (2026).</strong> <a href="https://allenai.org/papers/olmicro"><cite>Olmicro: Scaling Down to Accelerate the Science of Language Models.</cite></a> Allen Institute for AI. See Section 2.1 for architecture and Section 4.1, Table 5, for the RL-Zero results and evaluation settings.</li>
 <li id="ref-olmicro-code"><strong>Allen Institute for AI.</strong> <a href="https://github.com/allenai/olmicro">Olmicro: official model and training-code repository.</a></li>
@@ -838,28 +883,65 @@ Assistant:
 <li id="ref-experiment"><strong>This experiment (2026).</strong> Saved-log statistics, benchmark counts, and figure inputs: <a download="benchmark-data.csv" href="assets/olmicro-275m-rl-200/benchmark-data.csv">benchmark CSV</a> and <a download="experiment-data.json" href="assets/olmicro-275m-rl-200/experiment-data.json">experiment data with source paths and hashes</a>. These measurements are from our run, rather than the cited papers.</li>
 </ol>
 </section>
-<footer class="article-footer"><a href="index.html">← All posts</a><a href="#top">Back to top ↑</a></footer>
 </article>
 </div>
 </main>
+<footer class="container article-footer">
+  <a href="index.html">← All posts</a>
+  <a class="related" href="olmicro-275m-tts-neucodec.html">Related post · Teaching Olmicro-275M to speak ↗</a>
+  <a href="#top">Back to top ↑</a>
+</footer>
 <script>
 (() => {
-  const contents = document.querySelector('.contents');
-  const narrow = matchMedia('(max-width: 880px)');
-  contents.open = !narrow.matches;
-  narrow.addEventListener('change', () => { contents.open = !narrow.matches; });
+  const sidebar = document.getElementById('contents');
+  const toggle = document.querySelector('.nav-toggle');
+  const narrow = matchMedia('(max-width: 960px)');
+  function setMenu(open) {
+    toggle.hidden = !narrow.matches;
+    toggle.setAttribute('aria-expanded', open);
+    toggle.setAttribute('aria-label', open ? 'Hide contents' : 'Show contents');
+    sidebar.hidden = narrow.matches && !open;
+    sidebar.classList.toggle('open', open);
+  }
+  setMenu(false);
+  narrow.addEventListener('change', () => setMenu(false));
+  toggle.addEventListener('click', () => {
+    setMenu(sidebar.hidden);
+    if (!sidebar.hidden) sidebar.querySelector('[aria-current]')?.focus();
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && sidebar.classList.contains('open')) {
+      setMenu(false);
+      toggle.focus();
+    }
+  });
+  function closeOutside(event) {
+    if (sidebar.classList.contains('open') && !sidebar.contains(event.target) && !toggle.contains(event.target)) {
+      setMenu(false);
+    }
+  }
+  document.addEventListener('focusin', closeOutside);
+  document.addEventListener('click', closeOutside);
+  sidebar.addEventListener('click', event => {
+    if (event.target.closest('a')) setMenu(false);
+  });
+
   const progress = document.querySelector('.progress');
   const links = [...document.querySelectorAll('.contents a')];
-  const sections = [...document.querySelectorAll('.article section')];
+  const sections = links.map(link => document.getElementById(link.hash.slice(1)));
   const update = () => {
     const total = document.documentElement.scrollHeight - innerHeight;
-    progress.style.width = `${total > 0 ? Math.min(100, scrollY / total * 100) : 0}%`;
+    progress.style.transform = `scaleX(${total > 0 ? Math.min(1, Math.max(0, scrollY / total)) : 0})`;
     let current = sections[0];
     for (const section of sections) if (section.getBoundingClientRect().top <= 150) current = section;
     if (total - scrollY < 2) current = sections[sections.length - 1];
-    for (const link of links) {
-      if (link.hash === `#${current.id}`) link.setAttribute('aria-current', 'location');
-      else link.removeAttribute('aria-current');
+    const active = links[sections.indexOf(current)];
+    if (!active.hasAttribute('aria-current')) {
+      for (const link of links) link.removeAttribute('aria-current');
+      active.setAttribute('aria-current', 'location');
+      if (!narrow.matches && sidebar.scrollHeight > sidebar.clientHeight) {
+        sidebar.scrollTop = active.offsetTop - sidebar.clientHeight / 2;
+      }
     }
   };
   let scheduled = false;
@@ -870,6 +952,7 @@ Assistant:
     }
   }, {passive: true});
   addEventListener('resize', update);
+  new ResizeObserver(update).observe(document.body);
   for (const details of document.querySelectorAll('.animation')) {
     const image = details.querySelector('img');
     const replay = () => {

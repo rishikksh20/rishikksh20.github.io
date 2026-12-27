@@ -68,7 +68,7 @@ h3 { font-size: 17px; letter-spacing: -.015em; line-height: 1.5; }
 .post-list li + li { margin-top: 12px; }
 .post-list li:nth-child(n+4) { display: none; }
 .post-list time, .dates, footer { font: 13px/1.65 var(--mono); color: var(--muted); }
-.post-list time { flex: none; }
+.post-list time { flex: 0 0 12ch; }
 .post-list a { font-weight: 530; line-height: 1.55; }
 .job + .job, .project + .project, .publication + .publication { margin-top: 23px; }
 .job header { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 3px 12px; align-items: baseline; }
