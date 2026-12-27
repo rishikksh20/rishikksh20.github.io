@@ -70,12 +70,19 @@ h3 { font-size: 17px; letter-spacing: -.015em; line-height: 1.5; }
 .post-list time, .dates, footer { font: 13px/1.65 var(--mono); color: var(--muted); }
 .post-list time { flex: none; }
 .post-list a { font-weight: 530; line-height: 1.55; }
-.job + .job, .project + .project { margin-top: 23px; }
+.job + .job, .project + .project, .publication + .publication { margin-top: 23px; }
 .job header { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 3px 12px; align-items: baseline; }
 .job h3 span { font-weight: 440; color: var(--muted); }
-.job p, .project p, dd { margin-top: 4px; font-size: 15.5px; line-height: 1.7; }
+.job p, .project p, #publications p, dd { margin-top: 4px; font-size: 15.5px; line-height: 1.7; }
 .project h3 a { display: inline-flex; align-items: center; gap: 7px; }
 .project .icon { width: 15px; height: 15px; }
+#publications .authors { color: var(--muted); font-size: 14px; }
+.authors a { color: inherit; text-decoration: underline; text-decoration-color: var(--line); }
+.authors a:hover { color: var(--accent); text-decoration-color: currentColor; }
+.paper-links { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 18px; margin-top: 8px; font-size: 14px; }
+.paper-links span { color: var(--muted); font: 13px/1.65 var(--mono); }
+.code-citations { margin-top: 26px; padding-left: 16px; border-left: 2px solid var(--line); }
+.code-citations > a { display: inline-block; margin-top: 6px; font-size: 14px; }
 .skills { display: grid; grid-template-columns: 165px 1fr; gap: 14px 16px; font-size: 15.5px; }
 .skills dd { margin: 0; }
 #education p, #contact p { font-size: 16px; }
@@ -118,6 +125,7 @@ footer > span { margin-right: auto; }
   h2 { font-size: 22px; }
   .post-list li { display: block; }
   .post-list time { display: block; margin-bottom: 4px; }
+  .paper-links { display: grid; grid-template-columns: repeat(2, max-content); gap: 5px 22px; }
   .job header, .skills { display: block; }
   .dates { display: block; margin: 3px 0; }
   .skills dt:not(:first-child) { margin-top: 12px; }
@@ -134,5 +142,5 @@ footer > span { margin-right: auto; }
   .page { display: block; width: auto; margin: 0; }
   .profile, footer, .skip-link { display: none; }
   body { background: white; }
-  .job, .project { break-inside: avoid; }
+  .job, .project, .publication, .code-citations { break-inside: avoid; }
 }

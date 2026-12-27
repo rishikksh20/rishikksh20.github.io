@@ -17,6 +17,12 @@ MyClone's embedding migration (1,536→512 dimensions), approximately 3× lower 
 
 Repository stars and forks are a dated measure of community interest. They do not establish citation counts, production adoption or benchmark superiority. Paper implementations credit the original research and code references through their linked repositories.
 
+## Publications and software references
+
+The December 2026 update uses the author lists and conference details from [Flinders University for ACIIW 2023](https://researchnow.flinders.edu.au/en/publications/social-event-context-and-affect-prediction-in-group-videos/) and [Oak Ridge National Laboratory for ICCTICT 2016](https://impact.ornl.gov/en/publications/gsm-based-smart-home-and-digital-notice-board/). The citation and version counts are static snapshots supplied with the Google Scholar links.
+
+Two papers explicitly reference the software. [Multimodal Fish Feeding Intensity Assessment in Aquaculture](https://arxiv.org/pdf/2309.05058#page=7) links to ViViT-pytorch in footnote 5. [Precise Mapping of Linear Shelterbelt Forests in Agricultural Landscapes](https://www.mdpi.com/1999-4907/17/1/91) lists ResUnet in Table A1. The [Google Scholar search](https://scholar.google.com/scholar?q=rishikksh20) looks for mentions of the GitHub username and is separate from the citation counts for the two authored papers.
+
 ## Quantified community interest
 
 Live GitHub API counts matched the user-supplied October 18, 2026 snapshot exactly.
