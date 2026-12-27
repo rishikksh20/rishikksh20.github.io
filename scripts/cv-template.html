@@ -3,86 +3,77 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#272822" />
+  <meta name="theme-color" content="#f6f5ef" />
   <title>Rishikesh — Detailed CV &amp; Research Profile</title>
   <meta name="description" content="Rishikesh's detailed CV: AI research, voice systems, LLM architectures, efficient inference, open-source projects and professional experience." />
   <link rel="canonical" href="https://rishikksh20.github.io/resume.html" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/theme.css" />
+  <script src="assets/theme.js"></script>
   <style>
     :root {
-      color-scheme: light;
-      --canvas: #e9e6df;
-      --paper: #f8f6f1;
-      --ink: #272332;
-      --body: #393341;
-      --muted: #625c65;
-      --line: #d6d1c8;
-      --accent: #5e3d83;
-      --sage: #365843;
-      --charcoal: #272822;
-      --green: #a6e22e;
-      --cyan: #66d9ef;
-      --mono: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
       --font: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; scroll-padding-top: 110px; }
-    body { margin: 0; background: var(--canvas); color: var(--body); font: 16px/1.85 var(--font); -webkit-font-smoothing: antialiased; }
+    body { margin: 0; background: var(--paper); color: var(--body); font: 16px/1.85 var(--font); -webkit-font-smoothing: antialiased; }
     a { color: var(--accent); text-underline-offset: 4px; text-decoration-thickness: 1px; }
-    a:hover { color: var(--sage); }
+    a:hover { color: var(--ink); }
     a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
     button { font: inherit; }
-    ::selection { background: #dce6da; color: var(--ink); }
-    .skip-link { position: fixed; top: -80px; left: 16px; z-index: 30; padding: 10px 18px; background: var(--green); color: var(--charcoal); border-radius: 6px; }
+    .skip-link { position: fixed; top: -80px; left: 16px; z-index: 30; padding: 10px 18px; background: var(--accent); color: var(--paper); border-radius: 6px; }
     .skip-link:focus { top: 12px; }
 
-    .cv-header { position: sticky; top: 0; z-index: 20; background: var(--charcoal); border-bottom: 1px solid #49483e; color: #f8f8f2; }
+    .cv-header { position: sticky; top: 0; z-index: 20; background: var(--paper); border-bottom: 1px solid var(--line); color: var(--ink); }
     .header-inner { max-width: 1340px; margin: auto; padding: 17px 36px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
-    .back { display: flex; align-items: center; gap: 12px; color: #f8f8f2; font-size: 14px; font-weight: 650; text-decoration: none; }
-    .back:hover { color: var(--green); }
-    .mark { display: grid; place-items: center; width: 38px; height: 38px; border: 1px solid #75715e; border-radius: 10px; color: var(--green); font-size: 20px; font-weight: 750; letter-spacing: -1px; }
-    .header-actions { display: flex; align-items: center; gap: 10px; }
-    .header-actions a, .header-actions button { border: 1px solid #75715e; border-radius: 7px; background: transparent; color: #f8f8f2; padding: 9px 14px; font-size: 13px; font-weight: 600; line-height: 1.6; text-decoration: none; cursor: pointer; }
-    .header-actions a { color: var(--cyan); }
-    .header-actions a:hover { background: #3e3d32; border-color: #a5a08b; }
-    .header-actions button { background: var(--green); border-color: var(--green); color: var(--charcoal); }
-    .header-actions button:hover { background: #b8ed4c; border-color: #b8ed4c; }
-    .cv-header a:focus-visible, .cv-header button:focus-visible { outline-color: var(--cyan); }
+    .back { display: flex; align-items: center; gap: 12px; color: var(--ink); font-size: 14px; font-weight: 650; text-decoration: none; }
+    .site-links { display: flex; align-items: center; gap: 22px; }
+    .site-links a + a { color: var(--accent); font-size: 14px; text-decoration: none; }
+    .site-links a + a:hover { text-decoration: underline; }
+    .back:hover { color: var(--accent); }
+    .mark { display: grid; place-items: center; width: 38px; height: 38px; border: 1px solid var(--line); border-radius: 10px; color: var(--accent); font-size: 20px; font-weight: 750; letter-spacing: -1px; }
+    .header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+    .header-actions a, .header-actions button { border: 1px solid var(--line); border-radius: 7px; background: transparent; color: var(--ink); padding: 9px 14px; font-size: 13px; font-weight: 600; line-height: 1.6; text-decoration: none; cursor: pointer; }
+    .header-actions a { color: var(--accent); }
+    .header-actions a:hover { background: var(--soft); border-color: var(--accent); }
+    .header-actions button { background: var(--accent); border-color: var(--accent); color: var(--paper); }
+    .header-actions button:hover { background: var(--ink); border-color: var(--ink); }
+    .cv-header a:focus-visible, .cv-header button:focus-visible { outline-color: var(--accent); }
 
     .cv-layout { display: grid; grid-template-columns: 224px minmax(0, 1fr); align-items: start; gap: 36px; max-width: 1340px; margin: auto; padding: 40px 36px 60px; }
     .cv-sidebar { position: sticky; top: 112px; max-height: calc(100dvh - 136px); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: #aaa598 transparent; padding: 8px 12px 12px 0; }
-    .cv-sidebar > p { margin: 0 0 20px; color: var(--sage); font: 700 11px/1.8 var(--mono); letter-spacing: 1px; }
-    .toc { display: flex; flex-direction: column; gap: 3px; border-left: 1px solid #c3beb3; }
-    .toc a { border-left: 2px solid transparent; margin-left: -1px; padding: 8px 10px 8px 14px; border-radius: 0 6px 6px 0; color: #4d4557; font-size: 13px; font-weight: 550; line-height: 1.55; text-decoration: none; }
-    .toc a:hover { border-left-color: var(--sage); background: #dedbd2; color: var(--ink); }
+    .cv-sidebar > p { margin: 0 0 20px; color: var(--accent); font: 700 11px/1.8 var(--mono); letter-spacing: 1px; }
+    .toc { display: flex; flex-direction: column; gap: 3px; border-left: 1px solid var(--line); }
+    .toc a { border-left: 2px solid transparent; margin-left: -1px; padding: 8px 10px 8px 14px; border-radius: 0 6px 6px 0; color: var(--body); font-size: 13px; font-weight: 550; line-height: 1.55; text-decoration: none; }
+    .toc a:hover { border-left-color: var(--accent); background: var(--soft); color: var(--ink); }
     .toc a:focus-visible { outline-offset: -2px; }
     .cv-sidebar > small { display: block; margin-top: 25px; padding-left: 14px; color: var(--muted); font: 400 11px/1.9 var(--mono); }
 
-    .cv-document { min-width: 0; padding: 38px 46px 46px; border: 1px solid var(--line); border-top: 3px solid var(--sage); border-radius: 12px; background: var(--paper); box-shadow: 0 6px 24px #27233205; }
-    .document-label { margin: 0 0 28px; color: var(--sage); font: 600 10px/1.8 var(--mono); letter-spacing: 1.25px; }
+    .cv-document { min-width: 0; padding: 38px 46px 46px; border: 1px solid var(--line); border-top: 3px solid var(--accent); border-radius: 12px; background: var(--surface); }
+    .document-label { margin: 0 0 28px; color: var(--accent); font: 600 10px/1.8 var(--mono); letter-spacing: 1.25px; }
     .cv-content h1 { margin: 0 0 18px; color: var(--ink); font-size: clamp(40px, 5vw, 58px); font-weight: 750; line-height: 1.1; letter-spacing: -.055em; }
     .cv-content h1 + p { margin-bottom: 16px; color: var(--ink); font-size: 18px; line-height: 1.65; }
     .cv-content h1 + p strong { font-weight: 650; }
-    .cv-content h1 + p + p, .cv-content h1 + p + p + p { color: #514a59; font-size: 14px; line-height: 1.9; }
+    .cv-content h1 + p + p, .cv-content h1 + p + p + p { color: var(--muted); font-size: 14px; line-height: 1.9; }
     .cv-content h1 + p + p + p { padding-bottom: 8px; }
     .cv-content h2 { margin: 50px 0 20px; border-top: 1px solid var(--line); padding-top: 24px; color: var(--ink); font-size: 27px; font-weight: 720; line-height: 1.35; letter-spacing: -.035em; }
     .cv-content h3 { margin: 30px 0 14px; color: var(--ink); font-size: 20px; font-weight: 700; line-height: 1.5; letter-spacing: -.02em; }
     .cv-content p { margin: 0 0 18px; }
     .cv-content ul { margin: 16px 0 22px; padding-left: 22px; }
     .cv-content li { margin: 9px 0; padding-left: 3px; }
-    .cv-content li::marker { color: var(--sage); }
+    .cv-content li::marker { color: var(--accent); }
     .cv-content strong { color: var(--ink); font-weight: 650; }
-    .cv-content em { color: #625965; font-size: 14px; }
+    .cv-content em { color: var(--muted); font-size: 14px; }
     .cv-content a { overflow-wrap: anywhere; }
     .table-scroll { max-width: 100%; overflow-x: auto; margin: 22px 0 28px; border: 1px solid var(--line); border-radius: 8px; }
     .cv-content table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.75; }
-    .cv-content th { background: #e5e9df; color: #2d4334; font-weight: 650; text-align: left; }
+    .cv-content th { background: var(--subtle); color: var(--ink); font-weight: 650; text-align: left; }
     .cv-content th, .cv-content td { border-bottom: 1px solid var(--line); padding: 12px 14px; vertical-align: top; }
     .cv-content td { min-width: 60px; }
     .cv-content td:first-child { font-weight: 550; }
     .cv-content tr:last-child td { border-bottom: 0; }
     .mobile-contents { display: none; }
-    .cv-footer { display: flex; justify-content: space-between; gap: 20px; max-width: 1268px; margin: 0 auto; border-top: 1px solid #cbc6bc; padding: 24px 0 36px; color: #5d5662; font: 400 11px/1.8 var(--mono); }
+    .cv-footer { display: flex; justify-content: space-between; gap: 20px; max-width: 1268px; margin: 0 auto; border-top: 1px solid var(--line); padding: 24px 0 36px; color: var(--muted); font: 400 11px/1.8 var(--mono); }
 
     @media (max-width: 1100px) {
       .header-inner { padding-inline: 26px; }
@@ -97,19 +88,20 @@
       .cv-layout { display: block; padding: 26px 20px 40px; }
       .cv-sidebar { display: none; }
       .cv-document { padding: 28px; }
-      .mobile-contents { display: block; margin-bottom: 30px; border: 1px solid var(--line); border-radius: 8px; background: #eeece5; padding: 12px 16px; }
+      .mobile-contents { display: block; margin-bottom: 30px; border: 1px solid var(--line); border-radius: 8px; background: var(--subtle); padding: 12px 16px; }
       .mobile-contents summary { color: var(--ink); font-size: 14px; font-weight: 650; cursor: pointer; }
-      .mobile-contents summary::marker { color: var(--sage); }
+      .mobile-contents summary::marker { color: var(--accent); }
       .mobile-contents .toc { margin-top: 16px; }
       .document-label { margin-bottom: 22px; }
       .cv-footer { margin-inline: 20px; }
     }
-    @media (max-width: 540px) {
+    @media (max-width: 690px) {
       html { scroll-padding-top: 130px; }
       .header-inner { flex-wrap: wrap; gap: 10px; padding: 12px 18px; }
       .back { gap: 8px; font-size: 13px; }
       .mark { width: 30px; height: 30px; border-radius: 8px; font-size: 17px; }
-      .header-actions { gap: 7px; }
+      .header-actions { order: 1; width: 100%; gap: 7px; }
+      .header-actions a span { display: none; }
       .header-actions a, .header-actions button { padding: 8px 10px; font-size: 12px; }
       .cv-layout { padding: 18px 12px 32px; }
       .cv-document { padding: 25px 20px 30px; border-radius: 9px; }
@@ -157,7 +149,7 @@
 <body>
   <!-- Generated by scripts/build_cv.py from PROFILE.md. Edit the Markdown or template. -->
   <a class="skip-link" href="#cv">Skip to CV</a>
-  <header class="cv-header"><div class="header-inner"><a class="back" href="index.html"><span class="mark" aria-hidden="true">R</span><span>← Portfolio</span></a><div class="header-actions"><a href="PROFILE.md" download>Download Markdown ↓</a><button type="button" id="print-cv">Print / save PDF</button></div></div></header>
+  <header class="cv-header"><div class="header-inner"><nav class="site-links" aria-label="Site"><a class="back" href="index.html"><span class="mark" aria-hidden="true">R</span><span>← Portfolio</span></a><a href="blogs/index.html">Blog</a></nav><div class="header-actions"><a href="PROFILE.md" download><span>Download </span>Markdown ↓</a><button type="button" id="print-cv">Print / save PDF</button></div><button class="theme-toggle" type="button" hidden></button></div></header>
   <div class="cv-layout">
     <aside class="cv-sidebar" aria-label="CV sections"><p>PROFILE / RESEARCH / EXPERIENCE</p><nav class="toc" aria-label="CV table of contents"><!-- CONTENTS --></nav><small>Updated 18 October 2026<br />New Delhi, India</small></aside>
     <main class="cv-document" id="cv">

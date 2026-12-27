@@ -6,9 +6,9 @@ I build at the intersection of **model research and practical AI systems**: spee
 
 I have **10+ years in software development, including 8+ years in AI and generative systems**. I am **Co-founder & CTO at Dubpro.ai / DeepSync Technologies**, and recently completed a six-month AI consulting engagement with **MyClone.is**.
 
-**[Explore my portfolio](https://rishikksh20.github.io/)** · **[Detailed CV](PROFILE.md)** · **[Printable résumé](https://rishikksh20.github.io/resume.html)** · **[Original résumé](docs/Rishikesh_Resume.docx)**
+**[Explore my portfolio](https://rishikksh20.github.io/)** · **[Research blog](https://rishikksh20.github.io/blogs/)** · **[Detailed CV](PROFILE.md)** · **[Printable résumé](https://rishikksh20.github.io/resume.html)** · **[Résumé (PDF)](docs/Rishikesh_Resume.pdf)**
 
-[GitHub](https://github.com/rishikksh20) · [X / @ai_rishikesh](https://twitter.com/ai_rishikesh) · [rishikksh20@gmail.com](mailto:rishikksh20@gmail.com)
+[GitHub](https://github.com/rishikksh20) · [X / @ai_rishikesh](https://x.com/ai_rishikesh) · [rishikksh20@gmail.com](mailto:rishikksh20@gmail.com)
 
 ## Research with an open-source footprint
 
@@ -76,7 +76,7 @@ A real-time assistant demo for inbound/outbound Twilio calls, browser WebRTC, an
 | Data Scientist | Humonics Global · Gurugram | Dec 2017–Oct 2018 |
 | Software Engineer | Nucleus Software · India | Jun 2015–Dec 2017 |
 
-At **MyClone**, my résumé reports approximately **3× lower vector storage**, **2–2.5× faster retrieval**, and **15–20% lower voice-chat latency** after migrating embeddings from 1,536 to 512 dimensions. At **Dubpro.ai**, it reports approximately **2× faster dubbing** through agentic RAG workflows with human review. These figures come from the [supplied résumé](docs/Rishikesh_Resume.docx).
+At **MyClone**, my résumé reports approximately **3× lower vector storage**, **2–2.5× faster retrieval**, and **15–20% lower voice-chat latency** after migrating embeddings from 1,536 to 512 dimensions. At **Dubpro.ai**, it reports approximately **2× faster dubbing** through agentic RAG workflows with human review. These figures come from the [supplied résumé](docs/Rishikesh_Resume.pdf).
 
 **Education:** B.Tech, Electronics and Instrumentation Engineering — National Institute of Technology Silchar, **2011–2015**.
 
@@ -96,18 +96,18 @@ See the [detailed profile](PROFILE.md) for experience, project status, and resea
 
 I am interested in research collaborations and engineering problems involving **voice AI, efficient LLMs, GPU inference, generative audio, and intelligent agents**.
 
-[Email me](mailto:rishikksh20@gmail.com) · [GitHub](https://github.com/rishikksh20) · [X](https://twitter.com/ai_rishikesh)
+[Email me](mailto:rishikksh20@gmail.com) · [GitHub](https://github.com/rishikksh20) · [X](https://x.com/ai_rishikesh)
 
 ## About this portfolio
 
-The website and CV draw on [ABOUTME.md](ABOUTME.md), the [original résumé](docs/Rishikesh_Resume.docx), public repositories, and the supplied October 18, 2026 review. [Source notes](docs/portfolio-sources.md) document the collection scope.
+The website and CV draw on [ABOUTME.md](ABOUTME.md), the [original résumé](docs/Rishikesh_Resume.pdf), public repositories, and the supplied October 18, 2026 review. [Source notes](docs/portfolio-sources.md) document the collection scope.
 
 | File | Purpose |
 |---|---|
 | [index.html](index.html) | Public portfolio website |
 | [PROFILE.md](PROFILE.md) | Detailed professional profile and CV |
 | [resume.html](resume.html) | Readable, printable CV |
-| [docs/Rishikesh_Resume.docx](docs/Rishikesh_Resume.docx) | Original résumé |
+| [docs/Rishikesh_Resume.pdf](docs/Rishikesh_Resume.pdf) | Résumé PDF |
 | [docs/portfolio-sources.md](docs/portfolio-sources.md) | Source notes and claim boundaries |
 
 Preview the static site locally from this directory:

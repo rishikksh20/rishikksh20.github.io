@@ -4,7 +4,7 @@ Collected and reviewed on **18 October 2026** before the portfolio update.
 
 ## Personal and professional sources
 
-- [Original résumé](Rishikesh_Resume.docx): name, New Delhi location, email/phone, employment history and responsibilities, performance figures, skills, education and languages.
+- [Résumé (PDF)](Rishikesh_Resume.pdf): name, New Delhi location, email/phone, employment history and responsibilities, performance figures, skills, education and languages.
 - [ABOUTME.md](../ABOUTME.md): research interests, founder role, former MyClone consulting work, project inventory and public contact links.
 - User-supplied GitHub portfolio review in the task: dated project engagement snapshot and technical summaries, cross-checked against GitHub metadata and READMEs below.
 - [Public GitHub profile](https://github.com/rishikksh20): public repository links, Dubpro affiliation, New Delhi location and X account.
@@ -13,9 +13,15 @@ The résumé reports 10+ years in software, including 8+ years in AI; ABOUTME us
 
 ## Attribution of results
 
-MyClone's embedding migration (1,536→512 dimensions), approximately 3× lower vector storage, 2–2.5× faster retrieval and 15–20% lower voice-chat latency, plus Dubpro's approximately 2× dubbing improvement, are reported in the supplied résumé. They were not independently benchmarked in this review. No missing calendar dates, publications, awards, citations or customer deployments were inferred. An unverified LinkedIn URL from the old website was removed.
+MyClone's embedding migration (1,536→512 dimensions), approximately 3× lower vector storage, 2–2.5× faster retrieval and 15–20% lower voice-chat latency, plus Dubpro's approximately 2× dubbing improvement, are reported in the supplied résumé. They were not independently benchmarked in this review. No missing calendar dates, publications, awards, citations or customer deployments were inferred. The [LinkedIn profile](https://www.linkedin.com/in/rishikeshkumar) was subsequently verified through [Dubpro’s employee listing](https://in.linkedin.com/company/dubpro).
 
 Repository stars and forks are a dated measure of community interest. They do not establish citation counts, production adoption or benchmark superiority. Paper implementations credit the original research and code references through their linked repositories.
+
+## Publications and software references
+
+The December 2026 update uses the author lists and conference details from [Flinders University for ACIIW 2023](https://researchnow.flinders.edu.au/en/publications/social-event-context-and-affect-prediction-in-group-videos/) and [Oak Ridge National Laboratory for ICCTICT 2016](https://impact.ornl.gov/en/publications/gsm-based-smart-home-and-digital-notice-board/). The citation and version counts are static snapshots supplied with the Google Scholar links.
+
+Two papers explicitly reference the software. [Multimodal Fish Feeding Intensity Assessment in Aquaculture](https://arxiv.org/pdf/2309.05058#page=7) links to ViViT-pytorch in footnote 5. [Precise Mapping of Linear Shelterbelt Forests in Agricultural Landscapes](https://www.mdpi.com/1999-4907/17/1/91) lists ResUnet in Table A1. The [Google Scholar search](https://scholar.google.com/scholar?q=rishikksh20) looks for mentions of the GitHub username and is separate from the citation counts for the two authored papers.
 
 ## Quantified community interest
 
@@ -64,9 +70,11 @@ Live GitHub API counts matched the user-supplied October 18, 2026 snapshot exact
 - **Coding Agent RL Lab** — stateful code-repair environment with immutable tasks,4tools(list/read/patch/tests), frozen source, independent binary correctness grading, Docker resource/network sandbox; CPU Transformers rollouts/heldout evaluation; optional native TRL GRPO + LoRA/full training integration, evidence/checkpoint auditing and OpenCode/custom MCP bridge.1star/0forks. [README](https://github.com/rishikksh20/rl-env-harness-training/blob/master/README.md)
   - Latest Phase4status(Oct16) reports183regression tests passing, genuine LFM2.5-350M model probe and capacity measurement,4genuine heldout attempts with0verified successes. Fixture integration exercises real TRL/optimizer/checkpoint mechanics, but informative pretrained learning/update and genuine checkpoint improvement remain open. Describe **research infrastructure**, never demonstrated RL model improvement. [Status](https://github.com/rishikksh20/rl-env-harness-training/blob/master/docs/PHASE_4_STATUS.md)
 
-## Verifiable external contribution
+## Open Source Contributions
 
-- **AcademiCodec/HiFi-Codec** — [PR#8 “Remove minor bugs from HiFi-Codec code”](https://github.com/yangdongchao/AcademiCodec/pull/8) authored by rishikksh20 and **merged**. Changes include missing MelSpectrogram import, handling input tensor shape in encode, and adding required module files with upstream attribution. Correct portfolio copy: “Contributed merged bug fixes to the AcademiCodec HiFi-Codec implementation.” Distinguish contribution from repository/paper authorship.
+- **[AcademiCodec](https://github.com/yangdongchao/AcademiCodec)** — Rishikesh reports implementing HiFi-Codec. [PR #8](https://github.com/yangdongchao/AcademiCodec/pull/8) documents additional bug fixes.
+
+- **[Coqui TTS](https://github.com/coqui-ai/TTS)** — [v0.0.12](https://github.com/coqui-ai/TTS/releases/tag/v0.0.12) credits @rishikksh20 and @erogol for the initial HiFi-GAN implementation. [v0.1.0](https://github.com/coqui-ai/TTS/releases/tag/v0.1.0) credits @rishikksh20 for the UnivNet GAN vocoder. See also the [project roadmap](https://github.com/coqui-ai/TTS/issues/378) and [PR #16](https://github.com/coqui-ai/TTS/pull/16).
 
 ## Editorial recommendations
 

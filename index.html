@@ -7,8 +7,8 @@
 <title>Rishikesh - AI Research Engineer</title>
 <meta content="Rishikesh — AI research engineer and co-founder of Dubpro.ai. Open-source deep learning, voice AI, efficient language models and intelligent agents." name="description"/>
 <meta content="Rishikesh" name="author"/>
-<meta content="#efede7" name="theme-color"/>
-<meta content="light" name="color-scheme"/>
+<meta content="#f6f5ef" name="theme-color"/>
+<meta content="light dark" name="color-scheme"/>
 <meta content="website" property="og:type"/>
 <meta content="Rishikesh — AI Research Engineer" property="og:title"/>
 <meta content="Building voice AI, efficient models and intelligent agents. Research, open-source projects and experience." property="og:description"/>
@@ -16,547 +16,202 @@
 <meta content="summary" name="twitter:card"/>
 <link href="https://rishikksh20.github.io/" rel="canonical"/>
 <link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/>
-<style>
-    :root {
-      color-scheme: light;
-      --paper: #efede7;
-      --surface: #f8f6f1;
-      --ink: #272332;
-      --body: #393341;
-      --muted: #4d4557;
-      --plum: #292735;
-      --violet: #5e3d83;
-      --lavender: #e2d8ed;
-      --rose: #8c3c59;
-      --blush: #eddce3;
-      --sage: #365843;
-      --leaf: #dce6da;
-      --line: #d0cbc3;
-      --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-      --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; scroll-padding-top: 32px; }
-    body { margin: 0; background: var(--paper); color: var(--ink); font: 15px/1.75 var(--font); -webkit-font-smoothing: antialiased; }
-    body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; background-image: radial-gradient(#8e857826 .7px, transparent .7px); background-size: 20px 20px; }
-    ::selection { background: #dfd1ef; color: var(--plum); }
-    h1, h2, h3, p, figure { margin: 0; }
-    a { color: inherit; text-decoration: none; text-underline-offset: 4px; transition: color .18s, background .18s, border-color .18s, transform .18s; }
-    a:hover { color: var(--violet); }
-    a:focus-visible, summary:focus-visible { outline: 2px solid var(--violet); outline-offset: 5px; border-radius: 3px; }
-    img, svg { display: block; max-width: 100%; }
-    .skip-link { position: fixed; top: -80px; left: 16px; z-index: 100; background: var(--lavender); color: var(--plum); padding: 10px 18px; border-radius: 6px; }
-    .skip-link:focus { top: 12px; }
-    .page-layout { display: grid; grid-template-columns: 244px minmax(0, 1fr); gap: 60px; width: min(1320px, calc(100% - 80px)); margin: 0 auto; align-items: start; }
-    .profile-panel {
-      --sidebar-bg: #272822;
-      --sidebar-ink: #f8f8f2;
-      --sidebar-muted: #c4c4b5;
-      --sidebar-line: #49483e;
-      --sidebar-green: #a6e22e;
-      --sidebar-pink: #f92672;
-      --sidebar-pink-light: #ff79a8;
-      --sidebar-cyan: #66d9ef;
-      position: sticky; top: 24px; min-width: 0; max-height: calc(100vh - 48px); margin: 24px 0; padding: 26px 24px 24px; border: 1px solid var(--sidebar-line); border-radius: 16px; background: var(--sidebar-bg); color: var(--sidebar-ink); overflow-x: hidden; overflow-y: auto; scrollbar-width: thin; scrollbar-color: #75715e transparent;
-    }
-    .profile-panel::selection, .profile-panel ::selection { background: var(--sidebar-pink); color: #171813; }
-    .profile-panel::before { content: ""; position: absolute; top: -80px; right: -105px; width: 250px; height: 250px; border: 1px solid #f926721a; border-radius: 50%; box-shadow: 0 0 0 30px #f9267208, 0 0 0 60px #f9267205; pointer-events: none; }
-    .profile-system { display: flex; align-items: center; justify-content: space-between; font: 10px/1.6 var(--mono); color: var(--sidebar-cyan); letter-spacing: .08em; margin-bottom: 34px; }
-    .system-flower { width: 18px; height: 18px; color: var(--sidebar-pink); }
-    .profile-home { position: relative; display: flex; flex-direction: column; align-items: start; width: fit-content; }
-    .profile-home:hover { color: var(--sidebar-cyan); }
-    .portrait { display: grid; place-items: center; position: relative; background: #3e3d32; border: 3px solid #75715e; border-radius: 16px; width: 76px; height: 76px; overflow: hidden; margin-bottom: 19px; }
-    .portrait > span { position: absolute; color: var(--sidebar-pink-light); font: 30px var(--mono); }
-    .portrait img { position: relative; width: 100%; height: 100%; object-fit: cover; }
-    .profile-name { font-size: 29px; letter-spacing: -1.2px; font-weight: 650; line-height: 1.3; }
-    .name-dot { color: var(--sidebar-pink); }
-    .profile-role { font-size: 13px; color: var(--sidebar-ink); line-height: 1.75; margin-top: 12px; }
-    .profile-role strong { display: block; font-size: 17px; font-weight: 700; line-height: 1.45; }
-    .profile-location { display: flex; align-items: center; gap: 8px; font: 10px/1.8 var(--mono); color: var(--sidebar-muted); margin-top: 15px; }
-    .profile-location::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--sidebar-green); box-shadow: 0 0 0 4px #a6e22e18; flex: 0 0 auto; }
-    .navigation { display: flex; flex-direction: column; gap: 4px; margin-top: 29px; border-top: 1px solid var(--sidebar-line); padding-top: 22px; }
-    .navigation a { display: flex; align-items: center; gap: 11px; font-size: 14px; font-weight: 700; color: var(--sidebar-ink); padding: 9px 10px; margin-inline: -10px; border: 1px solid transparent; border-radius: 6px; }
-    .nav-index { flex-shrink: 0; min-width: 2ch; font: 600 11px/1.2 var(--mono); color: var(--sidebar-muted); }
-    .navigation a:hover { color: var(--sidebar-ink); background: #3e3d32; border-color: #75715e; }
-    .navigation a[aria-current="location"] { color: var(--sidebar-cyan); background: #3e3d32; border-color: #75715e; box-shadow: inset 3px 0 0 var(--sidebar-cyan); }
-    .navigation a[aria-current="location"] .nav-index { color: var(--sidebar-cyan); }
-    .profile-panel a:focus-visible { outline-color: var(--sidebar-pink); }
-    .profile-links { margin-top: 26px; }
-    .cv-button { display: flex; justify-content: space-between; align-items: center; background: var(--sidebar-green); color: var(--sidebar-bg); border: 1px solid var(--sidebar-green); border-radius: 6px; padding: 10px 13px; font-size: 12px; font-weight: 600; }
-    .cv-button:hover { color: var(--sidebar-bg); background: #e6db74; border-color: #e6db74; transform: translateY(-2px); }
-    .social-links { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin-top: 18px; font: 600 12px/1.6 var(--font); color: var(--sidebar-cyan); }
-    .social-links a { display: flex; align-items: center; justify-content: center; gap: 4px; padding: 6px 0; white-space: nowrap; }
-    .social-links a + a { border-left: 1px solid var(--sidebar-line); }
-    .profile-links a:not(.cv-button):hover { color: var(--sidebar-pink-light); }
-    .download-link { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 12px; font-weight: 600; color: var(--sidebar-ink); margin-top: 10px; padding-top: 12px; border-top: 1px solid var(--sidebar-line); }
-    .profile-footnote { margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--sidebar-line); font: 600 11px/1.7 var(--mono); color: var(--sidebar-muted); }
-    .profile-footnote span { display: block; margin-top: 6px; font: 600 12px/1.8 var(--font); color: var(--sidebar-ink); }
-    .main-column { min-width: 0; padding-top: 31px; }
-    .intro { position: relative; padding-bottom: 35px; border-bottom: 1px solid var(--line); }
-    .intro-bar { display: flex; align-items: center; justify-content: space-between; gap: 18px; font: 10px/1.7 var(--mono); color: var(--muted); padding-bottom: 18px; border-bottom: 1px solid var(--line); }
-    .intro-bar > span:first-child { color: var(--violet); }
-    .intro-tools { display: flex; align-items: center; gap: 14px; flex-shrink: 0; }
-    .intro-actions { display: flex; align-items: center; gap: 8px; }
-    .intro-status { display: flex; align-items: center; gap: 7px; }
-    .intro-bar i { display: inline-block; width: 5px; height: 5px; border-radius: 50%; background: var(--sage); }
-    .top-link { display: inline-flex; align-items: center; gap: 7px; padding: 6px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--ink); font: 600 12px/1.6 var(--font); white-space: nowrap; }
-    .top-link svg { width: 16px; height: 16px; flex-shrink: 0; }
-    .top-link:hover { color: var(--violet); background: var(--lavender); border-color: #b39acb; }
-    .intro-stage { display: grid; grid-template-columns: minmax(0, 1fr) 230px; gap: 36px; align-items: start; padding-top: 38px; }
-    .eyebrow { display: flex; align-items: center; gap: 9px; font: 10px/1.7 var(--mono); color: var(--violet); letter-spacing: .1em; text-transform: uppercase; margin-bottom: 17px; }
-    .eyebrow::before { content: ""; width: 23px; height: 1px; background: currentColor; }
-    h1 { font-size: clamp(36px, 3.9vw, 55px); font-weight: 600; letter-spacing: -2.4px; line-height: 1.16; text-wrap: balance; }
-    h1 .violet { color: var(--violet); }
-    h1 .sage { color: var(--sage); }
-    h1 .rose { color: var(--rose); }
-    .intro-bio { margin-top: 24px; max-width: 70ch; }
-    .intro-description { font-size: 18px; font-weight: 400; line-height: 1.8; color: var(--body); }
-    .intro-description + .intro-description { margin-top: 16px; }
-    .intro-description strong { font-weight: 650; color: var(--ink); }
-    .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; margin-top: 25px; }
-    .primary-link { display: inline-flex; align-items: center; gap: 16px; background: var(--plum); color: #fff; padding: 10px 16px; border: 1px solid var(--plum); border-radius: 6px; font-size: 12px; font-weight: 550; }
-    .primary-link:hover { color: #fff; background: var(--violet); border-color: var(--violet); transform: translateY(-2px); }
-    .resume-link { gap: 7px; }
-    .resume-link svg { width: 16px; height: 16px; flex-shrink: 0; }
-    .signal-figure { position: relative; align-self: start; margin-top: 78px; }
-    .signal-figure::before { content: ""; position: absolute; inset: 20px -8px 30px; z-index: -1; border-radius: 50%; background: radial-gradient(ellipse, #ede5f48c, #f7e9ed45 45%, transparent 72%); }
-    .signal-figure svg { width: 100%; height: auto; overflow: visible; }
-    .signal-figure figcaption { font: 9px/1.8 var(--mono); text-align: center; color: var(--muted); margin-top: 5px; letter-spacing: .04em; }
-    .orbit { transform-origin: 160px 160px; animation: orbit 90s linear infinite; }
-    .section { padding: 38px 0; border-bottom: 1px solid var(--line); }
-    .section-heading { margin-bottom: 23px; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 18px; }
-    .section-heading h2 { display: flex; align-items: baseline; gap: 12px; font-size: 26px; font-weight: 600; letter-spacing: -.7px; line-height: 1.4; }
-    .section-index { font: 12px/1 var(--mono); letter-spacing: 0; color: var(--violet); }
-    .section-heading > p { font: 13px/1.8 var(--mono); color: var(--muted); }
-    .research-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
-    .research-project { position: relative; padding: 22px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; transition: border-color .2s, transform .2s; }
-    .research-project::before { content: ""; position: absolute; left: 22px; top: -1px; width: 36px; height: 2px; background: #b39acb; }
-    .research-project:nth-child(3n + 2)::before { background: #caa5b3; }
-    .research-project:nth-child(3n)::before { background: #9bb49b; }
-    .research-project:hover { border-color: #bda9d0; transform: translateY(-2px); }
-    .research-project:last-child { grid-column: 1 / -1; }
-    .repo-meta { display: flex; align-items: center; gap: 7px; color: var(--muted); font: 12px/1.8 var(--mono); margin-bottom: 12px; }
-    .repo-meta svg { width: 16px; height: 16px; color: var(--violet); flex-shrink: 0; }
-    .project-heading { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 12px; margin-bottom: 8px; }
-    .project-heading h3 { font-size: 18px; font-weight: 600; letter-spacing: -.3px; }
-    .project-heading h3 a { display: inline-flex; align-items: center; gap: 8px; }
-    .project-heading h3 span { font-size: 14px; color: var(--violet); font-weight: 400; }
-    .project-counts { font: 12px/1.8 var(--mono); color: var(--muted); white-space: nowrap; }
-    .project-counts strong { font-weight: 400; color: var(--sage); }
-    .research-project > p:not(.repo-meta) { font-size: 16px; color: var(--muted); line-height: 1.85; }
-    .research-project .project-status { display: inline-block; font: 12px/1.8 var(--mono) !important; color: #594269 !important; background: #e7ddf0; padding: 3px 7px; margin-top: 12px; border-radius: 3px; }
-    .section-note { font-size: 14px; color: var(--muted); line-height: 1.9; margin-top: 18px; }
-    .section-note a { color: var(--violet); }
-    .lab-grid { display: grid; gap: 0; }
-    .lab-item { display: grid; grid-template-columns: 195px minmax(0, 1fr); gap: 0 26px; align-items: baseline; padding: 18px 0; border-bottom: 1px dashed var(--line); }
-    .lab-item:first-child { padding-top: 0; }
-    .lab-item:last-child { border-bottom: 0; padding-bottom: 0; }
-    .lab-label { grid-column: 1; grid-row: 2; width: fit-content; font: 12px/1.7 var(--mono); color: var(--sage); margin-top: 7px; padding: 2px 7px; border: 1px solid #bdcdb8; background: var(--leaf); border-radius: 3px; }
-    .lab-item h3 { grid-column: 1; grid-row: 1; font-size: 18px; font-weight: 550; letter-spacing: -.2px; line-height: 1.6; }
-    .lab-item h3 a { display: inline-flex; align-items: center; gap: 7px; }
-    .lab-item h3 span { font-size: 14px; font-weight: 400; color: var(--violet); }
-    .lab-item > p:last-child { grid-column: 2; grid-row: 1 / 3; font-size: 16px; color: var(--muted); line-height: 1.9; }
-    .also-exploring { font-size: 15px; color: var(--muted); margin-top: 24px; }
-    .also-exploring a, .more-grid a { color: var(--violet); }
-    .more-research { margin-top: 18px; padding: 15px 18px; border: 1px solid var(--line); background: #e2dce866; border-radius: 6px; }
-    .more-research summary { font: 13px/1.8 var(--mono); color: var(--violet); cursor: pointer; width: fit-content; }
-    .more-research[open] summary { margin-bottom: 20px; }
-    .more-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 26px; }
-    .more-grid h3 { font-size: 15px; font-weight: 600; margin-bottom: 6px; }
-    .more-grid p { font-size: 15px; color: var(--muted); line-height: 2; }
-    .upstream { grid-column: 1 / -1; }
-    .work-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
-    .work-project { padding: 23px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
-    .work-project:first-child { grid-column: 1 / -1; border-color: #b9d2e5; background: linear-gradient(120deg, #dfeef9, #eef6fc 75%); }
-    .work-project h3 { font-size: 22px; font-weight: 550; letter-spacing: -.5px; margin-bottom: 8px; }
-    .work-project > p { font-size: 16px; line-height: 1.9; color: var(--muted); }
-    .work-project .work-context { font: 12px/1.8 var(--mono); color: var(--violet); margin-bottom: 12px; }
-    .work-project .work-stack { font: 700 12px/1.9 var(--mono); color: var(--violet); margin-top: 13px; }
-    .text-link { display: inline-flex; align-items: center; gap: 9px; font: 13px/1.8 var(--mono); color: var(--violet); }
-    .work-project .text-link { margin-top: 14px; }
-    .work-project .work-result { font-size: 14px; line-height: 1.9; border-left: 2px solid #b99acb; padding-left: 13px; margin-top: 18px; }
-    .work-result strong { font-weight: 600; color: var(--ink); }
-    .work-small:nth-child(2) { background: #e1e9dd; border-color: #c3cfbd; }
-    .work-small:nth-child(3) { background: #efe0e6; border-color: #d5bcc8; }
-    .work-small h3 { font-size: 20px; }
-    .experience-list { position: relative; display: grid; gap: 25px; }
-    .experience-list::before { content: ""; position: absolute; left: 172px; top: 8px; bottom: 8px; width: 1px; background: var(--line); }
-    .experience-item { position: relative; display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 44px; }
-    .experience-item::before { content: ""; position: absolute; left: 168px; top: 8px; width: 9px; height: 9px; background: var(--paper); border: 2px solid #baa7cb; border-radius: 50%; }
-    .experience-item:first-child::before { background: var(--sage); border-color: var(--sage); box-shadow: 0 0 0 4px var(--leaf); }
-    .experience-date { font: 12px/1.9 var(--mono); color: var(--muted); padding-top: 2px; }
-    .experience-info h3 { font-size: 17px; font-weight: 600; line-height: 1.75; margin-bottom: 6px; }
-    .experience-info h3 span { display: block; color: var(--violet); font-weight: 700; font-size: 15px; }
-    .experience-info p { font-size: 16px; color: var(--muted); line-height: 1.85; }
-    .experience-info p + p { margin-top: 10px; }
-    .education { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 12px 24px; margin: 0; }
-    .education dt { font-size: 14px; font-weight: 600; line-height: 1.8; color: var(--muted); padding-top: 2px; }
-    .education dd { min-width: 0; margin: 0; font-size: 16px; font-weight: 400; line-height: 1.8; color: var(--body); }
-    .education .education-institute { font-size: 18px; font-weight: 600; color: var(--ink); }
-    .skills-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 30px; }
-    .skills-grid > div { border-left: 2px solid #c3afd5; padding-left: 15px; }
-    .skills-grid > div:nth-child(2n) { border-color: #a6bba4; }
-    .skills-grid h3 { font: 700 18px/1.5 var(--font); letter-spacing: -.2px; color: var(--ink); margin-bottom: 10px; }
-    .skills-grid p { font-size: 16px; line-height: 1.9; color: var(--body); }
-    .contact { position: relative; padding: 30px; margin-top: 34px; border: 1px solid #cfbac9; border-radius: 10px; background: linear-gradient(110deg, var(--blush), #e6daec); overflow: hidden; }
-    .contact-inner { display: flex; align-items: center; justify-content: space-between; gap: 26px; position: relative; z-index: 1; }
-    .contact .eyebrow { font-size: 12px; color: var(--rose); margin-bottom: 11px; }
-    .contact h2 { font-size: 29px; font-weight: 550; letter-spacing: -.9px; margin-bottom: 9px; line-height: 1.4; }
-    .contact p:not(.eyebrow) { font-size: 16px; line-height: 1.85; color: var(--body); max-width: 490px; }
-    .contact .button { display: inline-flex; flex-shrink: 0; align-items: center; gap: 18px; font-size: 15px; font-weight: 550; color: var(--plum); border: 1px solid #c9b7cd; background: #fff9fc; padding: 10px 16px; border-radius: 6px; }
-    .contact .button:hover { background: var(--plum); color: #fff; border-color: var(--plum); transform: translateY(-2px); }
-    .footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px 20px; font: 12px/1.8 var(--mono); color: var(--muted); padding: 24px 0 32px; }
-    .footer-links { display: flex; flex-wrap: wrap; gap: 10px 17px; }
-    @keyframes orbit { to { transform: rotate(360deg); } }
-    @media (min-width: 1600px) { .page-layout { gap: 72px; } }
-    @media (max-width: 1190px) {
-      .intro-status { display: none; }
-      .page-layout { width: calc(100% - 56px); grid-template-columns: 218px minmax(0, 1fr); gap: 32px; }
-      .profile-panel { padding-inline: 20px; }
-      .profile-name { font-size: 27px; }
-      .intro-stage { grid-template-columns: minmax(0, 1fr) 190px; gap: 26px; }
-      h1 { font-size: 40px; letter-spacing: -1.8px; }
-      .intro-description { font-size: 17px; }
-      .section-heading > p { flex-basis: 100%; padding-left: 26px; }
-      .project-heading { flex-direction: column; gap: 4px; }
-      .lab-item { grid-template-columns: 170px minmax(0, 1fr); gap: 0 20px; }
-      .experience-item { grid-template-columns: 125px minmax(0, 1fr); gap: 34px; }
-      .experience-list::before { left: 141px; }
-      .experience-item::before { left: 137px; }
-      .contact-inner { display: block; }
-      .contact .button { margin-top: 20px; }
-    }
-    @media (max-width: 950px) and (min-width: 821px) {
-      .intro-stage { grid-template-columns: 1fr; }
-      .signal-figure { display: none; }
-      .research-list { grid-template-columns: 1fr; }
-    }
-    @media (max-width: 820px) {
-      html { scroll-padding-top: 24px; }
-      .page-layout { display: block; width: min(720px, calc(100% - 40px)); }
-      .profile-panel { position: relative; top: auto; max-height: none; margin: 20px 0 0; padding: 22px; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 20px; border-radius: 12px; overflow: hidden; }
-      .profile-system { grid-column: 1 / -1; margin-bottom: 20px; }
-      .profile-identity { min-width: 0; }
-      .profile-home { flex-direction: row; align-items: center; gap: 12px; }
-      .portrait { width: 48px; height: 48px; border-radius: 12px; border-width: 2px; margin: 0; }
-      .portrait > span { font-size: 22px; }
-      .profile-name { font-size: 28px; letter-spacing: -1px; }
-      .profile-role { font-size: 11px; margin-top: 11px; }
-      .profile-role strong { font-size: 15px; }
-      .profile-location { font-size: 9px; margin-top: 6px; }
-      .navigation { grid-column: 1 / -1; flex-direction: row; flex-wrap: wrap; gap: 5px 6px; padding-top: 16px; margin-top: 18px; }
-      .navigation a { font-size: 12px; padding: 7px 9px; margin: 0; gap: 7px; }
-      .nav-index { font-size: 10px; }
-      .profile-links { grid-column: 2; grid-row: 2; margin: 2px 0 0; align-self: start; }
-      .cv-button { font-size: 10px; padding: 8px 11px; gap: 16px; }
-      .social-links { display: flex; justify-content: space-between; font-size: 9px; gap: 10px; margin-top: 12px; }
-      .social-links a { padding: 2px 0; }
-      .social-links a + a { border-left: 0; }
-      .download-link, .profile-footnote { display: none; }
-      .main-column { padding-top: 25px; }
-      .intro-stage { grid-template-columns: minmax(0, 1fr) 180px; gap: 22px; padding-top: 30px; }
-      .intro-bar { font-size: 9px; }
-      .eyebrow { font-size: 9px; margin-bottom: 14px; }
-      h1 { font-size: clamp(34px, 5.4vw, 42px); letter-spacing: -1.8px; }
-      .intro-bio { margin-top: 22px; }
-      .intro-description { font-size: 17px; }
-      .hero-actions { margin-top: 20px; gap: 12px 17px; }
-      .primary-link { font-size: 11px; padding: 9px 12px; }
-      .intro { padding-bottom: 28px; }
-      .section { padding-block: 30px; }
-      .section-heading h2 { font-size: 24px; }
-      .section-heading { margin-bottom: 21px; }
-      .research-project { padding: 18px; }
-      .research-project::before { left: 18px; }
-      .lab-item { grid-template-columns: 175px minmax(0, 1fr); }
-      .experience-item { grid-template-columns: 130px minmax(0, 1fr); gap: 38px; }
-      .experience-list::before { left: 148px; }
-      .experience-item::before { left: 144px; }
-      .contact { margin-top: 28px; padding: 25px; }
-    }
-    @media (max-width: 700px) {
-      .intro-stage { display: block; }
-      .signal-figure { display: none; }
-    }
-    @media (max-width: 580px) {
-      .intro-bar { flex-direction: column; align-items: stretch; gap: 12px; }
-      .intro-tools, .intro-actions { width: 100%; }
-      .top-link { flex: 1; justify-content: center; }
-      h1 { font-size: clamp(35px, 8.5vw, 46px); max-width: 380px; }
-      .eyebrow { max-width: 240px; font-size: 8px; }
-      .intro-status { display: none; }
-      .research-list, .work-grid { grid-template-columns: 1fr; }
-      .project-heading { flex-direction: row; }
-      .research-project { padding: 19px; }
-      .repo-meta { font-size: 11px; }
-      .section-heading > p { font-size: 12px; }
-      .lab-item { display: block; padding-block: 17px; }
-      .lab-item h3 { font-size: 18px; }
-      .lab-label { margin-top: 0; margin-bottom: 7px; font-size: 11px; }
-      .lab-item > p:last-child { margin-top: 7px; }
-      .work-project { padding: 21px; }
-      .experience-item { grid-template-columns: 1fr; gap: 5px; padding-left: 21px; }
-      .education { grid-template-columns: 1fr; gap: 4px; }
-      .education dt { padding-top: 0; margin-top: 12px; }
-      .education dt:first-child { margin-top: 0; }
-      .experience-list::before { left: 4px; }
-      .experience-item::before { left: 0; top: 6px; }
-      .experience-info h3 span { font-size: 14px; }
-      .experience-date { font-size: 12px; }
-      .skills-grid, .more-grid { grid-template-columns: 1fr; gap: 21px; }
-      .upstream { grid-column: auto; }
-      .contact h2 { font-size: 27px; }
-      .footer-inner { font-size: 12px; }
-    }
-    @media (max-width: 390px) {
-      .page-layout { width: calc(100% - 28px); }
-      .profile-panel { padding: 18px; column-gap: 12px; }
-      .profile-name { font-size: 23px; }
-      .profile-home { gap: 9px; }
-      .portrait { width: 39px; height: 39px; border-radius: 10px; }
-      .profile-role { font-size: 10px; }
-      .profile-location { font-size: 8px; }
-      .cv-button { font-size: 9px; padding: 7px 9px; gap: 10px; }
-      .social-links { font-size: 9px; gap: 10px; }
-      .navigation { gap: 4px; }
-      .navigation a { font-size: 12px; padding: 7px; gap: 5px; }
-      .intro-bar { font-size: 8px; gap: 9px; }
-      .project-heading { align-items: start; gap: 4px 8px; }
-      .project-heading h3 { font-size: 17px; }
-      .project-counts { font-size: 11px; }
-    }
-    @media (max-width: 360px) {
-      .profile-identity { grid-column: 1 / -1; }
-      .profile-links { grid-column: 1 / -1; grid-row: auto; display: grid; grid-template-columns: max-content minmax(0, 1fr); align-items: center; gap: 14px; margin-top: 16px; }
-      .social-links { font-size: 10px; margin-top: 0; }
-      .intro-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      *, *::before, *::after { animation: none !important; transition: none !important; }
-    }
-    @media print {
-      .profile-panel, .contact, .site-footer, .skip-link, .signal-figure, .intro-bar, .hero-actions, body::before { display: none; }
-      .page-layout { display: block; width: 100%; }
-      .main-column { padding: 0; }
-      .intro-stage { display: block; padding-top: 0; }
-      .intro-description { font-size: 11pt; }
-      .intro { padding-bottom: 15px; }
-      h1 { font-size: 24pt; }
-      h1 span { color: #111 !important; }
-      .section { padding: 20px 0; }
-      .section-heading { break-after: avoid; }
-      .research-project, .lab-item, .work-project, .experience-item { break-inside: avoid; }
-      .lab-grid { display: block; }
-      .lab-item { margin-bottom: 15px; }
-      .research-project, .work-project { background: #fff !important; }
-      .research-project:hover { transform: none; }
-      body { font-size: 10pt; background: #fff; color: #111; }
-    }
-</style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Rishikesh","url":"https://rishikksh20.github.io/","jobTitle":"AI Research Engineer & Co-founder / CTO","email":"mailto:rishikksh20@gmail.com","homeLocation":{"@type":"Place","name":"New Delhi, India"},"sameAs":["https://github.com/rishikksh20","https://twitter.com/ai_rishikesh"]}</script>
+<link rel="stylesheet" href="assets/theme.css"/>
+<link rel="stylesheet" href="assets/portfolio.css"/>
+<script src="assets/theme.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Rishikesh","url":"https://rishikksh20.github.io/","jobTitle":"AI Research Engineer & Co-founder / CTO","email":"mailto:rishikksh20@gmail.com","homeLocation":{"@type":"Place","name":"New Delhi, India"},"sameAs":["https://github.com/rishikksh20","https://x.com/ai_rishikesh","https://huggingface.co/rishikksh20","https://www.linkedin.com/in/rishikeshkumar"]}</script>
 </head>
 <body>
-<a class="skip-link" href="#main">Skip to content</a><div class="page-layout"><aside aria-label="Profile and navigation" class="profile-panel" id="top">
-<div class="profile-system"><span>R / RESEARCH &amp; CODE</span><svg aria-hidden="true" class="system-flower" viewBox="0 0 24 24" fill="none"><g stroke="currentColor" stroke-width="1.4"><ellipse cx="12" cy="12" rx="4" ry="10"/><ellipse cx="12" cy="12" rx="4" ry="10" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="4" ry="10" transform="rotate(120 12 12)"/></g><circle cx="12" cy="12" r="2" fill="currentColor"/></svg></div>
-<div class="profile-identity">
-<a aria-label="Rishikesh, introduction" class="profile-home" href="#about">
-<span class="portrait"><span aria-hidden="true">R</span><img alt="Rishikesh" height="72" onerror="this.style.display='none'" src="https://github.com/rishikksh20.png?size=168" width="72"/></span>
-<span class="profile-name">Rishikesh<span class="name-dot">.</span></span>
-</a>
-<p class="profile-role"><strong>AI Research Engineer</strong></p>
-<p class="profile-location">New Delhi, India</p>
-</div>
-<nav aria-label="Main navigation" class="navigation">
-<a href="#about" aria-current="location"><span aria-hidden="true" class="nav-index">00</span>About</a>
-<a href="#experience"><span aria-hidden="true" class="nav-index">01</span>Experience</a>
-<a href="#education"><span aria-hidden="true" class="nav-index">02</span>Education</a>
-<a href="#technical-skills"><span aria-hidden="true" class="nav-index">03</span>Technical Skills</a>
-<a href="#research"><span aria-hidden="true" class="nav-index">04</span>Selected research</a>
-<a href="#lab"><span aria-hidden="true" class="nav-index">05</span>Current explorations</a>
-<a href="#work"><span aria-hidden="true" class="nav-index">06</span>Applied AI systems</a>
-<a href="#contact"><span aria-hidden="true" class="nav-index">07</span>Contact</a>
-</nav>
-<div class="profile-links">
-<a class="cv-button" href="docs/Rishikesh_Resume.pdf">Read full CV <span aria-hidden="true">↗</span></a>
-<div class="social-links"><a href="https://github.com/rishikksh20" rel="noopener noreferrer" target="_blank">GitHub <span aria-hidden="true">↗</span></a><a href="https://twitter.com/ai_rishikesh" rel="noopener noreferrer" target="_blank">X <span aria-hidden="true">↗</span></a><a href="mailto:rishikksh20@gmail.com">Email <span aria-hidden="true">↗</span></a></div>
-<a class="download-link" download="" href="PROFILE.md">Download Markdown CV <span aria-hidden="true">↓</span></a>
-</div>
-<p class="profile-footnote">Working across<span>speech / language / systems</span></p>
-</aside><main class="main-column" id="main"><header class="intro" id="about">
-<div class="intro-bar"><span>~/rishikesh <span aria-hidden="true">/</span> portfolio</span><div class="intro-tools"><span class="intro-status"><i aria-hidden="true"></i> Research meets engineering</span><nav aria-label="Profile links" class="intro-actions">
-<a aria-label="Rishikesh on GitHub (opens in a new tab)" class="top-link top-github" href="https://github.com/rishikksh20" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" focusable="false" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.65 7.65 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a>
-<a aria-label="Rishikesh on X (opens in a new tab)" class="top-link top-x" href="https://x.com/ai_rishikesh" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.64 7.584H.47l8.6-9.835L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>X</a>
-<a aria-label="Email Rishikesh" class="top-link" href="mailto:rishikksh20@gmail.com"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a>
-</nav></div></div>
-<div class="intro-stage">
-<div class="intro-copy">
-<h1><span class="violet">Voice AI.</span><br/><span class="sage">Efficient models.</span><br/><span class="rose">Intelligent agents.</span></h1>
-<div class="intro-bio">
-<p class="intro-description">I'm Rishikesh, an <strong>AI research engineer and technical founder</strong> working across model research and applied systems. I build multilingual speech synthesis, voice cloning and real-time conversational AI, alongside open-source implementations of language, audio and vision models.</p>
-<p class="intro-description">I enjoy taking a paper apart, implementing its ideas in <strong>PyTorch</strong>, and exploring how to train and run models efficiently. My current interests include state-space and hybrid language models, GPU kernels, and coding agents with retrieval, persistent memory and tool use.</p>
-</div>
-<div class="hero-actions"><a class="primary-link" href="#research">Explore the research <span aria-hidden="true">↓</span></a><a aria-label="Read Rishikesh's resume" class="primary-link resume-link" href="docs/Rishikesh_Resume.pdf"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Resume</a></div>
-</div>
-<figure class="signal-figure">
-<svg aria-hidden="true" viewBox="0 0 320 340" fill="none" xmlns="http://www.w3.org/2000/svg">
-<defs><pattern id="signal-grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M 20 0 H 0 V 20" stroke="#d9d0e2" stroke-width=".6"/></pattern></defs>
-<rect class="diagram-detail" x="20" y="20" width="280" height="280" fill="url(#signal-grid)" opacity=".55"/>
-<g class="diagram-detail" stroke="#c8bbd4" stroke-width="1"><path d="M20 34V20H34M286 20H300V34M20 286V300H34M286 300H300V286"/><path d="M150 160H170M160 150V170"/></g>
-<circle cx="160" cy="160" r="115" stroke="#d6cadf" stroke-dasharray="2 6"/>
-<g class="orbit"><circle cx="160" cy="160" r="133" stroke="#d2c5dc" stroke-dasharray="1 12"/><circle cx="160" cy="27" r="4" fill="#a58abf"/><circle cx="275.2" cy="226.5" r="4" fill="#a0b59b"/><circle cx="44.8" cy="226.5" r="4" fill="#c89aab"/></g>
-<g stroke-width="1.2">
-<ellipse cx="160" cy="160" rx="45" ry="101" fill="#ddceeccc" stroke="#a88bbf" transform="rotate(-30 160 160)"/>
-<ellipse cx="160" cy="160" rx="45" ry="101" fill="#e5bfc655" stroke="#c095a8" transform="rotate(30 160 160)"/>
-<ellipse cx="160" cy="160" rx="45" ry="101" fill="#d2dfca88" stroke="#96ad91" transform="rotate(90 160 160)"/>
-</g>
-<g stroke="#fffafc" stroke-width=".8" opacity=".9"><ellipse cx="160" cy="160" rx="27" ry="84" transform="rotate(-30 160 160)"/><ellipse cx="160" cy="160" rx="27" ry="84" transform="rotate(30 160 160)"/><ellipse cx="160" cy="160" rx="27" ry="84" transform="rotate(90 160 160)"/></g>
-<circle cx="160" cy="160" r="31" fill="var(--paper)" stroke="#a78bbd"/>
-<path d="M139 160H145L149 151L154 171L160 145L166 174L172 153L176 160H181" stroke="var(--violet)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-<g class="signal-label" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1">
-<path d="M160 59V42H218" stroke="#b6a2c8"/><circle cx="160" cy="59" r="3" fill="var(--violet)"/><text x="222" y="45" fill="var(--violet)">VOICE</text>
-<path d="M72 211H37V239" stroke="#9fb09a"/><circle cx="72" cy="211" r="3" fill="var(--sage)"/><text x="20" y="255" fill="var(--sage)">MODELS</text>
-<path d="M247 211H282V239" stroke="#c09aab"/><circle cx="247" cy="211" r="3" fill="var(--rose)"/><text x="258" y="255" fill="var(--rose)">AGENTS</text>
-</g>
-<g class="diagram-detail" font-family="ui-monospace, monospace" font-size="8" fill="var(--muted)"><text x="20" y="326">INPUT → RESEARCH → REAL WORLD</text><text x="273" y="326">[01]</text></g>
-</svg>
-<figcaption>Different disciplines. Connected thinking.</figcaption>
-</figure>
-</div>
-</header>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="page" id="top">
+  <aside class="profile" aria-label="Profile and navigation">
+    <div class="identity">
+      <img class="portrait" src="assets/rishikesh.jpg" width="144" height="144" alt="Rishikesh"/>
+      <a class="name" href="#about">Rishikesh</a>
+      <p class="role">AI Research Engineer</p>
+    </div>
+    <nav class="navigation" aria-label="Main navigation">
+        <a href="#about"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.7"/><path d="M4.5 21a7.5 7.5 0 0115 0"/></svg>About</a>
+        <a href="#blog"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/></svg>Blog</a>
+        <a href="#experience"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M8 7V5q0-2 2-2h4q2 0 2 2v2M2 12q10 4 20 0M12 13v3"/></svg>Experience</a>
+        <a href="projects.html" data-section="research"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7a2 2 0 012-2h5l2 3h7a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2Z"/></svg>Open Projects</a>
+        <a href="#publications"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18H5zM9 7h6M9 11h6M9 15h4"/></svg>Publications</a>
+        <a href="#education"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M1.5 9 12 4l10.5 5L12 14 1.5 9ZM5 11v5q7 6 14 0v-5M22 9v8"/></svg>Education</a>
+        <a href="#technical-skills"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7-5 5 5 5m10 0 5-5-5-5M14 4l-4 16"/></svg>Technical Skills</a>
+        <a href="#contact"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Contact</a>
+    </nav>
+  </aside>
 
-<section aria-labelledby="experience-title" class="section experience-section" id="experience">
-<div class="section-heading"><h2 id="experience-title"><span aria-hidden="true" class="section-index">01</span>Experience</h2><a class="text-link" href="resume.html#professional-experience">Full experience in my CV <span aria-hidden="true">↗</span></a></div>
-<div class="experience-list">
-<article class="experience-item"><p class="experience-date">Jan 2019 — Present</p><div class="experience-info"><h3>Co-founder &amp; CTO <span>· Dubpro.ai / DeepSync Technologies</span></h3><p>Leading multilingual dubbing, neural TTS, voice cloning, speech transformation and generative audio. Built agentic RAG dubbing workflows with human review, achieving approximately <strong>2× faster dubbing</strong>. Developed multilingual foundation-model capabilities with RLHF-based post-training for translation quality and alignment.</p><p>Developed an in-house dubbing harness and tools, including an <strong>LLM-as-judge quality verifier</strong>, to automate dubbing and quality analysis, reduce reliance on human review, and save approximately <strong>40% in time</strong> and <strong>25% in costs</strong>.</p></div></article>
-<article class="experience-item"><p class="experience-date"><time datetime="2025-09">Sep 2025</time> — <time datetime="2026-02">Feb 2026</time></p><div class="experience-info"><h3>AI Consultant / Developer <span>· MyClone.is</span></h3><p>Real-time voice AI, persona-aware retrieval, memory and conversational infrastructure. Remote, San Francisco-based company.</p></div></article>
-<article class="experience-item"><p class="experience-date">Oct 2018 — Jan 2019</p><div class="experience-info"><h3>Data Science / Software Development Engineer <span>· Boutiqaat</span></h3><p>Multimodal product matching, recommendations and catalog classification.</p></div></article>
-<article class="experience-item"><p class="experience-date">Dec 2017 — Oct 2018</p><div class="experience-info"><h3>Data Scientist <span>· Humonics Global</span></h3><p>Speech synthesis, question-answer generation, face recognition and liveness detection.</p></div></article>
-<article class="experience-item"><p class="experience-date">Jun 2015 — Dec 2017</p><div class="experience-info"><h3>Software Engineer <span>· Nucleus Software</span></h3><p>Banking analytics, loan-default prediction and enterprise financial software.</p></div></article>
+  <main id="main">
+    <header id="about">
+      <div class="about-heading">
+        <h1>Rishikesh<span aria-hidden="true">.</span></h1>
+        <button class="theme-toggle" type="button" hidden></button>
+      </div>
+      <p class="tagline">Building open language models and Voice AI.</p>
+      <div class="bio">
+        <p>Hi, I’m Rishikesh, an AI research engineer based in New Delhi. I build open speech and language models, with a focus on generative audio, efficient architectures, and post-training. I also co-founded <a href="https://www.dubpro.ai/">Dubpro.ai</a>, where I worked on multilingual speech synthesis, voice cloning, and AI-powered dubbing.</p>
+        <p>I like taking research papers apart and rebuilding the models in PyTorch. Lately I’ve been exploring how much a small language model can learn on a single GPU, and how to give voice and coding agents useful memory.</p>
+        <p>I share most of my research as open-source code. You can find <a href="https://scholar.google.com/scholar?q=rishikksh20">papers that reference my GitHub repositories</a> on Google Scholar.</p>
+      </div>
+      <nav class="profiles" aria-label="Profiles and contact">
+        <a href="https://github.com/rishikksh20"><svg width="17" height="17" aria-hidden="true" focusable="false" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.65 7.65 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a>
+        <a href="https://huggingface.co/rishikksh20"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.4 13a8.7 8.7 0 1117.2 0M9 19.5q3 1 6 0"/><path d="M8.7 8.4v.6m6.6-.6v.6M9 12q3 3.7 6 0M2 14l3 2-1-3q-.1-1 1-.5l4 4q2 3-1 4-4 1-7-5-.5-1.2 1-1.5Zm20 0-3 2 1-3q.1-1-1-.5l-4 4q-2 3 1 4 4 1 7-5 .5-1.2-1-1.5Z"/></svg>Hugging Face</a>
+        <a href="https://www.linkedin.com/in/rishikeshkumar"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="3" stroke="none" fill="currentColor"/><circle cx="7" cy="7" r="1.5" stroke="none" fill="var(--paper)"/><path stroke="var(--paper)" stroke-width="2.3" stroke-linecap="butt" d="M7 10v8m4-8v8m0-4.5c0-4 6-4.5 6 0V18"/></svg>LinkedIn</a>
+        <a href="blogs/index.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/></svg>Blog</a>
+        <a href="docs/Rishikesh_Resume.pdf"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Resume <small>PDF</small></a>
+        <a href="mailto:rishikksh20@gmail.com"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a>
+        <a href="https://x.com/ai_rishikesh" aria-label="@ai_rishikesh on X"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-7.1 8.1L23.2 22h-6.5l-5.1-7.3L5.2 22H2l8.1-9.3L2.6 2h6.6l4.5 6.4L18.9 2Zm-1.1 18h1.8L8.1 4H6.3Z"/></svg>@ai_rishikesh</a>
+      </nav>
+    </header>
+
+    <section id="blog" aria-labelledby="blog-title">
+      <div class="section-heading">
+        <h2 id="blog-title">Blog</h2>
+        <a href="blogs/index.html">All posts <span aria-hidden="true">→</span></a>
+      </div>
+      <!-- Add new posts first. Only the latest three are shown here. -->
+      <ul class="post-list">
+        <li>
+          <time datetime="2026-12-04">Dec 4, 2026</time>
+          <a href="blogs/olmicro-275m-rl-training-pocketrl.html">RL fine-tuning Olmicro 275M on an 8 GB GPU</a>
+        </li>
+      </ul>
+    </section>
+
+    <section id="experience" aria-labelledby="experience-title">
+      <div class="section-heading">
+        <h2 id="experience-title">Experience</h2>
+        <a href="resume.html#professional-experience">Full experience <span aria-hidden="true">→</span></a>
+      </div>
+      <article class="job">
+        <header>
+          <h3>Co-founder &amp; CTO <span>· Dubpro.ai</span></h3>
+          <span class="dates">Jan 2019 – Present</span>
+        </header>
+        <p>I lead the team building multilingual dubbing, speech synthesis and voice cloning tools. We cut dubbing time roughly in half by combining automated translation and quality checks with human review.</p>
+      </article>
+      <article class="job">
+        <header>
+          <h3>AI Consultant / Developer <span>· MyClone.is</span></h3>
+          <span class="dates">Sep 2025 – Feb 2026</span>
+        </header>
+        <p>I built memory and retrieval for real-time voice conversations and reduced voice chat latency by <span style="white-space: nowrap">15–20%</span>.</p>
+      </article>
+      <article class="job">
+        <header>
+          <h3>Data Science / Software Development Engineer <span>· Boutiqaat</span></h3>
+          <span class="dates">Oct 2018 – Jan 2019</span>
+        </header>
+        <p>I used product images and text to match items, classify the catalog and recommend products.</p>
+      </article>
+      <article class="job">
+        <header>
+          <h3>Data Scientist <span>· Humonics Global</span></h3>
+          <span class="dates">Dec 2017 – Oct 2018</span>
+        </header>
+        <p>I worked on speech synthesis, question generation, face recognition and liveness detection.</p>
+      </article>
+      <article class="job">
+        <header>
+          <h3>Software Engineer <span>· Nucleus Software</span></h3>
+          <span class="dates">Jun 2015 – Dec 2017</span>
+        </header>
+        <p>I built banking software and worked on models for predicting loan defaults.</p>
+      </article>
+    </section>
+
+    <section id="research" aria-labelledby="research-title">
+      <div class="section-heading">
+        <h2 id="research-title">Open Projects</h2>
+        <a href="projects.html">All projects <span aria-hidden="true">→</span></a>
+      </div>
+      <article class="project">
+        <h3><a href="https://github.com/rishikksh20/ViViT-pytorch">ViViT <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+        <p>A PyTorch implementation of the video transformer encoder that separates spatial and temporal attention. Work in progress.</p>
+      </article>
+      <article class="project">
+        <h3><a href="https://github.com/rishikksh20/ResUnet">ResUNet / ResUNet++ <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+        <p>Residual U-Net models for road extraction and semantic segmentation, with preprocessing and training code. No longer maintained.</p>
+      </article>
+      <article class="project">
+        <h3><a href="https://github.com/rishikksh20/VocGAN">VocGAN <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+        <p>A neural vocoder that uses a MelGAN discriminator to reduce training overhead. Includes checkpoints and audio samples.</p>
+      </article>
+      <article class="project">
+        <h3><a href="https://github.com/rishikksh20/iSTFTNet-pytorch">iSTFTNet <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+        <p>An experimental vocoder that combines learned upsampling with an inverse Fourier transform to turn mel spectrograms into speech.</p>
+      </article>
+      <article class="project">
+        <h3><a href="https://github.com/rishikksh20/FNet-pytorch">FNet <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+        <p>A PyTorch implementation that uses Fourier transforms to mix tokens in place of self-attention.</p>
+      </article>
+    </section>
+
+    <section id="publications" aria-labelledby="publications-title">
+      <h2 id="publications-title">Publications</h2>
+      <article class="publication">
+        <h3><a href="https://ieeexplore.ieee.org/abstract/document/10388162/">Social Event Context and Affect Prediction in Group Videos</a></h3>
+        <p class="authors"><a href="https://scholar.google.com/citations?user=nrO4fy0AAAAJ&amp;hl=en&amp;oi=sra">Aarti Malhotra</a>, <a href="https://scholar.google.com/citations?user=_gpSvvwAAAAJ&amp;hl=en&amp;oi=sra">Garima Sharma</a>, <strong><a href="https://scholar.google.com/citations?user=UsWUeaoAAAAJ&amp;hl=en&amp;oi=sra">Rishikesh Kumar</a></strong>, Abhinav Dhall and Jesse Hoey</p>
+        <p>We trained video transformers to recognize social events and estimate how a group appears to feel. Learning both tasks together improved event recognition.</p>
+        <div class="paper-links">
+          <span>ACIIW <time>2023</time></span>
+          <a href="https://scholar.google.com/scholar?cites=5644773318115685976&amp;as_sdt=2005&amp;sciodt=0,5&amp;hl=en">Cited by 7</a>
+          <a href="https://scholar.google.com/scholar?q=related:WHbj72xDVk4J:scholar.google.com/&amp;scioq=rishikksh20&amp;hl=en&amp;as_sdt=0,5">Related articles</a>
+          <a href="https://scholar.google.com/scholar?cluster=5644773318115685976&amp;hl=en&amp;as_sdt=0,5">All 4 versions</a>
+        </div>
+      </article>
+      <article class="publication">
+        <h3><a href="https://ieeexplore.ieee.org/abstract/document/7514549/">GSM based Smart home and digital notice board</a></h3>
+        <p class="authors">Aniket Pramanik, <strong>Rishikesh</strong>, Vikash Nagar, Satyam Dwivedi and Biplav Choudhury</p>
+        <p>We built a system that lets people send text messages to control home appliances and update a digital notice board using a SIM900 GSM module.</p>
+        <div class="paper-links">
+          <span>ICCTICT <time>2016</time></span>
+          <a href="https://scholar.google.com/scholar?cites=6097588858284850119&amp;as_sdt=2005&amp;sciodt=0,5&amp;hl=en">Cited by 68</a>
+          <a href="https://scholar.google.com/scholar?q=related:x7tynML8nlQJ:scholar.google.com/&amp;scioq=rishikksh20&amp;hl=en&amp;as_sdt=0,5">Related articles</a>
+          <a href="https://scholar.google.com/scholar?cluster=6097588858284850119&amp;hl=en&amp;as_sdt=0,5">All 8 versions</a>
+        </div>
+      </article>
+      <div class="code-citations">
+        <h3>Research using my code</h3>
+        <p>Researchers have used my ViViT implementation to <a href="https://arxiv.org/pdf/2309.05058#page=7">assess fish feeding intensity from video</a> and my ResUNet implementation to <a href="https://www.mdpi.com/1999-4907/17/1/91">map rows of trees that protect farmland from wind</a>.</p>
+        <a href="https://scholar.google.com/scholar?q=rishikksh20">More references on Google Scholar <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section id="education" aria-labelledby="education-title">
+      <h2 id="education-title">Education</h2>
+      <h3>National Institute of Technology, Silchar</h3>
+      <p>B.Tech in Electronics &amp; Instrumentation Engineering <time>2011</time>–<time>2015</time></p>
+    </section>
+
+    <section id="technical-skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">Technical Skills</h2>
+      <dl class="skills">
+        <dt>Models &amp; training</dt>
+        <dd>PyTorch, Hugging Face, Transformers, state-space models, SFT, RLHF, RLVR, GRPO, distillation, diffusion and speech synthesis.</dd>
+        <dt>Inference</dt>
+        <dd>Triton, CUDA, Flash Attention, vLLM, KV caching, quantization and GPU memory optimization.</dd>
+        <dt>Agents &amp; voice</dt>
+        <dd>MCP, LlamaIndex, LangChain, retrieval, multi-agent orchestration, LiveKit, Pipecat and Twilio.</dd>
+        <dt>Infrastructure</dt>
+        <dd>Python, FastAPI, PostgreSQL, pgvector, Redis, Kafka, Docker, AWS and GCP.</dd>
+      </dl>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <p>I’m interested in collaborations on voice AI, efficient models and intelligent agents. You can reach me at <a href="mailto:rishikksh20@gmail.com">rishikksh20@gmail.com</a>.</p>
+    </section>
+    <footer>
+      <span>© <span id="year">2026</span> Rishikesh</span>
+      <a href="https://x.com/ai_rishikesh">X ↗</a>
+      <a href="projects.html">Projects</a>
+      <a href="resume.html">Detailed CV</a>
+      <a href="docs/portfolio-sources.md">Sources</a>
+    </footer>
+  </main>
 </div>
-</section>
-<section aria-labelledby="education-title" class="section education-section" id="education">
-<div class="section-heading"><h2 id="education-title"><span aria-hidden="true" class="section-index">02</span>Education</h2></div>
-<dl class="education">
-<dt>Institute</dt><dd class="education-institute">National Institute of Technology, Silchar, India</dd>
-<dt>Degree</dt><dd>Bachelor of Technology (B.Tech)</dd>
-<dt>Branch</dt><dd>Electronics &amp; Instrumentation Engineering</dd>
-<dt>Years</dt><dd><time datetime="2011">2011</time>–<time datetime="2015">2015</time></dd>
-</dl>
-</section>
-<section aria-labelledby="toolkit-title" class="section toolkit" id="technical-skills">
-<div class="section-heading"><h2 id="toolkit-title"><span aria-hidden="true" class="section-index">03</span>Technical Skills</h2></div>
-<div class="skills-grid">
-<div><h3>Models &amp; training</h3><p>PyTorch, Hugging Face, Transformers, SSMs, SFT, RLHF, RLVR, GRPO, distillation, diffusion and generative speech.</p></div>
-<div><h3>Inference &amp; performance</h3><p>Triton, CUDA, Flash Attention, vLLM, KV caching, quantization and GPU memory optimization.</p></div>
-<div><h3>Agents &amp; voice</h3><p>MCP, RAG, multi-agent orchestration, LlamaIndex, LangChain, LiveKit, Pipecat and Twilio.</p></div>
-<div><h3>Backend &amp; infrastructure</h3><p>Python, FastAPI, PostgreSQL, pgvector, Redis, Kafka, Docker, Serverless, AWS and GCP.</p></div>
-</div>
-</section>
-<section aria-labelledby="research-title" class="section research-section" id="research">
-<div class="section-heading"><h2 id="research-title"><span aria-hidden="true" class="section-index">04</span>Selected research</h2><p>Deep learning papers, implemented and explored.</p></div>
-<div class="research-list">
-<article class="research-project">
-<p class="repo-meta"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M3.5 2.5h9v11h-9a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1Z"/><path d="M2.5 10.5h10M5 5h5M5 7h3"/></svg>Video understanding / PyTorch</p>
-
-<div class="project-heading"><h3><a href="https://github.com/rishikksh20/ViViT-pytorch" rel="noopener noreferrer" target="_blank">ViViT <span aria-hidden="true">↗</span></a></h3><p class="project-counts"><strong>560 stars</strong> · 71 forks</p></div><p>A PyTorch implementation of the factorized video transformer encoder, exploring spatial and temporal representation learning.</p><p class="project-status">Partial implementation · Work in progress</p></article>
-<article class="research-project">
-<p class="repo-meta"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M3.5 2.5h9v11h-9a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1Z"/><path d="M2.5 10.5h10M5 5h5M5 7h3"/></svg>Semantic segmentation / PyTorch</p>
-
-<div class="project-heading"><h3><a href="https://github.com/rishikksh20/ResUnet" rel="noopener noreferrer" target="_blank">ResUNet / ResUNet++ <span aria-hidden="true">↗</span></a></h3><p class="project-counts"><strong>551 stars</strong> · 75 forks</p></div><p>Residual U-Net architectures with preprocessing and training workflows for road extraction and semantic segmentation.</p><p class="project-status">Experimental · No longer maintained</p></article>
-<article class="research-project">
-<p class="repo-meta"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M3.5 2.5h9v11h-9a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1Z"/><path d="M2.5 10.5h10M5 5h5M5 7h3"/></svg>Neural vocoders / PyTorch</p>
-
-<div class="project-heading"><h3><a href="https://github.com/rishikksh20/VocGAN" rel="noopener noreferrer" target="_blank">VocGAN <span aria-hidden="true">↗</span></a></h3><p class="project-counts"><strong>321 stars</strong> · 59 forks</p></div><p>Modified neural vocoder with a MelGAN-based discriminator to address training overhead. Includes training, inference, checkpoints and audio samples.</p></article>
-<article class="research-project">
-<p class="repo-meta"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M3.5 2.5h9v11h-9a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1Z"/><path d="M2.5 10.5h10M5 5h5M5 7h3"/></svg>Waveform synthesis / PyTorch</p>
-
-<div class="project-heading"><h3><a href="https://github.com/rishikksh20/iSTFTNet-pytorch" rel="noopener noreferrer" target="_blank">iSTFTNet <span aria-hidden="true">↗</span></a></h3><p class="project-counts"><strong>281 stars</strong> · 51 forks</p></div><p>Lightweight mel-to-waveform synthesis combining learned upsampling with inverse short-time Fourier transforms.</p><p class="project-status">Experimental C8C8I implementation</p></article>
-<article class="research-project">
-<p class="repo-meta"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M3.5 2.5h9v11h-9a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1Z"/><path d="M2.5 10.5h10M5 5h5M5 7h3"/></svg>Efficient architectures / PyTorch</p>
-
-<div class="project-heading"><h3><a href="https://github.com/rishikksh20/FNet-pytorch" rel="noopener noreferrer" target="_blank">FNet <span aria-hidden="true">↗</span></a></h3><p class="project-counts"><strong>264 stars</strong> · 36 forks</p></div><p>Fourier transforms in place of attention-based token mixing, implemented in PyTorch to explore efficient sequence architectures.</p></article>
-</div>
-<p class="section-note">These are independent research implementations. Counts reflect community interest. <a href="resume.html#selected-open-source-ai-research">Implementation details &amp; context ↗</a></p>
-</section>
-<section aria-labelledby="lab-title" class="section lab-section" id="lab">
-<div>
-<div class="section-heading"><h2 id="lab-title"><span aria-hidden="true" class="section-index">05</span>Currently exploring</h2><p>Efficient architectures, GPU kernels and agent training.</p></div>
-<div class="lab-grid">
-<article class="lab-item"><p class="lab-label">State-space models</p><h3><a href="https://github.com/rishikksh20/mamba3-pytorch" rel="noopener noreferrer" target="_blank">Mamba-3 <span aria-hidden="true">↗</span></a></h3><p>Readable PyTorch reference with SISO/MIMO recurrence, trapezoidal discretization, rotary state updates and cached decoding.</p></article>
-<article class="lab-item"><p class="lab-label">Hybrid language models</p><h3><a href="https://github.com/rishikksh20/lfm25-pytorch" rel="noopener noreferrer" target="_blank">LFM2.5 2.6B <span aria-hidden="true">↗</span></a></h3><p>Convolution and attention blocks, official checkpoint loading, KV caching and optional Triton inference kernels.</p></article>
-<article class="lab-item"><p class="lab-label">GPU programming</p><h3><a href="https://github.com/rishikksh20/triton-kernel-python" rel="noopener noreferrer" target="_blank">Triton Kernel Tutorials <span aria-hidden="true">↗</span></a></h3><p>31 tutorials covering tiled GEMM, normalization, attention, quantization and inference techniques.</p></article>
-<article class="lab-item"><p class="lab-label">Research infrastructure</p><h3><a href="https://github.com/rishikksh20/rl-env-harness-training" rel="noopener noreferrer" target="_blank">Coding Agent RL Lab <span aria-hidden="true">↗</span></a></h3><p>Sandboxed code-repair environments, correctness rewards, model rollouts and optional TRL/GRPO integration.</p></article>
-</div>
-<p class="also-exploring">Also exploring <a href="https://github.com/rishikksh20/qwen3-5-playground" rel="noopener noreferrer" target="_blank">Qwen3.5</a>, <a href="https://github.com/rishikksh20/gemma3-270m-playground" rel="noopener noreferrer" target="_blank">Gemma 3</a> and <a href="https://github.com/rishikksh20/SoundStorm-pytorch" rel="noopener noreferrer" target="_blank">SoundStorm</a>.</p>
-<details class="more-research">
-<summary>More speech, audio &amp; vision projects</summary>
-<div class="more-grid">
-<div><h3>Speech &amp; generative audio</h3><p><a href="https://github.com/rishikksh20/voxtral-codec-pytoch" rel="noopener noreferrer" target="_blank">Voxtral Codec</a> · Neural codec<br/><a href="https://github.com/rishikksh20/FastSpeech2" rel="noopener noreferrer" target="_blank">FastSpeech2</a> · Experimental TTS<br/><a href="https://github.com/rishikksh20/NU-Wave-pytorch" rel="noopener noreferrer" target="_blank">NU-Wave</a> · Diffusion audio upsampling</p></div>
-<div><h3>Vision architectures</h3><p><a href="https://github.com/rishikksh20/convolution-vision-transformers" rel="noopener noreferrer" target="_blank">CvT</a> · Convolutional vision transformers<br/><a href="https://github.com/rishikksh20/LocalViT-pytorch" rel="noopener noreferrer" target="_blank">LocalViT</a> · Locality in vision transformers<br/><a href="https://github.com/rishikksh20/CoaT-pytorch" rel="noopener noreferrer" target="_blank">CoaT</a> · Convolutional attention<br/><a href="https://github.com/rishikksh20/SiT-pytorch" rel="noopener noreferrer" target="_blank">SiT</a> · Self-supervised vision transformer (2021)</p></div>
-<div class="upstream"><h3>Upstream contribution</h3><p>Merged bug fixes to <a href="https://github.com/yangdongchao/AcademiCodec/pull/8" rel="noopener noreferrer" target="_blank">AcademiCodec / HiFi-Codec ↗</a>.</p></div>
-</div>
-</details>
-</div>
-</section>
-<section aria-labelledby="work-title" class="section" id="work">
-<div class="section-heading"><h2 id="work-title"><span aria-hidden="true" class="section-index">06</span>Applied AI systems</h2><p>Taking models into real conversations and workflows.</p></div>
-<div class="work-grid"><article class="work-project">
-<p class="work-context">AI consultant · Completed six-month engagement</p>
-<h3>MyClone</h3>
-<p>Developed voice and backend features for real-time digital personas: streaming conversations, persona-aware retrieval, document ingestion and persistent memory.</p>
-<p class="work-stack">LiveKit · LlamaIndex · FastAPI · PostgreSQL / pgvector</p>
-<a class="text-link" href="https://github.com/myclone-dev/myclone" rel="noopener noreferrer" target="_blank">View project <span aria-hidden="true">↗</span></a>
-<p class="work-result">Embedding migration from 1,536 to 512 dimensions supported approximately <strong>3× lower vector storage</strong> and <strong>15–20% lower voice-chat latency</strong>.</p>
-</article><article class="work-project work-small"><h3>Nexus Code Agent</h3><p>An experimental coding-agent runtime with MCP, sub-agents, tools, persistent sessions, context compaction and sandboxed execution.</p><a class="text-link" href="https://github.com/rishikksh20/nexus-code-agent" rel="noopener noreferrer" target="_blank">View project <span aria-hidden="true">↗</span></a></article><article class="work-project work-small"><h3>Voice AI Agent</h3><p>A Pipecat-based demo connecting Twilio calls, browser WebRTC and text chat through a shared STT–LLM–TTS pipeline.</p><a class="text-link" href="https://github.com/rishikksh20/voice-ai-agent-basic" rel="noopener noreferrer" target="_blank">View project <span aria-hidden="true">↗</span></a></article></div>
-</section>
-<section aria-labelledby="contact-title" class="contact" id="contact">
-<div class="contact-inner"><div><p class="eyebrow">07 / Start a conversation</p><h2 id="contact-title">Have something in mind?</h2><p>I'm interested in research collaborations and engineering challenges in voice AI, efficient models and intelligent agents.</p></div><a class="button" href="mailto:rishikksh20@gmail.com">Let's talk <span aria-hidden="true">↗</span></a></div>
-</section>
-<footer class="site-footer"><div class="footer-inner"><p>© <span id="footer-year">2026</span> Rishikesh</p><div class="footer-links"><a href="https://github.com/rishikksh20" rel="noopener noreferrer" target="_blank">GitHub ↗</a><a href="https://twitter.com/ai_rishikesh" rel="noopener noreferrer" target="_blank">X ↗</a><a download="" href="PROFILE.md">Markdown CV ↓</a><a href="docs/portfolio-sources.md">Sources ↗</a></div></div></footer></main></div>
-
-<script>
-    document.getElementById('footer-year').textContent = new Date().getFullYear();
-
-    // Keep the sidebar in step with the section being read.
-    const sectionLinks = Array.from(document.querySelectorAll('.navigation a'));
-    const linkedSections = sectionLinks.map(link => document.querySelector(link.getAttribute('href')));
-    const profilePanel = document.querySelector('.profile-panel');
-    let scrollQueued = false;
-    function updateNavigation() {
-      const readingLine = Math.min(180, window.innerHeight * 0.25);
-      let activeIndex = 0;
-      linkedSections.forEach((section, index) => {
-        if (section.getBoundingClientRect().top <= readingLine) activeIndex = index;
-      });
-      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) {
-        activeIndex = linkedSections.length - 1;
-      }
-      sectionLinks.forEach((link, index) => {
-        if (index === activeIndex) link.setAttribute('aria-current', 'location');
-        else link.removeAttribute('aria-current');
-      });
-      // Keep the current topic visible inside a scrollable desktop sidebar.
-      if (getComputedStyle(profilePanel).position === 'sticky') {
-        const panelBounds = profilePanel.getBoundingClientRect();
-        const linkBounds = sectionLinks[activeIndex].getBoundingClientRect();
-        if (linkBounds.top < panelBounds.top + 12) {
-          profilePanel.scrollTop -= panelBounds.top + 12 - linkBounds.top;
-        } else if (linkBounds.bottom > panelBounds.bottom - 12) {
-          profilePanel.scrollTop += linkBounds.bottom - panelBounds.bottom + 12;
-        }
-      }
-      scrollQueued = false;
-    }
-    window.addEventListener('scroll', () => {
-      if (!scrollQueued) {
-        scrollQueued = true;
-        window.requestAnimationFrame(updateNavigation);
-      }
-    }, { passive: true });
-    window.addEventListener('resize', updateNavigation);
-    window.addEventListener('pageshow', updateNavigation);
-    updateNavigation();
-</script>
+<script src="assets/navigation.js"></script>
 </body>
 </html>
