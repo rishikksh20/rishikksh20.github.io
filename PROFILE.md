@@ -4,7 +4,7 @@
 
 New Delhi, India · [rishikksh20@gmail.com](mailto:rishikksh20@gmail.com) · +91 96501 84220
 
-[Portfolio](https://rishikksh20.github.io/) · [GitHub](https://github.com/rishikksh20) · [X / @ai_rishikesh](https://twitter.com/ai_rishikesh) · [Printable CV](https://rishikksh20.github.io/resume.html) · [Résumé (PDF)](docs/Rishikesh_Resume.pdf)
+[Portfolio](https://rishikksh20.github.io/) · [GitHub](https://github.com/rishikksh20) · [X / @ai_rishikesh](https://x.com/ai_rishikesh) · [Printable CV](https://rishikksh20.github.io/resume.html) · [Résumé (PDF)](docs/Rishikesh_Resume.pdf)
 
 ## Professional summary
 
@@ -283,7 +283,7 @@ National Institute of Technology Silchar · **2011–2015**
 
 Open to research collaborations and engineering problems involving voice AI, efficient language models, GPU inference, generative audio, and intelligent agents.
 
-[Email](mailto:rishikksh20@gmail.com) · [GitHub](https://github.com/rishikksh20) · [X](https://twitter.com/ai_rishikesh)
+[Email](mailto:rishikksh20@gmail.com) · [GitHub](https://github.com/rishikksh20) · [X](https://x.com/ai_rishikesh)
 
 ## Sources & scope
 

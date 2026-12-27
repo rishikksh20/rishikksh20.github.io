@@ -8,7 +8,7 @@ I have **10+ years in software development, including 8+ years in AI and generat
 
 **[Explore my portfolio](https://rishikksh20.github.io/)** · **[Research blog](https://rishikksh20.github.io/blogs/)** · **[Detailed CV](PROFILE.md)** · **[Printable résumé](https://rishikksh20.github.io/resume.html)** · **[Résumé (PDF)](docs/Rishikesh_Resume.pdf)**
 
-[GitHub](https://github.com/rishikksh20) · [X / @ai_rishikesh](https://twitter.com/ai_rishikesh) · [rishikksh20@gmail.com](mailto:rishikksh20@gmail.com)
+[GitHub](https://github.com/rishikksh20) · [X / @ai_rishikesh](https://x.com/ai_rishikesh) · [rishikksh20@gmail.com](mailto:rishikksh20@gmail.com)
 
 ## Research with an open-source footprint
 
@@ -96,7 +96,7 @@ See the [detailed profile](PROFILE.md) for experience, project status, and resea
 
 I am interested in research collaborations and engineering problems involving **voice AI, efficient LLMs, GPU inference, generative audio, and intelligent agents**.
 
-[Email me](mailto:rishikksh20@gmail.com) · [GitHub](https://github.com/rishikksh20) · [X](https://twitter.com/ai_rishikesh)
+[Email me](mailto:rishikksh20@gmail.com) · [GitHub](https://github.com/rishikksh20) · [X](https://x.com/ai_rishikesh)
 
 ## About this portfolio
 

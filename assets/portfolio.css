@@ -56,7 +56,7 @@ h1 { font-size: clamp(42px, 4.5vw, 54px); line-height: 1.1; letter-spacing: -.05
 h1 span { color: var(--accent); }
 .tagline { margin: 10px 0 25px; font: italic 22px/1.45 var(--serif); color: var(--muted); text-wrap: pretty; }
 .bio p + p { margin-top: 16px; }
-.profiles { display: flex; flex-wrap: wrap; gap: 10px 23px; margin-top: 24px; }
+.profiles { display: flex; flex-wrap: wrap; gap: 10px 15px; margin-top: 24px; }
 .profiles a { gap: 7px; font-size: 14.5px; font-weight: 510; }
 .profiles small { font: 11px/1 var(--mono); color: var(--muted); margin-left: -3px; }
 section { margin-top: 36px; padding-top: 28px; border-top: 1px solid var(--line); }
@@ -95,7 +95,6 @@ footer > span { margin-right: auto; }
 @media (max-width: 960px) {
   .page { width: calc(100% - 56px); grid-template-columns: 180px minmax(0, 1fr); gap: 36px; }
   .navigation a { padding-inline: 4px; }
-  .profiles { column-gap: 18px; }
 }
 @media (max-width: 780px) {
   html { scroll-padding-top: 20px; }
@@ -112,8 +111,9 @@ footer > span { margin-right: auto; }
   .profiles { gap: 14px 20px; }
   .post-list li { gap: 14px; }
 }
-@media (min-width: 781px) and (max-width: 915px), (max-width: 650px) {
+@media (max-width: 1050px) {
   .profiles { display: grid; grid-template-columns: repeat(3, max-content); justify-content: space-between; max-width: 465px; column-gap: 8px; }
+  .profiles a:last-child { grid-column: 1 / -1; justify-self: start; }
 }
 @media (max-width: 540px) {
   body { font-size: 16px; }
