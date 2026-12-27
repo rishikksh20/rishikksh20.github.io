@@ -6,7 +6,7 @@ I build at the intersection of **model research and practical AI systems**: spee
 
 I have **10+ years in software development, including 8+ years in AI and generative systems**. I am **Co-founder & CTO at Dubpro.ai / DeepSync Technologies**, and recently completed a six-month AI consulting engagement with **MyClone.is**.
 
-**[Explore my portfolio](https://rishikksh20.github.io/)** · **[Detailed CV](PROFILE.md)** · **[Printable résumé](https://rishikksh20.github.io/resume.html)** · **[Original résumé](docs/Rishikesh_Resume.docx)**
+**[Explore my portfolio](https://rishikksh20.github.io/)** · **[Research blog](https://rishikksh20.github.io/blogs/)** · **[Detailed CV](PROFILE.md)** · **[Printable résumé](https://rishikksh20.github.io/resume.html)** · **[Original résumé](docs/Rishikesh_Resume.docx)**
 
 [GitHub](https://github.com/rishikksh20) · [X / @ai_rishikesh](https://twitter.com/ai_rishikesh) · [rishikksh20@gmail.com](mailto:rishikksh20@gmail.com)
 
