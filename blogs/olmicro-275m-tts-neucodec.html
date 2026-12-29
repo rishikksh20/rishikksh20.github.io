@@ -101,7 +101,7 @@
           <a href="#training">Training</a>
           <a href="#samples">Audio samples</a>
           <a href="#findings">Findings</a>
-          <a href="#next">The next 5,000 steps</a>
+          <a href="#next">Scaling to 500K steps</a>
           <a href="#references">References</a>
         </nav>
       </aside>
@@ -378,17 +378,23 @@
         </section>
 
         <section id="next">
-          <div class="section-no">08 / Next experiment</div>
-          <h2>What would another 5,000 steps buy?</h2>
-          <p>Keep the architecture and NeuCodec fixed. Start from the 80K export and budget <strong>5,000 more supervised updates</strong> on curated English speech before considering reinforcement learning. At the current target that adds at least 40.96 million codes, about 228 hours of speech.</p>
-          <p>Why defer reinforcement learning? A reward for stopping could favor a reading that skips the last clause. A reward for matching the transcript could overlook seconds of dead air. Clean, complete recordings give the model examples of both the right words and the right timing while we improve how we measure them.</p>
-          <p>Five thousand updates is the smallest follow-up experiment proposed here. This run cannot establish a minimum training duration for reliable synthesis. The model card’s longer 300K–500K milestone is a possible scaling target.<sup><a href="#ref-9">9</a></sup> The decision to spend that much compute should depend on what happens at 85K.</p>
+          <div class="section-no">08 / Future work</div>
+          <h2>What would it take to make Olmicro reliable?</h2>
+          <p>The first 80,000 steps established that Olmicro can learn to speak. The next challenge is getting it to speak consistently, regardless of the sentence, the reference voice or the sampling seed.</p>
+          <p>I expect reliable text-to-speech alignment and zero-shot voice cloning to require <strong>at least 300K steps of training, with a target of 500K steps and an effective batch size of 16.</strong> This is the next major training milestone for the project.</p>
+          <p>At 50 acoustic predictions per second, even a ten-second sentence requires 500 consecutive decisions. Throughout that sequence, the model must keep track of its position in the text, preserve the speaker’s identity, maintain a natural rhythm and decide when the utterance is complete. Learning these behaviours across thousands of different voices and speaking styles requires substantially more training.</p>
+          <p>The next phase will focus on four areas.</p>
           <ol class="plan">
-            <li><strong>Curate the endings.</strong> Check that transcripts match the audio through the last word. Remove clipped recordings and excessive trailing silence while preserving natural pauses. Include short questions and multi-sentence passages.</li>
-            <li><strong>Run paired listening tests every 500 steps.</strong> Compare against the 80K baseline on the same held-out sentences and seeds, both with and without a reference. Keep the decoding budget and sampling settings fixed.</li>
-            <li><strong>Count complete readings.</strong> Track word errors, missing final words, early stops, timeouts and long silences together. Check voice consistency and naturalness by ear. If timeouts fall but omissions rise, investigate alignment and decoding before scaling further.</li>
+            <li><strong>Text-to-speech alignment.</strong> Reduce skipped words, repetitions and hallucinations while improving pronunciation accuracy and lowering Word Error Rate (WER).</li>
+            <li><strong>Zero-shot voice cloning.</strong> Improve speaker similarity and preserve vocal characteristics using short reference recordings from unseen speakers.</li>
+            <li><strong>Generation stability.</strong> Reduce sensitivity to sampling seeds, premature stops and excessive trailing silence.</li>
+            <li><strong>Long-form synthesis.</strong> Maintain consistent pacing, speaker identity and prosody across longer, multi-sentence passages.</li>
           </ol>
-          <p class="closing">At 85K, come back to that request about the window. Across different voices and seeds, can Olmicro read all thirteen words, finish “light” naturally and stop on its own?</p>
+          <p>Once supervised training establishes a more reliable foundation, further post-training will explore reinforcement learning to improve pronunciation, speaker similarity, naturalness and alignment using measurable rewards.</p>
+          <p>Ultimately, the test comes back to the question that opened this article.</p>
+          <blockquote class="shipping">“Before you leave, could you close the window and turn off the light?”</blockquote>
+          <p>Can Olmicro read all thirteen words, preserve the reference speaker’s voice, finish “light” naturally and stop on its own, consistently, across different voices and generations?</p>
+          <p class="closing">That is what the next 420,000 steps are aiming to achieve.</p>
         </section>
 
         <section id="references" class="references">
